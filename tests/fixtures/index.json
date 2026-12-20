@@ -1,0 +1,134 @@
+{
+  "black_bowl1": {
+    "source": "seal_v4_3/streams/seal43-black_bowl/ep1",
+    "sha256": {
+      "force_macros.jsonl": "e5159aa7b3d9e98de4a10cbc3290049c38d1612780980ba495b2d9ec8767ab08",
+      "code_policy/calls.jsonl": "700f01e69e9d185eb5ce0acca876088ed607feb92696ac918b5b4e3241c3afc8",
+      "runtime.jsonl": "e7a9b7c7cc6c1b6676c703f14304cb9d596a710e2f7c0f482553792b1c00b726"
+    },
+    "count": 20,
+    "rounds": 17,
+    "expected": {
+      "task": "black_bowl",
+      "ep": 1,
+      "receipts_before_read": 20,
+      "route": "slow_candidate",
+      "duplicate_blocked": true
+    }
+  },
+  "black_bowl2": {
+    "source": "seal_v4_3/streams/seal43-black_bowl/ep2",
+    "sha256": {
+      "force_macros.jsonl": "244d7166ae63fbfb111ad95b67d2fa6681aba87ae735bb07aa258044defc6ceb",
+      "code_policy/calls.jsonl": "4092870fae86205482a1e63bee323cfa9363698256d5350ca70bc2c20f74a686",
+      "runtime.jsonl": "fead900f4c09b24a2e648e67ac167e45d565e6b3502f8cc9388a6b39a28844a5"
+    },
+    "count": 20,
+    "rounds": 18,
+    "expected": {
+      "task": "black_bowl",
+      "ep": 2,
+      "receipts_before_read": 20,
+      "route": "slow_candidate",
+      "duplicate_blocked": true
+    }
+  },
+  "black_bowl3": {
+    "source": "seal_v4_3/streams/seal43-black_bowl/ep3",
+    "sha256": {
+      "force_macros.jsonl": "d93554bd621aead3605960c5096c0cadd13fa954b1f0e7dce842270692329832",
+      "code_policy/calls.jsonl": "38f66616fe635b853637b2ebbe27f8d2f1577742099854b7bb5cba5ab34d96f9",
+      "runtime.jsonl": "0ebae6eca5a6c874770e2a45da4062fa6569901f7efe45adb7fe42f204a26014"
+    },
+    "count": 30,
+    "rounds": 25,
+    "expected": {
+      "task": "black_bowl",
+      "ep": 3,
+      "receipts_before_read": 30,
+      "route": "slow_candidate",
+      "duplicate_blocked": true
+    }
+  },
+  "black_bowl4": {
+    "source": "seal_v4_3/streams/seal43-black_bowl/ep4",
+    "sha256": {
+      "force_macros.jsonl": "1903e5a585818e20776609f5e82e6b62e6746255dba708387fb1bd014703dfc8",
+      "code_policy/calls.jsonl": "45a898724a2bd140a18661d09a287c057e543400cb2a085bfdb9c9631b7867ed",
+      "runtime.jsonl": "50ff381683840b087236ec58b5b2a38e194c35a5fa952e1be75ff20231347d5b"
+    },
+    "count": 27,
+    "rounds": 25,
+    "expected": {
+      "task": "black_bowl",
+      "ep": 4,
+      "receipts_before_read": 27,
+      "route": "slow_candidate",
+      "duplicate_blocked": true
+    }
+  },
+  "high_wine1": {
+    "source": "seal_v4_3/streams/seal43-high_wine/ep1",
+    "sha256": {
+      "force_macros.jsonl": "05e7656878df4d685b45ac64abd007da74a760668e544c76e3b0c57b0761fe64",
+      "code_policy/calls.jsonl": "d80423ddbc7ff61f931005c623d7adc45a5b07fc70fd0a86c8d039fe170e7896",
+      "runtime.jsonl": "ef7d4accbfe288b0bdee5d444c6c21ae02b391dd2b3c0c8d840f8d4439d0aefc"
+    },
+    "count": 8,
+    "rounds": 7,
+    "expected": {
+      "task": "high_wine",
+      "ep": 1,
+      "receipts_before_read": 8,
+      "route": "silent",
+      "duplicate_blocked": true
+    }
+  },
+  "high_wine2": {
+    "source": "seal_v4_3/streams/seal43-high_wine/ep2",
+    "sha256": {
+      "force_macros.jsonl": "a2b5e2c0a32d4f050e7b7fe0141f6cf0bff72c463bab0a93a750050c979610e9",
+      "code_policy/calls.jsonl": "06528c3e8164d290a041a7a643ed98b33b6ae40f70cbeff7d66cc4a293454074",
+      "runtime.jsonl": "3cd02ef6f66e6c127fc37e895fc0d325e0dc7733b1caf4fc1554abe7cc91f20f"
+    },
+    "count": 8,
+    "rounds": 8,
+    "expected": {
+      "task": "high_wine",
+      "ep": 2,
+      "receipts_before_read": 8,
+      "route": "silent",
+      "duplicate_blocked": true
+    }
+  },
+  "cool3": {
+    "source": "seal_v4_3_1/streams/seal431-black_bowl/ep3",
+    "sha256": {
+      "force_macros.jsonl": "7947184c4675d72817e815c43db8e54bc7cc10978bad479db3eb448c86fe50f0",
+      "code_policy/calls.jsonl": "379994f376e2190d911d4454742818225cc12d8a5e2f3ef6a343601a53b74b7a",
+      "runtime.jsonl": "1e6f73db39b77d198b53b5485650e216c01ed5ce98037a934919bf901f34db55"
+    },
+    "count": 7,
+    "rounds": 6
+  },
+  "cool4": {
+    "source": "seal_v4_3_1/streams/seal431-black_bowl/ep4",
+    "sha256": {
+      "force_macros.jsonl": "01e700f17945a7da6689b502704a7c383f93b20bc21802a42ac573c5c543a444",
+      "code_policy/calls.jsonl": "b959b8d24f2670542426dcc27868c9900d4b68bf0cb5fb6021d01d8d4f130d67",
+      "runtime.jsonl": "0c5e87385f117fc5e9860d0cf9606943d2be98099140634c8a899d6362ce8608"
+    },
+    "count": 12,
+    "rounds": 10
+  },
+  "material": {
+    "source": "material_fragile_probe/wine0",
+    "sha256": {
+      "force_macros.jsonl": "81627564f26d21b0cf025ec294f385d682bc8aafcc2909549dadfb58e6df9407",
+      "code_policy/calls.jsonl": "d1a89358926fcd1de127b9b09645fc3d39c4327e26ced6b35f58fe2e90151406",
+      "runtime.jsonl": "8c21decc75adefee5226b220f5917b7b8e365d1bbdf09a7daf86d77959e86748"
+    },
+    "count": 10,
+    "rounds": 8
+  }
+}

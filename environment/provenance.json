@@ -1,0 +1,267 @@
+{
+  "src/XPolicyLab/tools/contact_motion_controller_v3_2.py": {
+    "source": "../../../outputs/force_layer_v3_2/cross_task_gate/frozen_sources/contact_motion_controller_v3_2.py",
+    "source_sha256": "22e0b5def78fc05224b0f942d4a6f2c4898eaa4a956dbd56822c5f62df169099",
+    "verbatim": true
+  },
+  "src/XPolicyLab/tools/force_detector_v3_2.py": {
+    "source": "../../../outputs/force_layer_v3_2/cross_task_gate/frozen_sources/force_detector_v3_2.py",
+    "source_sha256": "0d5753c5c7d41c48fd18052cc5bb0f743bc7fb8677934dd731d3d16d042535aa",
+    "verbatim": true
+  },
+  "src/XPolicyLab/tools/pear_active_adapter_v3_2.py": {
+    "source": "../../../outputs/force_layer_v3_2/cross_task_gate/frozen_sources/pear_active_adapter_v3_2.py",
+    "source_sha256": "af10e27011608b7b9752ecba8e3752aafdca5a2a6c38d9af137c0c3218fb1185",
+    "verbatim": true
+  },
+  "src/XPolicyLab/tools/mujoco_force_adapter_v3_2.py": {
+    "source": "../../../outputs/force_layer_v3_2/cross_task_gate/frozen_sources/mujoco_force_adapter_v3_2.py",
+    "source_sha256": "e24d91201441af2f9c2df4788ddad0d29bf65b93f55b56d855114a110c0a39f5",
+    "verbatim": true
+  },
+  "src/XPolicyLab/tools/active_force_layer_v3_2.py": {
+    "source": "../../../outputs/force_layer_v3_2/cross_task_gate/frozen_sources/active_force_layer_v3_2.py",
+    "source_sha256": "cdb9c547a81db451561dd98c5bd77757ac7009e04f0ed2252f6b72490dbad7d7",
+    "verbatim": true
+  },
+  "src/XPolicyLab/tools/pear_force_semantics_v3_2.py": {
+    "source": "../../../outputs/force_layer_v3_2/cross_task_gate/frozen_sources/pear_force_semantics_v3_2.py",
+    "source_sha256": "0411146a0ea4a32ad40434905f1e238f5b50c6cac1fdedc9dc2c7f46cf6c8314",
+    "verbatim": true
+  },
+  "src/XPolicyLab/V3_2_SOURCE_REGISTRATION.json": {
+    "source": "../../../outputs/force_layer_v3_2/cross_task_gate/V3_2_SOURCE_REGISTRATION.json",
+    "source_sha256": "d3ee6ac49c10784ab125c4d010b83babf443acee37612b23afe8236f27476933",
+    "verbatim": true
+  },
+  "src/XPolicyLab/calibration.json": {
+    "source": "../../../outputs/force_layer_v3/slip_patch/gripper_calibration/calibration.json",
+    "source_sha256": "36e2bad894b050be8c7edbfa9936c06b60c9f0d9e7a5f02aba518dc30059f95f",
+    "verbatim": true
+  },
+  "tests/test_force_layer_v3_2.py": {
+    "source": "../../../outputs/force_layer_v3_2/cross_task_gate/evaluation_sources/test_force_layer_v3_2.py",
+    "source_sha256": "98a816bbb6eee7393343ab2da6bf58677d001bc6cb0063d2d0e6bba4ef011e02",
+    "verbatim": true
+  },
+  "tests/test_runtime.py": {
+    "source": "../seal_v4_3/test_runtime.py",
+    "source_sha256": "ff85ebf95e4403cf11e680fb47736678b2adf791e0007676f288ed7206f99121",
+    "verbatim": true
+  },
+  "src/XPolicyLab/utils/process_data.py": {
+    "source": "../../../utils/process_data.py",
+    "source_sha256": "d0885020270abde2fc9c1443b3d10961f580749da14608cc3401faed80d214df",
+    "verbatim": true
+  },
+  "src/XPolicyLab/utils/load_file.py": {
+    "source": "../../../utils/load_file.py",
+    "source_sha256": "488590d76084f419a36c2fb3e658eeb240ae554678899e9f2ce0cc10da5c4b57",
+    "verbatim": true
+  },
+  "src/XPolicyLab/tools/force_probe_wrapper.py": {
+    "source": "../../../tools/force_probe_wrapper.py",
+    "source_sha256": "7d3b5e8ebb217e0f176db78b84c2802f15a61104df4c19553f7489373c7760dc",
+    "verbatim": true
+  },
+  "src/XPolicyLab/tools/force_ood_setup_v3.py": {
+    "source": "../../../tools/force_ood_setup_v3.py",
+    "source_sha256": "2663ff2406376c0e08d39c645979e44d82cadbbd83d805beec1addd4845fda03",
+    "verbatim": true
+  },
+  "src/XPolicyLab/policy/Libero_Agent_L3_Inspect_EEF/deploy.py": {
+    "source": "../../../policy/Libero_Agent_L3_Inspect_EEF/deploy.py",
+    "source_sha256": "5f8a0c7a91d507f71b76e7bb0d828bdf4ff0f08776a417fb985e9e204960d207",
+    "verbatim": false
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/policy.py": {
+    "source": "../../../policy/Libero_Agent_Lento/policy.py",
+    "source_sha256": "40bda80a52dbffb534d9a0da5d450cc5bad92d1079db5e70093b225c56f248e7",
+    "verbatim": false
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/adapter.py": {
+    "source": "../../../policy/Libero_Agent_Lento/adapter.py",
+    "source_sha256": "be655a73187b8e4bb966a37afd89b2d54eaec02ec2efd73614e9d1b8562b0733",
+    "verbatim": true
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/io_neural_v4_2.py": {
+    "source": "../../../policy/Libero_Agent_Lento/io_neural_v4_2.py",
+    "source_sha256": "7292fea922adf28cc986458d7e358f4654f87f372df9a9e4298ee761a7955c71",
+    "verbatim": true
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/prompt_memory_policy.py": {
+    "source": "../../../policy/Libero_Agent_Lento/prompt_memory_policy.py",
+    "source_sha256": "d4fc897f799a53501ecc12f4448f28b6119852b5864db27862de6e69ea997b87",
+    "verbatim": true
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/prompt_memory_policy_fixed.py": {
+    "source": "../../../policy/Libero_Agent_Lento/prompt_memory_policy_fixed.py",
+    "source_sha256": "c3d2117acb0746f71477b1183ec88fa26ecf9c9541436515fc4be96975c9288e",
+    "verbatim": true
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/attribution_gate_v3.py": {
+    "source": "../../../policy/Libero_Agent_Lento/attribution_gate_v3.py",
+    "source_sha256": "f39e9ddbb56ccae8cb48220295d89de40e79ba13c62446dd6f601caf82f32ce7",
+    "verbatim": true
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/physical_scene_v3.py": {
+    "source": "../../../policy/Libero_Agent_Lento/physical_scene_v3.py",
+    "source_sha256": "dab63e1da65577b4279a3128f37a99ca0fb6b47b0a78e8464ab1667cc712ec29",
+    "verbatim": true
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/generic_physical_scene_v2_1.py": {
+    "source": "../../../policy/Libero_Agent_Lento/generic_physical_scene_v2_1.py",
+    "source_sha256": "fb37ae7e7cbf1a7904c9d7e2a316273288f5a787887d8c3b4445bab47ab8ac57",
+    "verbatim": true
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/force_bridge.py": {
+    "source": "../../../policy/Libero_Agent_Lento/force_bridge.py",
+    "source_sha256": "53d39dae172a095cea2a04102b954f564a8423b52f4654b1a6c268189c4957de",
+    "verbatim": false
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/force_verify_run.py": {
+    "source": "../../../policy/Libero_Agent_Lento/force_verify_run.py",
+    "source_sha256": "b7ec12c5de8a298cee957b2a15731faf9fb6084d274080af590a04867bfe6a9e",
+    "verbatim": false
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/deploy.py": {
+    "source": "../../../policy/Libero_Agent_Lento/deploy.py",
+    "source_sha256": "f558be7fd54d518f7b5a6e14a915d433e1110b88f7660bdee4fc40fe619b9fcf",
+    "verbatim": false
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/generic_physical_scene.py": {
+    "source": "../../../policy/Libero_Agent_Lento/generic_physical_scene.py",
+    "source_sha256": "ac5c04e0e1f49b50688af3f2083b27b294661e99bd1656483637fe8c16bafd8c",
+    "verbatim": false
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/offline_score.py": {
+    "source": "../../../policy/Libero_Agent_Lento/fast_ttt_stream_eval.py",
+    "source_sha256": "0f0576604c037283d60c60d597e20fd03c4008413f1a233ab602c3dddecd7dc5",
+    "verbatim": false
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/physical_scene_v4_1.py": {
+    "source": "../../../policy/Libero_Agent_Lento/physical_scene_v4_1.py",
+    "source_sha256": "f68978424c61e29eb3f099396c833b8e1541f559aad7cbd23917c68e17052d20",
+    "verbatim": false
+  },
+  "src/collision_cache_r3.py": {
+    "source": "../dual_ttt_v3_seal_run4/collision_cache_r3.py",
+    "source_sha256": "576029d7087fc28ef99d2a09f22f9ba758baa88b574d2a295f694a6ff1e80cc1",
+    "verbatim": true
+  },
+  "src/scene.py": {
+    "source": "../seal_v4_3/scene_v4_3.py",
+    "source_sha256": "5df711940e4c7fe6b9cf91f3fe812ffc5fb4e203a2db3decddb2a2716449586c",
+    "verbatim": false
+  },
+  "src/force_layer_v3_3_wrapper.py": {
+    "source": "../seal_v4_3/force_layer_v3_3_wrapper.py",
+    "source_sha256": "51e2bf341393851e761647e542b83547b33b39c8a4a0527a613e71a0960306e9",
+    "verbatim": true
+  },
+  "src/runtime_lineage_v4_3.py": {
+    "source": "../seal_v4_3/runtime_lineage_v4_3.py",
+    "source_sha256": "3877f5292f80d1c4d2866790f7a86de2271a9b6d59687f8981e2a15204471856",
+    "verbatim": true
+  },
+  "src/material_bridge.py": {
+    "source": "../material_fragile_probe/material_bridge.py",
+    "source_sha256": "a524a298ae770de755981d5d54d7d5977cba8077b542f3aac672ea2b3f353354",
+    "verbatim": true
+  },
+  "src/budget.py": {
+    "source": "../material_fragile_probe/budget_fix/budget.py",
+    "source_sha256": "dbb30e643afa919669d51b491e14999c0d0acce46ae63102abc5804f1b14a05d",
+    "verbatim": true
+  },
+  "prompts/PROMPT_ORIGINAL.txt": {
+    "source": "../material_fragile_probe/PROMPT_ORIGINAL.txt",
+    "source_sha256": "9db2d87d771c882e4bc09caf598ef6d3f8511a67b672c5278e65d607558f0c0f",
+    "verbatim": true
+  },
+  "prompts/PROMPT_MATERIAL_FRAGILE.txt": {
+    "source": "../material_fragile_probe/PROMPT_MATERIAL_FRAGILE.txt",
+    "source_sha256": "915ed9858b55987f5eb0478ad2557467dc4784211783235f97f45865518f7408",
+    "verbatim": true
+  },
+  "src/material_prompt.py": {
+    "source": "../material_fragile_probe/material_prompt.py",
+    "source_sha256": "c087c40830505c6817a831d93687119644265fafcd39a7271f793cba8b15e9cb",
+    "verbatim": false
+  },
+  "src/scene_template.yaml": {
+    "source": "../seal_v4_3_1/online/lento431.yaml",
+    "source_sha256": "c9b34a02e4a9e58d6c55646d7e3a4cc8ffe1a4b44e26b276cfef06117dd3f00d",
+    "verbatim": false
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/control_plane_v3.py": {
+    "source": "../../../policy/Libero_Agent_Lento/control_plane_v3.py",
+    "source_sha256": "54eae2c98c4b384248cced1b45c3ad9c8701570314f89e128b4a1e96c2f64231",
+    "verbatim": false
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/slow_ttt_v3.py": {
+    "source": "../../../policy/Libero_Agent_Lento/slow_ttt_v3.py",
+    "source_sha256": "a882687dae25c8a86aa9b5f89e85f8cf14d04d318245dff2deab48884f63d07f",
+    "verbatim": false
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/dual_lora_gate_hotload.py": {
+    "source": "../../../policy/Libero_Agent_Lento/dual_lora_gate_hotload.py",
+    "source_sha256": "efcbaddb16b0cf4546353685b41ed245fedaebe6bcc2439e6997456dc2474173",
+    "verbatim": false
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/slow_lora_ttt.py": {
+    "source": "../../../policy/Libero_Agent_Lento/slow_lora_ttt.py",
+    "source_sha256": "5e0dda8028b077f6b64910d3a81489c8ffe4eb7fb508f5148776fa41bb7b1e51",
+    "verbatim": false
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/slow_lora_ttt_v2.py": {
+    "source": "../../../policy/Libero_Agent_Lento/slow_lora_ttt_v2.py",
+    "source_sha256": "5aa91c51da7e84c0fa324c0f1ffdfff77f937579df381a8bd8d4cb2a0d246a1c",
+    "verbatim": false
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/slow_lora_ttt_v2_cool.py": {
+    "source": "../../../policy/Libero_Agent_Lento/slow_lora_ttt_v2_cool.py",
+    "source_sha256": "f528d28e7c8fd876641852bedfc8c209b2166e162a4fbcd89f356256e2f6d8cc",
+    "verbatim": false
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/slow_lora_ttt_v2_1.py": {
+    "source": "../../../policy/Libero_Agent_Lento/slow_lora_ttt_v2_1.py",
+    "source_sha256": "3892b1b376468561d0d225938dda81bfe1125a74b2253df6d73dc046aa69c22f",
+    "verbatim": false
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/slow_prompt_memory.py": {
+    "source": "../../../policy/Libero_Agent_Lento/slow_prompt_memory.py",
+    "source_sha256": "f46dc043c991139c0d400a1362b269064d9440e4cd81a4b8b283d9cdd9dbbc8f",
+    "verbatim": false
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/slow_lora_train_v2.py": {
+    "source": "../../../policy/Libero_Agent_Lento/slow_lora_train_v2.py",
+    "source_sha256": "07aea3d47530c24c95ab41e5be23132a06c9c0f995eadfdf0fbd2da50d9ca766",
+    "verbatim": false
+  },
+  "src/XPolicyLab/policy/Libero_Agent_Lento/lora_cpu_precheck_v2_1.py": {
+    "source": "../../../policy/Libero_Agent_Lento/lora_cpu_precheck_v2_1.py",
+    "source_sha256": "16e468972e952736934095e35365fea2810be9e69e1013b6d381bf264680a5a2",
+    "verbatim": false
+  },
+  "src/entry_v4_3_1.py": {
+    "source": "../seal_v4_3_1/entry_v4_3_1.py",
+    "source_sha256": "5d61d1a80b71bdd0d1126bdab23c5a673437a5817129fd2c714fdc3aabf61770",
+    "verbatim": true
+  },
+  "src/correction/ordered_v4_3.py": {
+    "source": "../seal_v4_3/correction/ordered_v4_3.py",
+    "source_sha256": "0e2d1d80d43baccb17c98c80727babeb0078eaf4c89c83d15b453c35fea0cfa2",
+    "verbatim": false
+  },
+  "src/attribution_gate_v4_3.py": {
+    "source": "../seal_v4_3/attribution_gate_v4_3.py",
+    "source_sha256": "e2d971eec92a84eee22eb870b7873aa51e258351cfe84cb6bf6b4a7d5ceccb7d",
+    "verbatim": false
+  },
+  "src/episode.py": {
+    "source": "../material_fragile_probe/episode.py",
+    "source_sha256": "b968fd4e4cccdfeec503bc6cc5f6c7ff3197c9af25e6c5c93c61dcd31bf41b9c",
+    "verbatim": false
+  }
+}

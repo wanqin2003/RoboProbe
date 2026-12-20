@@ -1,0 +1,9 @@
+# 实验索引
+
+每行链接到独立批次。成功率按已评分回合计算。每批的代码提交记录在 run.json 中。
+
+| 批次 | 代码 | 成功 / 已评分 | 成功率 | 视频 | 下载 |
+|---|---|---:|---:|---:|---|
+| [libero-20261220](libero-20261220/README.md) | [v4.3.2 · c3b046be](https://github.com/wanqin2003/RoboProbe/tree/c3b046be585fb611db83253e2430adffff15a7ef) | 31/40 | 77.5% | 40 | [下载](https://github.com/wanqin2003/RoboProbe/releases/tag/libero-20261220) |
+
+[项目首页](../README.md) · [提交新结果](../CONTRIBUTING.md)

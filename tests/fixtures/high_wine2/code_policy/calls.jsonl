@@ -1,0 +1,9 @@
+{"tool": "move_pose", "arguments": {"target": {"query": "top cork of the upright green wine bottle beside the bowl", "camera": "agentview", "offset_xyz": [0, 0, 0.07]}, "gripper": -1}, "cell": 1, "call": 1}
+{"tool": "move_delta", "arguments": {"dxyz": [0, -0.011, -0.095], "gripper": -1}, "cell": 2, "call": 1}
+{"tool": "set_gripper", "arguments": {"gripper": 1, "steps": 20}, "cell": 2, "call": 2}
+{"tool": "move_delta", "arguments": {"dxyz": [0, 0, 0.25], "gripper": "hold"}, "cell": 3, "call": 1}
+{"tool": "move_delta", "arguments": {"dxyz": [0.1, 0, 0.08], "gripper": "hold"}, "cell": 4, "call": 1}
+{"tool": "ground", "arguments": {"query": "center of the flat dark top surface of the cabinet on the left, above its three drawer handles", "camera": "agentview"}, "cell": 5, "call": 1}
+{"tool": "move_delta", "arguments": {"dxyz": [0.04, -0.09, 0], "gripper": "hold"}, "cell": 6, "call": 1}
+{"tool": "move_pose", "arguments": {"target": {"query": "center of the flat dark top surface of the cabinet on the left, above its three drawer handles", "camera": "agentview", "offset_xyz": [0, 0, 0.175]}, "gripper": "hold"}, "cell": 7, "call": 1}
+{"tool": "move_delta", "arguments": {"dxyz": [0, 0, -0.035], "gripper": "hold"}, "cell": 8, "call": 1}

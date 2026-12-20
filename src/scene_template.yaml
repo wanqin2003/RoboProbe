@@ -1,0 +1,122 @@
+name: lento-20261214
+gateway:
+  host: 127.0.0.1
+  port: 18080
+  request_timeout_s: 600
+endpoints:
+  lento:
+    api: openai
+    backend: vllm
+    model: MODEL_ROOT/Lento-1.0
+    host: 127.0.0.1
+    port: 17600
+    gpus:
+    - 0
+    tp: 1
+    dtype: bfloat16
+    gpu_memory_utilization: 0.88
+    max_model_len: 65536
+    max_num_seqs: 2
+    max_num_batched_tokens: 4160
+    enable_prefix_caching: true
+    enable_cuda_graph: true
+    quantization:
+      kv_cache_dtype: bfloat16
+    capabilities:
+    - chat_completions
+    - tool_calling
+    - vision
+    - kv_eviction
+    args:
+      middleware: guard432.Guard
+      served_model_name: RLinf/Lento-1.0
+      default_chat_template_kwargs:
+        enable_thinking: false
+      attention_backend: FLASH_ATTN
+      cudagraph_mode: FULL_AND_PIECEWISE
+      mm_encoder_tp_mode: data
+      prefix_caching_hash_algo: xxhash
+      mm_processor_cache_type: shm
+      allowed_local_media_path: SHM_ROOT
+      tool_call_parser: qwen3_coder
+      reasoning_parser: qwen3
+      mamba_cache_mode: align
+      enable_lora: true
+      max_lora_rank: 16
+      max_loras: 2
+    env:
+      OMP_NUM_THREADS: '1'
+      VLLM_WORKER_MULTIPROC_METHOD: spawn
+      VLLM_ALLOW_RUNTIME_LORA_UPDATING: '1'
+  molmo:
+    api: grounder
+    backend: role_worker
+    adapter: molmo
+    runtime: vllm
+    model: MODEL_ROOT/Molmo2-8B
+    host: 127.0.0.1
+    port: 17601
+    gpus:
+    - 1
+    tp: 1
+    dtype: bfloat16
+    gpu_memory_utilization: 0.4
+    max_model_len: 4096
+    max_num_seqs: 8
+    enable_cuda_graph: true
+    speculative:
+      enabled: true
+      method: point_ngram
+      num_tokens: 7
+      prompt_lookup_min: 2
+      prompt_lookup_max: 3
+    plugins:
+    - molmo_point_ngram
+    capabilities:
+    - ground
+    - ground_surface
+    - verify
+    - point_xy
+    options:
+      max_crops: 6
+      compile_mm_encoder: false
+      rpc_codec: msgpack
+    env:
+      OMP_NUM_THREADS: '1'
+      VLLM_WORKER_MULTIPROC_METHOD: spawn
+  fastseg:
+    api: segmenter
+    backend: role_worker
+    adapter: fast_perception
+    runtime: torch
+    model: FastSAM-x+SigLIP2
+    host: 127.0.0.1
+    port: 17602
+    gpus:
+    - 1
+    tp: 1
+    dtype: bfloat16
+    gpu_memory_utilization: 0.08
+    max_model_len: 64
+    max_num_seqs: 64
+    enable_prefix_caching: false
+    enable_cuda_graph: true
+    capabilities:
+    - perceive
+    - segment
+    - category_batch
+    - mask_rle
+    options:
+      detector_checkpoint: MODEL_ROOT/FastSAM-x.pt
+      matcher_checkpoint: MODEL_ROOT/SigLIP2
+      detector_dtype: fp16
+      prompt_mode: sam3_replace
+      fastsam_cudagraph: true
+      siglip_cudagraph: true
+      rpc_codec: msgpack
+    env:
+      OMP_NUM_THREADS: '1'
+roles:
+  planner: lento
+  grounder: molmo
+  segmenter: fastseg

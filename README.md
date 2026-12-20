@@ -1,45 +1,66 @@
-# RoboProbe v4.3.2 · LIBERO 配对评测
+# RoboProbe
 
-本轮 40 个回合全部完成评分，31 个成功（77.5%）。9 个失败都发生在黑碗任务，终止原因均为 `cell_budget`。三个预设共 8 个初始条件，每个条件都跑了同样的 5 组配置。样本量只支持描述本轮表现，覆盖范围限于这三个任务。
+在 LIBERO 中，用相同任务、初始状态和种子比较 Lento、力反馈、材质判断、提示记忆和在线 LoRA 更新。这里同时维护评测代码、实验协议和逐回合结果。
 
-[逐回合成绩](episodes.csv) · [视频与帧数核验](videos.csv) · [结构化汇总](summary.json) · [校验清单](SHA256SUMS)
+[快速部署](DEPLOY.md) · [全部实验](results/README.md) · [40 个视频](results/libero-20261220/README.md#40-个回合的视频) · [下载结果](https://github.com/wanqin2003/RoboProbe/releases/tag/libero-20261220) · [协作指南](CONTRIBUTING.md) · [版本记录](CHANGELOG.md)
 
-[40 个视频与成绩表 · 11.3 MB](https://github.com/wanqin2003/RoboProbe-v4.3.2-results/releases/download/libero-20261220/RoboProbe-LIBERO-40-20261220.zip) · [完整实验归档 · 1.51 GB](https://github.com/wanqin2003/RoboProbe-v4.3.2-results/releases/download/libero-20261220/RoboProbe-LIBERO-serial-20261219T181354Z-79841-combined.zip)
+## 第一轮配对评测
 
-完整包保留两批轨迹、逐回合报告、部署差异及日志。解压后再展开其中的两个批次 ZIP 即可按回合查阅。
+代码 [v4.3.2](https://github.com/wanqin2003/RoboProbe/tree/v4.3.2) · 2026-12-20 · 八卡 L20D · RLinf/Lento-1.0
 
-## 对照结果
+每组运行 4 个黑碗初态、2 个高位酒瓶初态和 2 个牛奶初态。下表为成功回合数与已评分回合数。点击组别可查看该组录像。
 
-| 组别 | 方法 | 黑碗 | 酒瓶 | 牛奶 | 总成功 | 平均算法耗时 |
+| 组别 | 配置 | 黑碗 | 酒瓶 | 牛奶 | 合计 | 成功率 |
 |---|---|---:|---:|---:|---:|---:|
-| A | Lento 原生 | 1/4 | 2/2 | 2/2 | 5/8 | 237.15 秒 |
-| B | Force v3.2 | 4/4 | 2/2 | 2/2 | 8/8 | 192.45 秒 |
-| B+ | Force v3.3 与材质锁定 | 1/4 | 2/2 | 2/2 | 5/8 | 251.99 秒 |
-| D-Prompt | B+ 与提示记忆 | 3/4 | 2/2 | 2/2 | 7/8 | 256.41 秒 |
-| D-LoRA | B+ 与 LoRA 更新 | 2/4 | 2/2 | 2/2 | 6/8 | 230.51 秒 |
+| [A](results/libero-20261220/videos/A) | Lento 原生 | 1/4 | 2/2 | 2/2 | 5/8 | 62.5% |
+| [B](results/libero-20261220/videos/B) | Force v3.2 | 4/4 | 2/2 | 2/2 | 8/8 | 100% |
+| [B+](results/libero-20261220/videos/B-plus) | Force v3.3、材质锁定与预算 | 1/4 | 2/2 | 2/2 | 5/8 | 62.5% |
+| [D-Prompt](results/libero-20261220/videos/D-Prompt) | B+ 加提示记忆 | 3/4 | 2/2 | 2/2 | 7/8 | 87.5% |
+| [D-LoRA](results/libero-20261220/videos/D-LoRA) | B+ 加 LoRA 更新 | 2/4 | 2/2 | 2/2 | 6/8 | 75% |
 
-## 40 个回合的视频
+共 40 个回合，31 个成功。9 个失败都在黑碗任务中耗尽了代码执行预算（`cell_budget`）。五组的得分差异全部来自这 4 个黑碗初态，无法据此推断在整个 LIBERO 上的优劣。原生成功、接触与显式释放需分开解读。
 
-点击成功或失败即可查看对应的 MP4。每行对应同一任务、初态和随机种子。每个配置的三个任务流相互独立，流内顺序运行。
+[逐回合数据](results/libero-20261220/episodes.csv) · [结构化汇总](results/libero-20261220/summary.json) · [对照视频与部署差异](results/libero-20261220/README.md) · [运行版本与时间](results/libero-20261220/run.json)
 
-| 任务 | 初态 | 种子 | A | B | B+ | D-Prompt | D-LoRA |
-|---|---:|---:|---|---|---|---|---|
-| black_bowl | 40 | 7 | [失败](videos/A/black_bowl_init40_seed07.mp4) | [成功](videos/B/black_bowl_init40_seed07.mp4) | [失败](videos/B-plus/black_bowl_init40_seed07.mp4) | [成功](videos/D-Prompt/black_bowl_init40_seed07.mp4) | [失败](videos/D-LoRA/black_bowl_init40_seed07.mp4) |
-| black_bowl | 41 | 8 | [失败](videos/A/black_bowl_init41_seed08.mp4) | [成功](videos/B/black_bowl_init41_seed08.mp4) | [失败](videos/B-plus/black_bowl_init41_seed08.mp4) | [失败](videos/D-Prompt/black_bowl_init41_seed08.mp4) | [成功](videos/D-LoRA/black_bowl_init41_seed08.mp4) |
-| black_bowl | 42 | 9 | [失败](videos/A/black_bowl_init42_seed09.mp4) | [成功](videos/B/black_bowl_init42_seed09.mp4) | [失败](videos/B-plus/black_bowl_init42_seed09.mp4) | [成功](videos/D-Prompt/black_bowl_init42_seed09.mp4) | [成功](videos/D-LoRA/black_bowl_init42_seed09.mp4) |
-| black_bowl | 43 | 10 | [成功](videos/A/black_bowl_init43_seed10.mp4) | [成功](videos/B/black_bowl_init43_seed10.mp4) | [成功](videos/B-plus/black_bowl_init43_seed10.mp4) | [成功](videos/D-Prompt/black_bowl_init43_seed10.mp4) | [失败](videos/D-LoRA/black_bowl_init43_seed10.mp4) |
-| high_wine | 0 | 7 | [成功](videos/A/high_wine_init00_seed07.mp4) | [成功](videos/B/high_wine_init00_seed07.mp4) | [成功](videos/B-plus/high_wine_init00_seed07.mp4) | [成功](videos/D-Prompt/high_wine_init00_seed07.mp4) | [成功](videos/D-LoRA/high_wine_init00_seed07.mp4) |
-| high_wine | 1 | 8 | [成功](videos/A/high_wine_init01_seed08.mp4) | [成功](videos/B/high_wine_init01_seed08.mp4) | [成功](videos/B-plus/high_wine_init01_seed08.mp4) | [成功](videos/D-Prompt/high_wine_init01_seed08.mp4) | [成功](videos/D-LoRA/high_wine_init01_seed08.mp4) |
-| milk | 0 | 7 | [成功](videos/A/milk_init00_seed07.mp4) | [成功](videos/B/milk_init00_seed07.mp4) | [成功](videos/B-plus/milk_init00_seed07.mp4) | [成功](videos/D-Prompt/milk_init00_seed07.mp4) | [成功](videos/D-LoRA/milk_init00_seed07.mp4) |
-| milk | 1 | 8 | [成功](videos/A/milk_init01_seed08.mp4) | [成功](videos/B/milk_init01_seed08.mp4) | [成功](videos/B-plus/milk_init01_seed08.mp4) | [成功](videos/D-Prompt/milk_init01_seed08.mp4) | [成功](videos/D-LoRA/milk_init01_seed08.mp4) |
+## 从代码开始
 
-## 运行和解释
+用 Git 完整克隆。以下命令只检查文件、生成任务计划和复核结果，不启动模型或仿真服务。
 
-- 北京时间 2026-12-20 02:13:54 至 06:25:05，含冷启动、排障和归档。使用八卡 L20D 开发机与 RLinf/Lento-1.0。首批完成 32 个回合，D-LoRA 在首批进入环境前遇到显存限制。为其 Worker 分配独立 GPU 后补齐 8 个回合。此前单独运行的 A 组冒烟未计入。
-- 本轮仓库评分与原生成功标志一致。31 个成功回合中有 19 个结束时仍记录到夹爪接触，成功与显式释放应分开判断。A 只有控制步记录，其余组另有 500 Hz 记录。
-- 共 1,505 次模型调用，28,093 个控制步。逐一解码计数得到 28,011 帧，23 条录像中的 82 步差额全部对应称重去皮时的悬停步。每回合保留一份常规视频，未开启额外渲染。
-- 五个组共享同一组任务和初态。高位酒瓶与牛奶均为每组 2/2，全部组间差异都来自黑碗的 4 个初态。没有遍历 LIBERO 全套任务。
+```bash
+git clone https://github.com/wanqin2003/RoboProbe.git
+cd RoboProbe
+python3 -B launch.py verify
+python3 -B launch.py plan --group A --task black_bowl --stream-id inspect
+python3 -B scripts/results.py check
+```
 
-## 来源
+`verify` 校验 v4.3.2 锁定的 214 项输入。默认黑碗计划包含初态 40–43、种子 7–10。计划里的模型和输出路径需要按机器配置。
 
-[评测源码 c3b046be](https://github.com/Sunzr25/RoboProbe-v4.3.2/tree/c3b046be585fb611db83253e2430adffff15a7ef) · [预设与组别](https://github.com/Sunzr25/RoboProbe-v4.3.2/blob/c3b046be585fb611db83253e2430adffff15a7ef/src/settings.py#L15-L23) · [部署说明](https://github.com/Sunzr25/RoboProbe-v4.3.2/blob/c3b046be585fb611db83253e2430adffff15a7ef/DEPLOY.md)
+### 运行真实评测
+
+先按 [部署指南](DEPLOY.md) 配好 Linux、CUDA、LIBERO、RPent、RLinf、RUAInfer、三套 Python 环境与外部权重，核对卡号、端口和内存。部署服务就绪后，可在使用相同配置的终端运行一个回合。
+
+```bash
+"$LENTO_ROBOT_PYTHON" -B launch.py run \
+  --group A --task black_bowl --episodes 1 --init 40 --seed 7 \
+  --stream-id "a-bowl-$(date -u +%Y%m%dT%H%M%SZ)"
+```
+
+每条新任务流使用唯一 ID。保留每个回合的 `report.json`、`termination.json` 和实际代码提交。D-LoRA 还需独立检查 Worker 显存。第一轮在 L20D 上为 Worker 单独分配 GPU，具体改动随[实验归档](https://github.com/wanqin2003/RoboProbe/releases/tag/libero-20261220)保存。原版部署参数保留在源码中。
+
+## 仓库导航
+
+| 入口 | 用途 |
+|---|---|
+| [launch.py](launch.py) · [src/settings.py](src/settings.py) | 命令、五组策略、初态和种子 |
+| [src/runner.py](src/runner.py) · [src/episode.py](src/episode.py) | 任务流执行与回合评分 |
+| [prompts](prompts/) · [environment](environment/) | 提示模板、依赖及外部源码版本 |
+| [tests](tests/) · [audit](audit/) · [发布记录](RELEASE_V4_3_2_SUMMARY.md) | 离线测试、原始校验材料与局限 |
+| [scripts/results.py](scripts/results.py) · [results](results/README.md) | 按批次导入成绩和校验历史结果 |
+| [Releases](https://github.com/wanqin2003/RoboProbe/releases) | 轻量结果包及完整运行归档 |
+
+## 协作与来源
+
+开发和评测统一以本仓库 `main` 为起点。代码使用 `vX.Y.Z` 标签，实验按批次写入 `results/<run-id>/`，每次保留代码提交号与校验值。具体步骤见[协作指南](CONTRIBUTING.md)。
+
+原始实现来自 [Sunzr25/RoboProbe-v4.3.2](https://github.com/Sunzr25/RoboProbe-v4.3.2/tree/c3b046be585fb611db83253e2430adffff15a7ef)，原作者提交历史与 [Apache-2.0 许可](LICENSE)一并保留。外部模型、数据及第三方组件遵循各自的许可。

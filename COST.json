@@ -1,0 +1,13 @@
+{
+ "start_ns": 424333665990334,
+ "end_ns": 425162080226817,
+ "elapsed_ns": 828414236483,
+ "estimated": false,
+ "unaccounted_ns": 0,
+ "segments_ns": {
+  "initial_preparation": 23056906643,
+  "inventory_integration_tests": 672857872546,
+  "final_hash_and_relocation": 132493602941,
+  "summary": 5854353
+ }
+}

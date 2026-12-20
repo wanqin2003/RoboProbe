@@ -1,0 +1,13 @@
+{"tool": "move_pose", "arguments": {"target": {"query": "center of the black patterned bowl between the white red-rimmed plate and the silver ramekin, not the bowl farther right", "camera": "agentview", "offset_xyz": [0, 0, 0.15]}, "gripper": -1}, "cell": 1, "call": 1}
+{"tool": "move_pose", "arguments": {"target": {"query": "leftmost rim edge of the black patterned bowl in the wrist image, at the nine o'clock position, not the plate", "camera": "wrist", "offset_xyz": [0, 0, 0.06]}, "gripper": -1}, "cell": 2, "call": 1}
+{"tool": "move_delta", "arguments": {"dxyz": [0, 0, -0.035], "gripper": -1}, "cell": 3, "call": 1}
+{"tool": "set_gripper", "arguments": {"gripper": 1, "steps": 20}, "cell": 4, "call": 1}
+{"tool": "move_delta", "arguments": {"dxyz": [0, 0, 0.12], "gripper": "hold"}, "cell": 4, "call": 2}
+{"tool": "move_delta", "arguments": {"dxyz": [0, 0, 0.09], "gripper": -1}, "cell": 5, "call": 1}
+{"tool": "ground", "arguments": {"query": "leftmost yellow rim of the black patterned bowl, at nine o'clock, not the table or plate", "camera": "wrist"}, "cell": 5, "call": 2}
+{"tool": "move_pose", "arguments": {"target": {"query": "leftmost yellow rim of the black patterned bowl, at nine o'clock, not the table or plate", "camera": "wrist", "offset_xyz": [0, 0, 0.015]}, "gripper": -1, "tol": 0.003}, "cell": 6, "call": 1}
+{"tool": "set_gripper", "arguments": {"gripper": 1, "steps": 25}, "cell": 7, "call": 1}
+{"tool": "move_delta", "arguments": {"dxyz": [0, 0, 0.1], "gripper": "hold"}, "cell": 7, "call": 2}
+{"tool": "move_pose", "arguments": {"target": {"query": "center of the white plate with red concentric rim rings", "camera": "agentview", "offset_xyz": [0, 0.05, 0.12]}, "gripper": "hold", "tol": 0.004}, "cell": 8, "call": 1}
+{"tool": "move_delta", "arguments": {"dxyz": [0, 0, -0.075], "gripper": "hold"}, "cell": 9, "call": 1}
+{"tool": "set_gripper", "arguments": {"gripper": -1, "steps": 20}, "cell": 10, "call": 1}

@@ -1,0 +1,14 @@
+{
+  "run": "libero-20261220",
+  "commit": "c3b046be585fb611db83253e2430adffff15a7ef",
+  "version": "4.3.2",
+  "release": "libero-20261220",
+  "started": "2026-12-20T02:13:54+08:00",
+  "finished": "2026-12-20T06:25:05+08:00",
+  "hardware": "8 x NVIDIA L20D",
+  "model": "RLinf/Lento-1.0",
+  "batches": ["serial-20261219T181354Z-79841", "serial-20261219T212332Z-89965"],
+  "episodes": 40,
+  "successes": 31,
+  "videos": 40
+}

@@ -1,0 +1,12 @@
+{
+  "version": "3.2",
+  "frozen_before_fresh_LLM": true,
+  "source_sha256": {
+    "force_detector_v3_2.py": "0d5753c5c7d41c48fd18052cc5bb0f743bc7fb8677934dd731d3d16d042535aa",
+    "active_force_layer_v3_2.py": "cdb9c547a81db451561dd98c5bd77757ac7009e04f0ed2252f6b72490dbad7d7",
+    "mujoco_force_adapter_v3_2.py": "e24d91201441af2f9c2df4788ddad0d29bf65b93f55b56d855114a110c0a39f5",
+    "pear_force_semantics_v3_2.py": "0411146a0ea4a32ad40434905f1e238f5b50c6cac1fdedc9dc2c7f46cf6c8314",
+    "pear_active_adapter_v3_2.py": "af10e27011608b7b9752ecba8e3752aafdca5a2a6c38d9af137c0c3218fb1185",
+    "contact_motion_controller_v3_2.py": "22e0b5def78fc05224b0f942d4a6f2c4898eaa4a956dbd56822c5f62df169099"
+  }
+}
