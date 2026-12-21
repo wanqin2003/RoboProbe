@@ -1,0 +1,88 @@
+{
+  "schema": "physical_scene.v4.1",
+  "target_object": "akita_black_bowl_1",
+  "mass_before_kg": 0.005591296580799999,
+  "mass_after_kg": 0.3,
+  "inertia_scale": 53.654817923658804,
+  "inertia_scaled_proportionally": true,
+  "live_state_preserved": true,
+  "constants_refreshed_with_scratch_data": true,
+  "friction_factor": 0.35,
+  "finger_contact_geoms": [
+    "gripper0_right_hand_collision",
+    "gripper0_right_finger1_collision",
+    "gripper0_right_finger1_pad_collision",
+    "gripper0_right_finger2_collision",
+    "gripper0_right_finger2_pad_collision"
+  ],
+  "finger_friction_before": [
+    [
+      1.0,
+      0.005,
+      0.0001
+    ],
+    [
+      1.0,
+      0.005,
+      0.0001
+    ],
+    [
+      2.0,
+      0.05,
+      0.0001
+    ],
+    [
+      1.0,
+      0.005,
+      0.0001
+    ],
+    [
+      2.0,
+      0.05,
+      0.0001
+    ]
+  ],
+  "finger_friction_after": [
+    [
+      0.35,
+      0.005,
+      0.0001
+    ],
+    [
+      0.35,
+      0.005,
+      0.0001
+    ],
+    [
+      0.7,
+      0.05,
+      0.0001
+    ],
+    [
+      0.35,
+      0.005,
+      0.0001
+    ],
+    [
+      0.7,
+      0.05,
+      0.0001
+    ]
+  ],
+  "physics_law_selfcheck": {
+    "passed": true,
+    "free_fall_accel": [
+      -1.2634822377232938e-17,
+      5.8982236115483015e-21,
+      -9.81
+    ],
+    "force_N": 0.3,
+    "force_delta_accel": [
+      1.0,
+      -1.4467413183092945e-17,
+      0.0
+    ]
+  },
+  "gt_access_scope": "OOD setup and offline scoring only; no handles supplied to the physical belief or slow updater",
+  "kind": "semantic"
+}

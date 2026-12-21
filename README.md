@@ -4,6 +4,18 @@
 
 [快速部署](DEPLOY.md) · [全部实验](results/README.md) · [首轮 40 个视频](results/libero-20261220/README.md#40-个回合的视频) · [首轮下载](https://github.com/wanqin2003/RoboProbe/releases/tag/libero-20261220) · [协作指南](CONTRIBUTING.md) · [版本记录](CHANGELOG.md)
 
+## v4.3.4 · 黑碗复测与重力补偿
+
+[实验结果](results/libero-v434-black-bowl/README.md) · [四档前馈分析](results/libero-v434-black-bowl/diagnostics/ANALYSIS.md) · [16 个视频](results/libero-v434-black-bowl/VIDEOS.md) · [用独立目录运行修复版](experiments/v4.3.4/README.md) · [下载 ZIP](https://github.com/wanqin2003/RoboProbe/releases/download/libero-v434-black-bowl/RoboProbe-LIBERO-v4.3.4-black-bowl.zip)
+
+| 黑碗任务 | v4.3.3 | v4.3.4 | 改动 |
+|---|---:|---:|---|
+| B | 7/8 | — | 历史参照，未重跑 |
+| B+ | 1/8 | 4/8 | 恢复官方提示词和 API 描述 |
+| D-LoRA | 4/8 | 6/8 | 同上，另修复跨流卸载与权重切换 |
+
+两条独立冷启动流中共有 6 个回合的 100 条 Planner 回复来自已接受权重。相同输入的切换探针确认输出概率改变且回切可复现。16 个正式回合保留 1.0 倍前馈。另做 44 个 CPU 放置段复放对照，0.5 倍在新 B+ 的 8 段中全部确认接触。整任务成功率仍需独立闭环验证。仓库根目录保留冻结的 v4.3.2。
+
 ## v4.3.3 · 168 回合消融
 
 [完整报告](results/libero-v433-10pct/ABLATION_1_10_REPORT.md) · [168 个视频按初态对照](results/libero-v433-10pct/VIDEOS.md) · [逐回合数据](results/libero-v433-10pct/episodes.csv) · [下载 ZIP](https://github.com/wanqin2003/RoboProbe/releases/download/libero-v433-10pct/RoboProbe-LIBERO-v4.3.3-168.zip) · [代码差异与回归](experiments/v4.3.3/README.md)

@@ -1,0 +1,23 @@
+{
+  "run": "libero-v434-black-bowl",
+  "version": "4.3.4",
+  "release": "libero-v434-black-bowl",
+  "commit": "e0b6b0747dbc3a4cc7dc8b8db5d0d9ece4135a15",
+  "tools_commit": "908f00d0337afeb37ef03c5c49b1e93b65cf9b12",
+  "code_subdirectory": "experiments/v4.3.4",
+  "baseline": "libero-v433-10pct",
+  "source_sha256": "f06b1a9bff540569c017bd8306f17f9439d84c1740be6267d5dd5c8cac3c6c1f",
+  "started": "2026-12-21T03:00:45.745769+00:00",
+  "finished": "2026-12-21T05:11:41.984488+00:00",
+  "elapsed_ns": 7856238841716,
+  "eval_elapsed_ns": 6441638702164,
+  "hardware": "8 x NVIDIA L20D",
+  "model": "RLinf/Lento-1.0",
+  "streams": 4,
+  "episodes": 16,
+  "successes": 10,
+  "truncated": 6,
+  "videos": 16,
+  "task": "black_bowl",
+  "audit_passed": true
+}

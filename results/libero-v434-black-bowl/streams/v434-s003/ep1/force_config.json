@@ -1,0 +1,112 @@
+{
+  "version": "3.2",
+  "source_sha256": {
+    "force_detector_v3_2.py": "0d5753c5c7d41c48fd18052cc5bb0f743bc7fb8677934dd731d3d16d042535aa",
+    "active_force_layer_v3_2.py": "cdb9c547a81db451561dd98c5bd77757ac7009e04f0ed2252f6b72490dbad7d7",
+    "mujoco_force_adapter_v3_2.py": "e24d91201441af2f9c2df4788ddad0d29bf65b93f55b56d855114a110c0a39f5",
+    "pear_force_semantics_v3_2.py": "0411146a0ea4a32ad40434905f1e238f5b50c6cac1fdedc9dc2c7f46cf6c8314",
+    "pear_active_adapter_v3_2.py": "af10e27011608b7b9752ecba8e3752aafdca5a2a6c38d9af137c0c3218fb1185",
+    "contact_motion_controller_v3_2.py": "22e0b5def78fc05224b0f942d4a6f2c4898eaa4a956dbd56822c5f62df169099"
+  },
+  "calibration_sha256": "36e2bad894b050be8c7edbfa9936c06b60c9f0d9e7a5f02aba518dc30059f95f",
+  "calibration": {
+    "schema": "empty-gripper-calibration/v1",
+    "at_utc": "2026-12-11T02:09:37.819820+00:00",
+    "source": "scripted air closure; final300ms encoders/actuator readings only",
+    "LLM_calls": 0,
+    "GT_read": false,
+    "empty_gap_mm": 0.999565027432519,
+    "empty_gap_range_mm": [
+      0.9995366450767157,
+      0.9996552531807255
+    ],
+    "max_tail_finger_speed_mps": 7.557373249720882e-06,
+    "empty_effort_abs_N": [
+      0.49939129018353173,
+      0.5001779562961695
+    ],
+    "q_min": [
+      -2.8973,
+      -1.7628,
+      -2.8973,
+      -3.0718,
+      -2.8973,
+      -0.0175,
+      -2.8973
+    ],
+    "q_max": [
+      2.8973,
+      1.7628,
+      2.8973,
+      -0.0698,
+      2.8973,
+      3.7525,
+      2.8973
+    ],
+    "finger_actuator_force_ranges": [
+      [
+        -20.0,
+        20.0
+      ],
+      [
+        -20.0,
+        20.0
+      ]
+    ],
+    "passed": true
+  },
+  "threshold_overrides": {},
+  "filter_overrides": {},
+  "tare_overrides": {},
+  "detector_config": {
+    "observer_gain": 15.0,
+    "limit_margin_rad": 0.05,
+    "limit_full_mask_rad": 0.005,
+    "limit_recovery_s": 0.2,
+    "finger_margin_m": 0.003,
+    "finger_stop_mps": 0.0025,
+    "finger_dwell_s": 0.01,
+    "finger_force_fraction": 0.08,
+    "finger_baseline_fraction_cap": 0.02,
+    "finger_release_dwell_s": 0.05,
+    "noise_std_floor_Nm": 0.15,
+    "damping": 0.01,
+    "collision_high_Nm": 6.0,
+    "stall_threshold": 0.7,
+    "collision_dwell_s": 0.01,
+    "contact_force_N": 2.0,
+    "contact_dwell_s": 0.006,
+    "e_ref_m": 0.015,
+    "v_ref_mps": 0.05,
+    "lift_distance_m": 0.015,
+    "tare_window_s": 0.2,
+    "tare_max_ee_speed_mps": 0.025,
+    "tare_max_joint_speed_rps": 0.2,
+    "tare_min_lift_distance_m": 0.05,
+    "gripper_mode": "force_platform",
+    "hold_baseline_stop_mps": 0.0005,
+    "hold_baseline_dwell_s": 0.05,
+    "slip_empty_margin_m": 0.0015,
+    "slip_collapse_m": 0.002,
+    "slip_dwell_s": 0.03,
+    "angular_error_ref_rad": 0.15,
+    "angular_speed_ref_rps": 0.15,
+    "interaction_progress_m": 0.001,
+    "interaction_stall_s": 0.3
+  },
+  "active_config": {
+    "contact_stiffness_ratio": 0.35,
+    "retreat_distance_m": 0.005,
+    "expected_approach_speed_mps": 0.03,
+    "terminal_approach_distance_m": 0.07
+  },
+  "physics_hz": 500.0,
+  "nominal_xml_sha256": "31a1d934b7c1a08da7a5f20691a44e2094a3278f37b4b51856886e447dc2d19c",
+  "gt_used_for_online_decisions": false,
+  "bridge_source_sha256": "87ace2719ed6b0e27c596f2ba2a6a5e3ec1f18e3ccba0078e6d0f07b0c959132",
+  "post_tare_observation_refresh": true,
+  "before_step_calls": 525,
+  "after_step_calls": 525,
+  "physical_steps": 13876,
+  "macros": 19
+}

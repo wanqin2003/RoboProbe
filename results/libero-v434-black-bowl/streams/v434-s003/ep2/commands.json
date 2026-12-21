@@ -1,0 +1,47 @@
+[
+  {
+    "frame": 1929,
+    "arguments": {
+      "gripper": 1,
+      "steps": 20
+    },
+    "before": false,
+    "state": "close",
+    "fragile": false,
+    "explicit": false,
+    "error": false,
+    "event": "GRASP_EMPTY",
+    "end": 2328,
+    "after": false
+  },
+  {
+    "frame": 4953,
+    "arguments": {
+      "gripper": 1,
+      "steps": 20
+    },
+    "before": false,
+    "state": "close",
+    "fragile": false,
+    "explicit": false,
+    "error": false,
+    "event": "GRASP_CONFIRMED",
+    "end": 5453,
+    "after": false
+  },
+  {
+    "frame": 8763,
+    "arguments": {
+      "gripper": 1,
+      "steps": 25
+    },
+    "before": false,
+    "state": "close",
+    "fragile": false,
+    "explicit": false,
+    "error": false,
+    "event": "GRASP_CONFIRMED",
+    "end": 9388,
+    "after": false
+  }
+]

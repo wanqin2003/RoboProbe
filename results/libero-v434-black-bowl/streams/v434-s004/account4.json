@@ -1,0 +1,22 @@
+{
+  "start_ns": 3515565703706819,
+  "episode": 4,
+  "init": 47,
+  "seed": 14,
+  "group": "D-LoRA",
+  "stream": "v434-s004",
+  "worker_s": 0.0,
+  "update": "skipped_attribution",
+  "exit": 1,
+  "model": "v3-v434-s004-ep1-g1",
+  "termination": {
+    "planner_rounds": 25,
+    "truncated": true,
+    "error": false
+  },
+  "update_start_ns": 3515993185276506,
+  "rollback": false,
+  "update_end_ns": 3515993889839275,
+  "end_ns": 3515993889842225,
+  "planner_responses": 25
+}

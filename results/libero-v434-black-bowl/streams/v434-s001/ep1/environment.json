@@ -1,0 +1,32 @@
+{
+  "suite": "libero_spatial",
+  "task_id": 0,
+  "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+  "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+  "init_id": 40,
+  "seed": 7,
+  "bddl_sha256": "9b59eb1287802868ad9bc78d58e6d36d4ba31134e679cfdbdf4b0feb660c959b",
+  "init_state_sha256": "bc6923b7fe71c729548dee2786142701ea693c2393518b193fe72736fe21e3ad",
+  "suite_class": "libero.libero.benchmark.LIBERO_SPATIAL",
+  "benchmark_source_sha256": "9c07414d4c75f5de50d9c8b3fefbda81ae72b3eae158c1af1d115e77063efd18",
+  "runtime_versions": {
+    "libero": "source checkout (not packaged)",
+    "robosuite": "1.5.2",
+    "mujoco": "3.3.0",
+    "numpy": "1.26.4",
+    "openai": "3.68.0"
+  },
+  "reset_protocol": "libero_worker_hard_reset_seed_v2",
+  "action_dimensions": {
+    "arm_dim": [
+      6
+    ],
+    "ee_dim": [
+      1
+    ]
+  },
+  "warmup_steps": 15,
+  "controller": "OSC_POSE",
+  "control_freq": 20,
+  "coordinate_contract": "world metres, official RPent Lento primitives"
+}

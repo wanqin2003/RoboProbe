@@ -1,0 +1,16 @@
+{
+  "task": "black_bowl",
+  "native": null,
+  "group": "D-LoRA",
+  "sid": "v434-s004",
+  "episode": 3,
+  "init": 46,
+  "seed": 13,
+  "active": {
+    "group": "D-LoRA",
+    "prefix": "v3-v434-s004-",
+    "model": "v3-v434-s004-ep1-g1",
+    "version": 1,
+    "generation": 1
+  }
+}

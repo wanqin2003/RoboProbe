@@ -1,0 +1,16 @@
+{
+  "task": "black_bowl",
+  "native": null,
+  "group": "D-LoRA",
+  "sid": "v434-s004",
+  "episode": 1,
+  "init": 44,
+  "seed": 11,
+  "active": {
+    "group": "D-LoRA",
+    "prefix": "v3-v434-s004-",
+    "model": "RLinf/Lento-1.0",
+    "version": 0,
+    "generation": 1
+  }
+}

@@ -1,0 +1,940 @@
+[
+  {
+    "sequence": 1,
+    "tool": "move_pose",
+    "cell": 1,
+    "call": 1,
+    "arguments": {
+      "target": {
+        "query": "center of the black patterned bowl between the white red-rimmed plate and the small silver ramekin, not the bowl farther right",
+        "camera": "agentview",
+        "offset_xyz": [
+          0,
+          0,
+          0.15
+        ]
+      },
+      "gripper": -1
+    },
+    "query": "center of the black patterned bowl between the white red-rimmed plate and the small silver ramekin, not the bowl farther right",
+    "result_pose": {
+      "object_id": "pose-1",
+      "xyz_m": [
+        -0.0861942777556971,
+        0.2128941578130603,
+        0.9091868770466661
+      ]
+    },
+    "input_pose": null,
+    "observation_id": "sensor_645bc0435dce43fa944bf554cc014ff2",
+    "event": "FREE_DONE",
+    "ancestor": {
+      "query": "center of the black patterned bowl between the white red-rimmed plate and the small silver ramekin, not the bowl farther right",
+      "cell": 1,
+      "call": 1,
+      "call_index": 0,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 2,
+    "tool": "move_pose",
+    "cell": 2,
+    "call": 1,
+    "arguments": {
+      "target": {
+        "query": "center of the interior floor of the black patterned bowl directly below the red-rimmed plate",
+        "camera": "wrist",
+        "offset_xyz": [
+          0,
+          0,
+          0.025
+        ]
+      },
+      "gripper": -1
+    },
+    "query": "center of the interior floor of the black patterned bowl directly below the red-rimmed plate",
+    "result_pose": {
+      "object_id": "pose-2",
+      "xyz_m": [
+        -0.062122389803353474,
+        0.21361813554195858,
+        0.9637162931356307
+      ]
+    },
+    "input_pose": null,
+    "observation_id": null,
+    "event": "UNEXPECTED_COLLISION",
+    "ancestor": {
+      "query": "center of the interior floor of the black patterned bowl directly below the red-rimmed plate",
+      "cell": 2,
+      "call": 1,
+      "call_index": 1,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 3,
+    "tool": "move_delta",
+    "cell": 3,
+    "call": 1,
+    "arguments": {
+      "dxyz": [
+        0,
+        0,
+        0.065
+      ],
+      "gripper": -1
+    },
+    "query": null,
+    "result_pose": {
+      "object_id": "pose-3",
+      "xyz_m": [
+        -0.06214339275853662,
+        0.21381595445692,
+        1.0257603609127814
+      ]
+    },
+    "input_pose": null,
+    "observation_id": null,
+    "event": "FREE_DONE",
+    "ancestor": {
+      "query": "center of the interior floor of the black patterned bowl directly below the red-rimmed plate",
+      "cell": 2,
+      "call": 1,
+      "call_index": 1,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 4,
+    "tool": "move_delta",
+    "cell": 4,
+    "call": 1,
+    "arguments": {
+      "dxyz": [
+        0,
+        0,
+        -0.085
+      ],
+      "gripper": -1
+    },
+    "query": null,
+    "result_pose": {
+      "object_id": "pose-4",
+      "xyz_m": [
+        -0.05911658297801497,
+        0.21467048651083198,
+        0.9603752578625956
+      ]
+    },
+    "input_pose": null,
+    "observation_id": null,
+    "event": "FREE_DONE",
+    "ancestor": {
+      "query": "center of the interior floor of the black patterned bowl directly below the red-rimmed plate",
+      "cell": 2,
+      "call": 1,
+      "call_index": 1,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 5,
+    "tool": "set_gripper",
+    "cell": 5,
+    "call": 1,
+    "arguments": {
+      "gripper": 1,
+      "steps": 30
+    },
+    "query": null,
+    "result_pose": {
+      "object_id": "pose-5",
+      "xyz_m": [
+        -0.05911448731687548,
+        0.21502686729187404,
+        0.9608126856775172
+      ]
+    },
+    "input_pose": null,
+    "observation_id": null,
+    "event": "GRASP_EMPTY",
+    "ancestor": {
+      "query": "center of the interior floor of the black patterned bowl directly below the red-rimmed plate",
+      "cell": 2,
+      "call": 1,
+      "call_index": 1,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 6,
+    "tool": "move_delta",
+    "cell": 6,
+    "call": 1,
+    "arguments": {
+      "dxyz": [
+        0,
+        0,
+        0.12
+      ],
+      "gripper": -1
+    },
+    "query": null,
+    "result_pose": {
+      "object_id": "pose-6",
+      "xyz_m": [
+        -0.05951754049367654,
+        0.2150575700139209,
+        1.0786309073252318
+      ]
+    },
+    "input_pose": null,
+    "observation_id": null,
+    "event": "FREE_DONE",
+    "ancestor": {
+      "query": "center of the interior floor of the black patterned bowl directly below the red-rimmed plate",
+      "cell": 2,
+      "call": 1,
+      "call_index": 1,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 7,
+    "tool": "move_pose",
+    "cell": 7,
+    "call": 1,
+    "arguments": {
+      "target": {
+        "query": "rightmost rim edge of the black patterned bowl below the red-rimmed plate in the wrist image",
+        "camera": "wrist",
+        "offset_xyz": [
+          0,
+          0,
+          0.07
+        ]
+      },
+      "gripper": -1
+    },
+    "query": "rightmost rim edge of the black patterned bowl below the red-rimmed plate in the wrist image",
+    "result_pose": {
+      "object_id": "pose-7",
+      "xyz_m": [
+        -0.05959871906044787,
+        0.1594328869663228,
+        0.9486398566328518
+      ]
+    },
+    "input_pose": null,
+    "observation_id": "sensor_db20faffa0f24bb3a9a344d2456a65bd",
+    "event": "FREE_DONE",
+    "ancestor": {
+      "query": "rightmost rim edge of the black patterned bowl below the red-rimmed plate in the wrist image",
+      "cell": 7,
+      "call": 1,
+      "call_index": 6,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 8,
+    "tool": "move_delta",
+    "cell": 8,
+    "call": 1,
+    "arguments": {
+      "dxyz": [
+        0,
+        -0.005,
+        -0.085
+      ],
+      "gripper": -1
+    },
+    "query": null,
+    "result_pose": {
+      "object_id": "pose-8",
+      "xyz_m": [
+        -0.058900289315009166,
+        0.15927062366639028,
+        0.9443277028700562
+      ]
+    },
+    "input_pose": null,
+    "observation_id": null,
+    "event": "FREE_DONE",
+    "ancestor": {
+      "query": "rightmost rim edge of the black patterned bowl below the red-rimmed plate in the wrist image",
+      "cell": 7,
+      "call": 1,
+      "call_index": 6,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 9,
+    "tool": "set_gripper",
+    "cell": 9,
+    "call": 1,
+    "arguments": {
+      "gripper": 1,
+      "steps": 30
+    },
+    "query": null,
+    "result_pose": {
+      "object_id": "pose-9",
+      "xyz_m": [
+        -0.059133369882643914,
+        0.16083355718983483,
+        0.943324583969538
+      ]
+    },
+    "input_pose": null,
+    "observation_id": null,
+    "event": "GRASP_CONFIRMED",
+    "ancestor": {
+      "query": "rightmost rim edge of the black patterned bowl below the red-rimmed plate in the wrist image",
+      "cell": 7,
+      "call": 1,
+      "call_index": 6,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 10,
+    "tool": "move_delta",
+    "cell": 9,
+    "call": 2,
+    "arguments": {
+      "dxyz": [
+        0,
+        0,
+        0.12
+      ],
+      "gripper": "hold"
+    },
+    "query": null,
+    "result_pose": {
+      "object_id": "pose-10",
+      "xyz_m": [
+        -0.05948026664911782,
+        0.16078390034578938,
+        0.9967194499321202
+      ]
+    },
+    "input_pose": null,
+    "observation_id": null,
+    "event": "SLIP_DROPPED",
+    "ancestor": {
+      "query": "rightmost rim edge of the black patterned bowl below the red-rimmed plate in the wrist image",
+      "cell": 7,
+      "call": 1,
+      "call_index": 6,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 11,
+    "tool": "move_delta",
+    "cell": 10,
+    "call": 1,
+    "arguments": {
+      "dxyz": [
+        0,
+        0,
+        0.09
+      ],
+      "gripper": -1
+    },
+    "query": null,
+    "result_pose": {
+      "object_id": "pose-11",
+      "xyz_m": [
+        -0.05990681324068651,
+        0.1608280639169686,
+        1.0838127964834516
+      ]
+    },
+    "input_pose": null,
+    "observation_id": null,
+    "event": "FREE_DONE",
+    "ancestor": {
+      "query": "rightmost rim edge of the black patterned bowl below the red-rimmed plate in the wrist image",
+      "cell": 7,
+      "call": 1,
+      "call_index": 6,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 12,
+    "tool": "move_pose",
+    "cell": 11,
+    "call": 1,
+    "arguments": {
+      "target": {
+        "query": "leftmost rim edge of the black patterned bowl below the red-rimmed plate in the wrist image, at the nine o'clock position on its circular rim",
+        "camera": "wrist",
+        "offset_xyz": [
+          0,
+          0,
+          0.045
+        ]
+      },
+      "gripper": -1
+    },
+    "query": "leftmost rim edge of the black patterned bowl below the red-rimmed plate in the wrist image, at the nine o'clock position on its circular rim",
+    "result_pose": {
+      "object_id": "pose-12",
+      "xyz_m": [
+        -0.07092352701249116,
+        0.24522087987292926,
+        0.8999679393070972
+      ]
+    },
+    "input_pose": null,
+    "observation_id": "sensor_e854887a6cb2432daa473868c6d4e331",
+    "event": "FREE_DONE",
+    "ancestor": {
+      "query": "leftmost rim edge of the black patterned bowl below the red-rimmed plate in the wrist image, at the nine o'clock position on its circular rim",
+      "cell": 11,
+      "call": 1,
+      "call_index": 11,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 13,
+    "tool": "move_delta",
+    "cell": 12,
+    "call": 1,
+    "arguments": {
+      "dxyz": [
+        0,
+        0,
+        0.07
+      ],
+      "gripper": -1
+    },
+    "query": null,
+    "result_pose": {
+      "object_id": "pose-13",
+      "xyz_m": [
+        -0.07094688015444331,
+        0.24794644406433494,
+        1.0213697652807747
+      ]
+    },
+    "input_pose": null,
+    "observation_id": null,
+    "event": "FREE_DONE",
+    "ancestor": {
+      "query": "leftmost rim edge of the black patterned bowl below the red-rimmed plate in the wrist image, at the nine o'clock position on its circular rim",
+      "cell": 11,
+      "call": 1,
+      "call_index": 11,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 14,
+    "tool": "ground",
+    "cell": 13,
+    "call": 1,
+    "arguments": {
+      "query": "leftmost yellow-edged rim of the black patterned bowl in the wrist image, at the exact nine o'clock point on the circular outline, not the table",
+      "camera": "wrist"
+    },
+    "query": "leftmost yellow-edged rim of the black patterned bowl in the wrist image, at the exact nine o'clock point on the circular outline, not the table",
+    "result_pose": {
+      "object_id": "pose-14",
+      "xyz_m": [
+        -0.062017706731056395,
+        0.23007253454594084,
+        0.9506183010136355
+      ]
+    },
+    "input_pose": null,
+    "observation_id": "sensor_5eba7d98181d44dc8ef1bbfc31d0dfc6",
+    "event": null,
+    "ancestor": {
+      "query": "leftmost yellow-edged rim of the black patterned bowl in the wrist image, at the exact nine o'clock point on the circular outline, not the table",
+      "cell": 13,
+      "call": 1,
+      "call_index": 13,
+      "source_tool": "ground"
+    }
+  },
+  {
+    "sequence": 15,
+    "tool": "move_pose",
+    "cell": 14,
+    "call": 1,
+    "arguments": {
+      "target": {
+        "query": "leftmost yellow-edged rim of the black patterned bowl in the wrist image, at the exact nine o'clock point on the circular outline, not the table",
+        "camera": "wrist",
+        "offset_xyz": [
+          0,
+          0,
+          -0.008
+        ]
+      },
+      "gripper": -1
+    },
+    "query": "leftmost yellow-edged rim of the black patterned bowl in the wrist image, at the exact nine o'clock point on the circular outline, not the table",
+    "result_pose": {
+      "object_id": "pose-15",
+      "xyz_m": [
+        -0.062017706731056395,
+        0.23007253454594084,
+        0.9506183010136355
+      ]
+    },
+    "input_pose": null,
+    "observation_id": "sensor_5eba7d98181d44dc8ef1bbfc31d0dfc6",
+    "event": "FREE_DONE",
+    "ancestor": {
+      "query": "leftmost yellow-edged rim of the black patterned bowl in the wrist image, at the exact nine o'clock point on the circular outline, not the table",
+      "cell": 14,
+      "call": 1,
+      "call_index": 14,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 16,
+    "tool": "move_delta",
+    "cell": 15,
+    "call": 1,
+    "arguments": {
+      "dxyz": [
+        0,
+        0,
+        -0.018
+      ],
+      "gripper": -1
+    },
+    "query": null,
+    "result_pose": {
+      "object_id": "pose-16",
+      "xyz_m": [
+        -0.06235768956256711,
+        0.2287756566658461,
+        0.9365516697442918
+      ]
+    },
+    "input_pose": null,
+    "observation_id": null,
+    "event": "FREE_DONE",
+    "ancestor": {
+      "query": "leftmost yellow-edged rim of the black patterned bowl in the wrist image, at the exact nine o'clock point on the circular outline, not the table",
+      "cell": 14,
+      "call": 1,
+      "call_index": 14,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 17,
+    "tool": "set_gripper",
+    "cell": 15,
+    "call": 2,
+    "arguments": {
+      "gripper": 1,
+      "steps": 30
+    },
+    "query": null,
+    "result_pose": {
+      "object_id": "pose-17",
+      "xyz_m": [
+        -0.06228535907962176,
+        0.22652312520830029,
+        0.9359459301098415
+      ]
+    },
+    "input_pose": null,
+    "observation_id": null,
+    "event": "GRASP_CONFIRMED",
+    "ancestor": {
+      "query": "leftmost yellow-edged rim of the black patterned bowl in the wrist image, at the exact nine o'clock point on the circular outline, not the table",
+      "cell": 14,
+      "call": 1,
+      "call_index": 14,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 18,
+    "tool": "move_delta",
+    "cell": 16,
+    "call": 1,
+    "arguments": {
+      "dxyz": [
+        0,
+        0,
+        0.045
+      ],
+      "gripper": "hold",
+      "step_clip": 0.003
+    },
+    "query": null,
+    "result_pose": {
+      "object_id": "pose-18",
+      "xyz_m": [
+        -0.06331596451280214,
+        0.2261720889631297,
+        0.9783032643634555
+      ]
+    },
+    "input_pose": null,
+    "observation_id": null,
+    "event": "FREE_DONE",
+    "ancestor": {
+      "query": "leftmost yellow-edged rim of the black patterned bowl in the wrist image, at the exact nine o'clock point on the circular outline, not the table",
+      "cell": 14,
+      "call": 1,
+      "call_index": 14,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 19,
+    "tool": "move_delta",
+    "cell": 17,
+    "call": 1,
+    "arguments": {
+      "dxyz": [
+        0,
+        0,
+        0.06
+      ],
+      "gripper": "hold",
+      "step_clip": 0.003
+    },
+    "query": null,
+    "result_pose": {
+      "object_id": "pose-19",
+      "xyz_m": [
+        -0.06430586677452141,
+        0.22584230921457624,
+        1.0180000687780888
+      ]
+    },
+    "input_pose": null,
+    "observation_id": null,
+    "event": "FREE_DONE",
+    "ancestor": {
+      "query": "leftmost yellow-edged rim of the black patterned bowl in the wrist image, at the exact nine o'clock point on the circular outline, not the table",
+      "cell": 14,
+      "call": 1,
+      "call_index": 14,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 20,
+    "tool": "move_pose",
+    "cell": 18,
+    "call": 1,
+    "arguments": {
+      "target": {
+        "query": "center of the white plate with concentric red rim rings",
+        "camera": "agentview",
+        "offset_xyz": [
+          0,
+          0.05,
+          0.12
+        ]
+      },
+      "gripper": "hold"
+    },
+    "query": "center of the white plate with concentric red rim rings",
+    "result_pose": {
+      "object_id": "pose-20",
+      "xyz_m": [
+        0.055771371328111385,
+        0.19004034655169819,
+        0.9076645576234638
+      ]
+    },
+    "input_pose": null,
+    "observation_id": "sensor_1073e851ea984e77af6e7111cfaffafd",
+    "event": "FREE_DONE",
+    "ancestor": {
+      "query": "center of the white plate with concentric red rim rings",
+      "cell": 18,
+      "call": 1,
+      "call_index": 19,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 21,
+    "tool": "move_delta",
+    "cell": 19,
+    "call": 1,
+    "arguments": {
+      "dxyz": [
+        0,
+        0,
+        -0.055
+      ],
+      "gripper": "hold",
+      "step_clip": 0.003
+    },
+    "query": null,
+    "result_pose": {
+      "object_id": "pose-21",
+      "xyz_m": [
+        0.04883775979398119,
+        0.23923136579303428,
+        1.0126619755652608
+      ]
+    },
+    "input_pose": null,
+    "observation_id": null,
+    "event": "NO_CONTACT_TIMEOUT",
+    "ancestor": {
+      "query": "center of the white plate with concentric red rim rings",
+      "cell": 18,
+      "call": 1,
+      "call_index": 19,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 22,
+    "tool": "move_delta",
+    "cell": 20,
+    "call": 1,
+    "arguments": {
+      "dxyz": [
+        0,
+        0,
+        -0.035
+      ],
+      "delta_pitch": 0.15,
+      "gripper": "hold"
+    },
+    "query": null,
+    "result_pose": {
+      "object_id": "pose-22",
+      "xyz_m": [
+        0.04848921500474187,
+        0.260556313906303,
+        1.019726418628379
+      ]
+    },
+    "input_pose": null,
+    "observation_id": null,
+    "event": "CONTACT_CONFIRMED",
+    "ancestor": {
+      "query": "center of the white plate with concentric red rim rings",
+      "cell": 18,
+      "call": 1,
+      "call_index": 19,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 23,
+    "tool": "set_gripper",
+    "cell": 21,
+    "call": 1,
+    "arguments": {
+      "gripper": -1,
+      "steps": 20
+    },
+    "query": null,
+    "result_pose": {
+      "object_id": "pose-23",
+      "xyz_m": [
+        0.05116541695531183,
+        0.23991056589178078,
+        1.0160411822920448
+      ]
+    },
+    "input_pose": null,
+    "observation_id": null,
+    "event": "FREE_DONE",
+    "ancestor": {
+      "query": "center of the white plate with concentric red rim rings",
+      "cell": 18,
+      "call": 1,
+      "call_index": 19,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 24,
+    "tool": "move_delta",
+    "cell": 21,
+    "call": 2,
+    "arguments": {
+      "dxyz": [
+        0,
+        0,
+        0.09
+      ],
+      "gripper": -1
+    },
+    "query": null,
+    "result_pose": {
+      "object_id": "pose-24",
+      "xyz_m": [
+        0.05080159170492915,
+        0.2397805847834318,
+        1.1031661704750593
+      ]
+    },
+    "input_pose": null,
+    "observation_id": null,
+    "event": "FREE_DONE",
+    "ancestor": {
+      "query": "center of the white plate with concentric red rim rings",
+      "cell": 18,
+      "call": 1,
+      "call_index": 19,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 25,
+    "tool": "move_pose",
+    "cell": 22,
+    "call": 1,
+    "arguments": {
+      "target": {
+        "query": "leftmost yellow rim of the black patterned bowl in the wrist image, at the nine o'clock point on its circular outline, not the plate",
+        "camera": "wrist",
+        "offset_xyz": [
+          0,
+          0,
+          0.025
+        ]
+      },
+      "gripper": -1
+    },
+    "query": "leftmost yellow rim of the black patterned bowl in the wrist image, at the nine o'clock point on its circular outline, not the plate",
+    "result_pose": {
+      "object_id": "pose-25",
+      "xyz_m": [
+        0.03428996443566021,
+        0.32237934760528464,
+        0.9000679568850156
+      ]
+    },
+    "input_pose": null,
+    "observation_id": "sensor_5c5f14b354f943babd8cd5d351c3b969",
+    "event": "FREE_DONE",
+    "ancestor": {
+      "query": "leftmost yellow rim of the black patterned bowl in the wrist image, at the nine o'clock point on its circular outline, not the plate",
+      "cell": 22,
+      "call": 1,
+      "call_index": 24,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 26,
+    "tool": "move_delta",
+    "cell": 23,
+    "call": 1,
+    "arguments": {
+      "dxyz": [
+        0,
+        0,
+        0.1
+      ],
+      "gripper": -1
+    },
+    "query": null,
+    "result_pose": {
+      "object_id": "pose-26",
+      "xyz_m": [
+        0.035084108140818464,
+        0.32309727242762687,
+        1.033947032785384
+      ]
+    },
+    "input_pose": null,
+    "observation_id": null,
+    "event": "FREE_DONE",
+    "ancestor": {
+      "query": "leftmost yellow rim of the black patterned bowl in the wrist image, at the nine o'clock point on its circular outline, not the plate",
+      "cell": 22,
+      "call": 1,
+      "call_index": 24,
+      "source_tool": "move_pose"
+    }
+  },
+  {
+    "sequence": 27,
+    "tool": "ground",
+    "cell": 24,
+    "call": 1,
+    "arguments": {
+      "query": "midpoint of the near rim of the black patterned bowl, the bottom edge of the bowl closest to the robot and away from the red-rimmed plate",
+      "camera": "agentview"
+    },
+    "query": "midpoint of the near rim of the black patterned bowl, the bottom edge of the bowl closest to the robot and away from the red-rimmed plate",
+    "result_pose": {
+      "object_id": "pose-27",
+      "xyz_m": [
+        0.015559038517671708,
+        0.24142401430031463,
+        0.9223230888970074
+      ]
+    },
+    "input_pose": null,
+    "observation_id": "sensor_e3b0a3c385584652bf9aafc86efacaf0",
+    "event": null,
+    "ancestor": {
+      "query": "midpoint of the near rim of the black patterned bowl, the bottom edge of the bowl closest to the robot and away from the red-rimmed plate",
+      "cell": 24,
+      "call": 1,
+      "call_index": 26,
+      "source_tool": "ground"
+    }
+  },
+  {
+    "sequence": 28,
+    "tool": "move_pose",
+    "cell": 25,
+    "call": 1,
+    "arguments": {
+      "target": {
+        "query": "midpoint of the near rim of the black patterned bowl, the bottom edge of the bowl closest to the robot and away from the red-rimmed plate",
+        "camera": "agentview",
+        "offset_xyz": [
+          0,
+          0,
+          0.06
+        ]
+      },
+      "target_pitch": 0,
+      "target_yaw": 1.5708,
+      "gripper": -1
+    },
+    "query": "midpoint of the near rim of the black patterned bowl, the bottom edge of the bowl closest to the robot and away from the red-rimmed plate",
+    "result_pose": {
+      "object_id": "pose-28",
+      "xyz_m": [
+        0.015559038517671708,
+        0.24142401430031463,
+        0.9223230888970074
+      ]
+    },
+    "input_pose": null,
+    "observation_id": "sensor_e3b0a3c385584652bf9aafc86efacaf0",
+    "event": "FREE_DONE",
+    "ancestor": {
+      "query": "midpoint of the near rim of the black patterned bowl, the bottom edge of the bowl closest to the robot and away from the red-rimmed plate",
+      "cell": 25,
+      "call": 1,
+      "call_index": 27,
+      "source_tool": "move_pose"
+    }
+  }
+]

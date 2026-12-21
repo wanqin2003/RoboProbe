@@ -1,0 +1,13 @@
+{
+  "task": "black_bowl",
+  "native": null,
+  "group": "B+",
+  "sid": "v434-s003",
+  "episode": 4,
+  "init": 47,
+  "seed": 14,
+  "active": {
+    "model": "RLinf/Lento-1.0",
+    "version": 0
+  }
+}

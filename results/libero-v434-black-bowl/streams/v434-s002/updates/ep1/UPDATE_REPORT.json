@@ -1,0 +1,73 @@
+{
+  "episode": 1,
+  "stream_id": "v434-s002",
+  "group": "D-LoRA",
+  "previous": {
+    "group": "D-LoRA",
+    "prefix": "v3-v434-s002-",
+    "model": "RLinf/Lento-1.0",
+    "version": 0,
+    "generation": 1
+  },
+  "active": {
+    "group": "D-LoRA",
+    "prefix": "v3-v434-s002-",
+    "model": "v3-v434-s002-ep1-g1",
+    "version": 1,
+    "generation": 1
+  },
+  "status": "accepted",
+  "lora_update_s": 402.2570078507997,
+  "cpu_precheck_s": 1.2719185440801084,
+  "hotload_and_precheck_s": 8.439727419055998,
+  "rollback": false,
+  "physical_signals": {
+    "slip_count": 1,
+    "empty_count": 1,
+    "collision_count": 1,
+    "first_grasp_confirmed": false,
+    "opening_collision_empty": true,
+    "physical_surprise_count": 3,
+    "first_close_macro_index": 4,
+    "first_attempt_end_macro_index": 5,
+    "first_lift_valid": false,
+    "first_lift_index": null,
+    "first_lift_event": null,
+    "first_lift_kg": null,
+    "source": "ordered force receipts"
+  },
+  "attribution": {
+    "route": "slow_candidate",
+    "status": "discrete_affordance_recovery",
+    "reason": "executed change with stable lift",
+    "lineage": {
+      "negative": {
+        "query": "center of the interior floor of the black patterned bowl directly below the red-rimmed plate",
+        "cell": 2,
+        "call": 1,
+        "call_index": 1,
+        "source_tool": "move_pose"
+      },
+      "positive": {
+        "query": "leftmost yellow-edged rim of the black patterned bowl in the wrist image, at the exact nine o'clock point on the circular outline, not the table",
+        "cell": 14,
+        "call": 1,
+        "call_index": 14,
+        "source_tool": "move_pose"
+      }
+    }
+  },
+  "lora_pipeline_s": 412.3166799498722,
+  "management_s": 0.34802613593637943,
+  "training": {
+    "completed": true,
+    "status": "completed",
+    "steps": 10,
+    "migration_passed": true,
+    "normalized_margin_delta": 0.5049719884991646,
+    "adapter_delta_l2": 2.3994418699798077,
+    "gt_reads": false,
+    "stream_id": "v434-s002",
+    "stream_generation": 1
+  }
+}
