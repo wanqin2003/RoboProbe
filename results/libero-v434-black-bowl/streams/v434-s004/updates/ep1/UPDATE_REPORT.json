@@ -1,0 +1,73 @@
+{
+  "episode": 1,
+  "stream_id": "v434-s004",
+  "group": "D-LoRA",
+  "previous": {
+    "group": "D-LoRA",
+    "prefix": "v3-v434-s004-",
+    "model": "RLinf/Lento-1.0",
+    "version": 0,
+    "generation": 1
+  },
+  "active": {
+    "group": "D-LoRA",
+    "prefix": "v3-v434-s004-",
+    "model": "v3-v434-s004-ep1-g1",
+    "version": 1,
+    "generation": 1
+  },
+  "status": "accepted",
+  "lora_update_s": 215.73813891364262,
+  "cpu_precheck_s": 0.5043607749976218,
+  "hotload_and_precheck_s": 4.852751567028463,
+  "rollback": false,
+  "physical_signals": {
+    "slip_count": 1,
+    "empty_count": 1,
+    "collision_count": 2,
+    "first_grasp_confirmed": false,
+    "opening_collision_empty": true,
+    "physical_surprise_count": 4,
+    "first_close_macro_index": 4,
+    "first_attempt_end_macro_index": 5,
+    "first_lift_valid": false,
+    "first_lift_index": null,
+    "first_lift_event": null,
+    "first_lift_kg": null,
+    "source": "ordered force receipts"
+  },
+  "attribution": {
+    "route": "slow_candidate",
+    "status": "discrete_affordance_recovery",
+    "reason": "executed change with stable lift",
+    "lineage": {
+      "negative": {
+        "query": "center of the interior floor of the black patterned bowl directly below the red-rimmed plate in the wrist image",
+        "cell": 2,
+        "call": 1,
+        "call_index": 1,
+        "source_tool": "move_pose"
+      },
+      "positive": {
+        "query": "rightmost rim edge at three o'clock of the black patterned bowl in the center of the wrist image, immediately left of the red-rimmed plate, not the upper left bowl",
+        "cell": 17,
+        "call": 1,
+        "call_index": 17,
+        "source_tool": "move_pose"
+      }
+    }
+  },
+  "lora_pipeline_s": 221.42585810925812,
+  "management_s": 0.33060685358941555,
+  "training": {
+    "completed": true,
+    "status": "completed",
+    "steps": 10,
+    "migration_passed": true,
+    "normalized_margin_delta": 0.5765770524740219,
+    "adapter_delta_l2": 2.396498757989963,
+    "gt_reads": false,
+    "stream_id": "v434-s004",
+    "stream_generation": 1
+  }
+}

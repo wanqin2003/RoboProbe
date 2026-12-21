@@ -1,0 +1,32 @@
+[
+  {
+    "frame": 2031,
+    "arguments": {
+      "gripper": 1,
+      "steps": 20
+    },
+    "before": false,
+    "state": "close",
+    "fragile": false,
+    "explicit": false,
+    "error": false,
+    "event": "GRASP_EMPTY",
+    "end": 2430,
+    "after": false
+  },
+  {
+    "frame": 4480,
+    "arguments": {
+      "gripper": 1,
+      "steps": 20
+    },
+    "before": false,
+    "state": "close",
+    "fragile": false,
+    "explicit": false,
+    "error": false,
+    "event": "GRASP_CONFIRMED",
+    "end": 4980,
+    "after": false
+  }
+]

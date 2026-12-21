@@ -1,0 +1,135 @@
+{
+  "completed": true,
+  "status": "completed",
+  "config": {
+    "rank": 8,
+    "alpha": 16,
+    "steps": 10,
+    "learning_rate": 0.0002,
+    "unlikelihood_coefficient": 0.5,
+    "gradient_clip": 1.0,
+    "loss_formulation": "positive SFT + divergent negative-token alternatives in the same positive forward"
+  },
+  "steps": 10,
+  "before": {
+    "positive_sum_logp": -121.02445220947266,
+    "positive_mean_logp": -0.6541862487792969,
+    "negative_sum_logp": -7.0340118408203125,
+    "negative_mean_logp": -0.11723353713750839,
+    "negative_divergent_mean_logp": -0.4092397093772888,
+    "positive_tokens": 185,
+    "negative_tokens": 60,
+    "unlikelihood_tokens": 17,
+    "normalized_logp_margin": -0.5369527116417885
+  },
+  "after": {
+    "positive_sum_logp": -54.238304138183594,
+    "positive_mean_logp": -0.29318001866340637,
+    "negative_sum_logp": -15.671957015991211,
+    "negative_mean_logp": -0.26119929552078247,
+    "negative_divergent_mean_logp": -0.8898906707763672,
+    "positive_tokens": 185,
+    "negative_tokens": 60,
+    "unlikelihood_tokens": 17,
+    "normalized_logp_margin": -0.0319807231426239
+  },
+  "migration_passed": true,
+  "positive_logp_delta": 0.3610062301158905,
+  "negative_logp_delta": -0.14396575838327408,
+  "negative_divergent_logp_delta": -0.48065096139907837,
+  "normalized_margin_delta": 0.5049719884991646,
+  "adapter_delta_l2": 2.3994418699798077,
+  "steps_detail": [
+    {
+      "step": 1,
+      "sft_loss": 0.6541862487792969,
+      "unlikelihood_loss": 1.3551359176635742,
+      "combined_loss": 1.331754207611084,
+      "gradient_norm": 1.893606424331665,
+      "elapsed_s": 142.739612292964
+    },
+    {
+      "step": 2,
+      "sft_loss": 0.6391025185585022,
+      "unlikelihood_loss": 1.2675142288208008,
+      "combined_loss": 1.2728595733642578,
+      "gradient_norm": 1.36424720287323,
+      "elapsed_s": 19.09571479493752
+    },
+    {
+      "step": 3,
+      "sft_loss": 0.6053119897842407,
+      "unlikelihood_loss": 1.0313076972961426,
+      "combined_loss": 1.120965838432312,
+      "gradient_norm": 1.725306510925293,
+      "elapsed_s": 19.118273843079805
+    },
+    {
+      "step": 4,
+      "sft_loss": 0.5669933557510376,
+      "unlikelihood_loss": 0.7807477116584778,
+      "combined_loss": 0.9573671817779541,
+      "gradient_norm": 1.497908592224121,
+      "elapsed_s": 19.115496024955064
+    },
+    {
+      "step": 5,
+      "sft_loss": 0.5250430107116699,
+      "unlikelihood_loss": 0.5589724779129028,
+      "combined_loss": 0.8045292496681213,
+      "gradient_norm": 1.5823489427566528,
+      "elapsed_s": 19.119168197270483
+    },
+    {
+      "step": 6,
+      "sft_loss": 0.48270198702812195,
+      "unlikelihood_loss": 0.36223605275154114,
+      "combined_loss": 0.6638200283050537,
+      "gradient_norm": 1.351905345916748,
+      "elapsed_s": 19.123606626410037
+    },
+    {
+      "step": 7,
+      "sft_loss": 0.4476628303527832,
+      "unlikelihood_loss": 0.22064827382564545,
+      "combined_loss": 0.5579869747161865,
+      "gradient_norm": 1.2191132307052612,
+      "elapsed_s": 19.089482033159584
+    },
+    {
+      "step": 8,
+      "sft_loss": 0.40990883111953735,
+      "unlikelihood_loss": 0.11805678904056549,
+      "combined_loss": 0.4689372181892395,
+      "gradient_norm": 0.8836123943328857,
+      "elapsed_s": 19.091952180024236
+    },
+    {
+      "step": 9,
+      "sft_loss": 0.3707840144634247,
+      "unlikelihood_loss": 0.06616983562707901,
+      "combined_loss": 0.4038689434528351,
+      "gradient_norm": 0.7123600244522095,
+      "elapsed_s": 19.093009570147842
+    },
+    {
+      "step": 10,
+      "sft_loss": 0.3319075405597687,
+      "unlikelihood_loss": 0.04377896338701248,
+      "combined_loss": 0.3537970185279846,
+      "gradient_norm": 0.6797975301742554,
+      "elapsed_s": 19.10037024319172
+    }
+  ],
+  "select_s": 0.1295346189290285,
+  "preparation_s": 1.0731679373420775,
+  "before_score_s": 73.57974375085905,
+  "gradient_s": 315.0007617948577,
+  "after_score_s": 11.383207714185119,
+  "save_s": 0.40169838164001703,
+  "gpu1_peak_used_bytes": 29865476096,
+  "activation_offload_to_cpu": true,
+  "gt_reads": false,
+  "cleanup_and_restore_s": 0.46999130630865693,
+  "resident_update_s": 402.10850511305034
+}

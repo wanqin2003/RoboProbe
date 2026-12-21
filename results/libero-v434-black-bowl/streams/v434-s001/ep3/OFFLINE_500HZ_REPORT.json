@@ -1,0 +1,9 @@
+{
+  "samples": 30342,
+  "gt_receiver_peak_N": 65.12703784805944,
+  "contact_samples": 13606,
+  "elapsed_s": 9.40700279828161,
+  "solve_elapsed_s": 9.269238179083914,
+  "online_return_fields": [],
+  "scope": "Post-decision write-only scoring; never returned to learning or cooldown"
+}

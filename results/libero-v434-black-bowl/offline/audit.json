@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "version": "4.3.4",
+  "legacy_passed": 51,
+  "budget433_passed": 17,
+  "switch_passed": 7,
+  "legacy_adaptation": "Only rendered system equality expected original instead of modified; retain archived modify() assertion.",
+  "source_files_changed": [
+    "src/XPolicyLab/policy/Libero_Agent_Lento/control_plane_v3.py",
+    "src/material_prompt.py",
+    "tests/gates.py"
+  ],
+  "old_B_system_sha256": {
+    "40": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+    "41": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+    "42": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+    "43": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+    "44": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+    "45": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+    "46": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+    "47": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c"
+  },
+  "physics_unchanged": true,
+  "files": {
+    "release_v4_3_4/SHA256SUMS": "4b13ee36c200390153d9fd11cb93c8ad6b1279f209700d9cc3c85e4bf7ef0723",
+    "release_v4_3_4/GATE_RESULTS.json": "33c11e09dfbc0c9d816be1929eb83ceced190189f8ebc831bc8efa6f1e3bc231",
+    "offline/steps.txt": "e0fc748186122bb3a74054481c1e1fc1b1419d406a05a0bd52c35d8f0a009a18",
+    "offline/budget.json": "bc20d3408da46f2f15bd007183a65d8fbb3c5108cf1ef476adefeeca498d579a",
+    "logs/switch.log": "1cde3ed36199342b1e7fdd3be336fe3a7e86ddb4f21bd4c334da6ecf20f5a8c5",
+    "matrix.json": "7fadc9e3fb1d0082d06d86168d16b6493bcbe4f8052c82507f3712a50d4c57f0",
+    "infra/supervise.py": "f23e5996299708e6165401a67bc6c91cf651d30685b860b3a23784145ae267c4",
+    "infra/start.sh": "ebecca766fbc3513ee59804f2cf937212fdfbb1424542f1b348d6fe143f16d36",
+    "offline/v433_to_v434.patch": "3d355ceca2fad467564fb53f7aa00e7aa805430eecbaa4f3cc63d7730c757cd8"
+  }
+}

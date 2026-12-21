@@ -1,0 +1,50 @@
+{
+  "versions": {
+    "robot": {
+      "python": "3.11.15",
+      "packages": {
+        "mujoco": "3.3.0",
+        "robosuite": "1.5.2",
+        "torch": "2.7.1+cpu",
+        "numpy": "1.26.4"
+      }
+    },
+    "serving": {
+      "python": "3.11.14",
+      "packages": {
+        "ruainfer": "0.1.0",
+        "torch": "2.13.0+cu129",
+        "torchvision": "0.28.0+cu129",
+        "vllm": "0.28.0+cu129",
+        "transformers": "5.10.4"
+      }
+    },
+    "qlora": {
+      "python": "3.11.14",
+      "packages": {
+        "peft": "0.22.0",
+        "torch": "2.13.0+cu129",
+        "torchvision": "0.28.0+cu129",
+        "bitsandbytes": "0.51.0",
+        "transformers": "5.10.4"
+      }
+    },
+    "fastseg-v434": {
+      "python": "3.12.13",
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "torchvision": "0.26.0+cu130",
+        "ultralytics": "8.4.236",
+        "opencv-python-headless": "4.13.0.92",
+        "matplotlib": "3.10.9",
+        "httpx2": "2.18.1",
+        "ruainfer": "0.1.0"
+      }
+    }
+  },
+  "model_sizes_checked": 60,
+  "nofile": [
+    64000,
+    64000
+  ]
+}

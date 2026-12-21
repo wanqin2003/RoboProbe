@@ -1,0 +1,929 @@
+{
+  "passed": true,
+  "groups": {
+    "frozen_force": {
+      "passed": 10,
+      "total": 10
+    },
+    "lineage": {
+      "passed": 4,
+      "total": 4
+    },
+    "ordering": {
+      "passed": 6,
+      "total": 6
+    },
+    "cooldown": {
+      "passed": 2,
+      "total": 2
+    },
+    "interface": {
+      "passed": 5,
+      "total": 5
+    },
+    "budget": {
+      "passed": 9,
+      "total": 9
+    },
+    "transaction_stubs": {
+      "passed": 2,
+      "total": 2
+    },
+    "physical": {
+      "passed": 8,
+      "total": 8
+    },
+    "ablation": {
+      "passed": 5,
+      "total": 5
+    }
+  },
+  "passed_count": 51,
+  "total": 51,
+  "run": "run_3508270380997177",
+  "network_or_process_attempts": [],
+  "episodes": 0,
+  "worker_requests": 0,
+  "records": [
+    {
+      "passed": true,
+      "details": null,
+      "group": "frozen_force",
+      "name": "test_nominal_passive_cancels_internal_load_without_erasing_external_load",
+      "elapsed_ns": 44774850
+    },
+    {
+      "passed": true,
+      "details": null,
+      "group": "frozen_force",
+      "name": "test_rotation_progress_overrides_small_translation_and_still_detects_blocked_rotation",
+      "elapsed_ns": 34179153
+    },
+    {
+      "passed": true,
+      "details": null,
+      "group": "frozen_force",
+      "name": "test_terminal_band_restores_fast_free_descent_and_global_contact_gains",
+      "elapsed_ns": 310609
+    },
+    {
+      "passed": true,
+      "details": null,
+      "group": "frozen_force",
+      "name": "test_early_proprioceptive_surface_can_confirm_before_overdeep_command_band",
+      "elapsed_ns": 2672690
+    },
+    {
+      "passed": true,
+      "details": null,
+      "group": "frozen_force",
+      "name": "test_horizontal_smooth_resistance_allowed_but_true_jam_and_lateral_hit_stop",
+      "elapsed_ns": 83332367
+    },
+    {
+      "passed": true,
+      "details": null,
+      "group": "frozen_force",
+      "name": "test_axes_follow_world_command_and_compliant_interaction_has_no_fixed_vertical_axis",
+      "elapsed_ns": 134351
+    },
+    {
+      "passed": true,
+      "details": null,
+      "group": "frozen_force",
+      "name": "test_boundary_is_proprioceptive_and_nominal_only",
+      "elapsed_ns": 20770
+    },
+    {
+      "passed": true,
+      "details": null,
+      "group": "frozen_force",
+      "name": "test_known_sample_latency_aligns_contact_force_without_lowering_two_newton_threshold",
+      "elapsed_ns": 4959453
+    },
+    {
+      "passed": true,
+      "details": null,
+      "group": "frozen_force",
+      "name": "test_contact_direction_uses_macro_intent_rather_than_osc_compensation_offset",
+      "elapsed_ns": 22145989
+    },
+    {
+      "passed": true,
+      "details": null,
+      "group": "frozen_force",
+      "name": "test_staged_controller_brakes_at_entry_waypoint_then_keeps_original_final_target",
+      "elapsed_ns": 7228625
+    },
+    {
+      "passed": true,
+      "details": null,
+      "group": "lineage",
+      "name": "test_atomic_runtime_log",
+      "elapsed_ns": 44886806
+    },
+    {
+      "passed": true,
+      "details": null,
+      "group": "lineage",
+      "name": "test_if_else_only_executed_branch",
+      "elapsed_ns": 57486
+    },
+    {
+      "passed": true,
+      "details": null,
+      "group": "lineage",
+      "name": "test_loop_and_function",
+      "elapsed_ns": 54094
+    },
+    {
+      "passed": true,
+      "details": null,
+      "group": "lineage",
+      "name": "test_multicell_pose_reference",
+      "elapsed_ns": 61830
+    },
+    {
+      "passed": true,
+      "details": {
+        "sequence": [
+          "physical_receipts",
+          "runtime_lineage",
+          "derived_receipts_ready",
+          "attribution_and_cooldown"
+        ],
+        "receipts": 20,
+        "route": "slow_candidate",
+        "status": "skipped_no_divergence",
+        "signals": {
+          "slip_count": 0,
+          "empty_count": 1,
+          "collision_count": 1,
+          "first_grasp_confirmed": false,
+          "opening_collision_empty": true,
+          "physical_surprise_count": 2,
+          "first_close_macro_index": 2,
+          "first_attempt_end_macro_index": 4,
+          "first_lift_valid": false,
+          "first_lift_index": 3,
+          "first_lift_event": "FREE_DONE",
+          "first_lift_kg": 0.0,
+          "source": "ordered force receipts"
+        },
+        "duplicate_blocked": true
+      },
+      "group": "ordering",
+      "name": "black_bowl1",
+      "elapsed_ns": 1115922484
+    },
+    {
+      "passed": true,
+      "details": {
+        "sequence": [
+          "physical_receipts",
+          "runtime_lineage",
+          "derived_receipts_ready",
+          "attribution_and_cooldown"
+        ],
+        "receipts": 20,
+        "route": "slow_candidate",
+        "status": "skipped_no_divergence",
+        "signals": {
+          "slip_count": 0,
+          "empty_count": 3,
+          "collision_count": 1,
+          "first_grasp_confirmed": false,
+          "opening_collision_empty": true,
+          "physical_surprise_count": 4,
+          "first_close_macro_index": 2,
+          "first_attempt_end_macro_index": 4,
+          "first_lift_valid": false,
+          "first_lift_index": 3,
+          "first_lift_event": "FREE_DONE",
+          "first_lift_kg": 0.0,
+          "source": "ordered force receipts"
+        },
+        "duplicate_blocked": true
+      },
+      "group": "ordering",
+      "name": "black_bowl2",
+      "elapsed_ns": 1131968813
+    },
+    {
+      "passed": true,
+      "details": {
+        "sequence": [
+          "physical_receipts",
+          "runtime_lineage",
+          "derived_receipts_ready",
+          "attribution_and_cooldown"
+        ],
+        "receipts": 30,
+        "route": "slow_candidate",
+        "status": "skipped_no_divergence",
+        "signals": {
+          "slip_count": 3,
+          "empty_count": 1,
+          "collision_count": 1,
+          "first_grasp_confirmed": false,
+          "opening_collision_empty": true,
+          "physical_surprise_count": 5,
+          "first_close_macro_index": 5,
+          "first_attempt_end_macro_index": 6,
+          "first_lift_valid": false,
+          "first_lift_index": null,
+          "first_lift_event": null,
+          "first_lift_kg": null,
+          "source": "ordered force receipts"
+        },
+        "duplicate_blocked": true
+      },
+      "group": "ordering",
+      "name": "black_bowl3",
+      "elapsed_ns": 1404768447
+    },
+    {
+      "passed": true,
+      "details": {
+        "sequence": [
+          "physical_receipts",
+          "runtime_lineage",
+          "derived_receipts_ready",
+          "attribution_and_cooldown"
+        ],
+        "receipts": 27,
+        "route": "slow_candidate",
+        "status": "skipped_no_divergence",
+        "signals": {
+          "slip_count": 1,
+          "empty_count": 2,
+          "collision_count": 2,
+          "first_grasp_confirmed": false,
+          "opening_collision_empty": true,
+          "physical_surprise_count": 5,
+          "first_close_macro_index": 2,
+          "first_attempt_end_macro_index": 4,
+          "first_lift_valid": false,
+          "first_lift_index": 3,
+          "first_lift_event": "FREE_DONE",
+          "first_lift_kg": 0.0,
+          "source": "ordered force receipts"
+        },
+        "duplicate_blocked": true
+      },
+      "group": "ordering",
+      "name": "black_bowl4",
+      "elapsed_ns": 1353976150
+    },
+    {
+      "passed": true,
+      "details": {
+        "sequence": [
+          "physical_receipts",
+          "runtime_lineage",
+          "derived_receipts_ready",
+          "attribution_and_cooldown"
+        ],
+        "receipts": 8,
+        "route": "silent",
+        "status": "skipped_cooldown",
+        "signals": {
+          "slip_count": 0,
+          "empty_count": 0,
+          "collision_count": 0,
+          "first_grasp_confirmed": true,
+          "opening_collision_empty": false,
+          "physical_surprise_count": 0,
+          "first_close_macro_index": 2,
+          "first_attempt_end_macro_index": 8,
+          "first_lift_valid": true,
+          "first_lift_index": 3,
+          "first_lift_event": "FREE_DONE",
+          "first_lift_kg": 0.3375602092730324,
+          "source": "ordered force receipts"
+        },
+        "duplicate_blocked": true
+      },
+      "group": "ordering",
+      "name": "high_wine1",
+      "elapsed_ns": 308615176
+    },
+    {
+      "passed": true,
+      "details": {
+        "sequence": [
+          "physical_receipts",
+          "runtime_lineage",
+          "derived_receipts_ready",
+          "attribution_and_cooldown"
+        ],
+        "receipts": 8,
+        "route": "silent",
+        "status": "skipped_cooldown",
+        "signals": {
+          "slip_count": 0,
+          "empty_count": 0,
+          "collision_count": 0,
+          "first_grasp_confirmed": true,
+          "opening_collision_empty": false,
+          "physical_surprise_count": 0,
+          "first_close_macro_index": 2,
+          "first_attempt_end_macro_index": 8,
+          "first_lift_valid": true,
+          "first_lift_index": 3,
+          "first_lift_event": "FREE_DONE",
+          "first_lift_kg": 0.3488625202903239,
+          "source": "ordered force receipts"
+        },
+        "duplicate_blocked": true
+      },
+      "group": "ordering",
+      "name": "high_wine2",
+      "elapsed_ns": 316861868
+    },
+    {
+      "passed": true,
+      "details": {
+        "sequence": [
+          "physical_receipts",
+          "runtime_lineage",
+          "derived_receipts_ready",
+          "attribution_and_cooldown"
+        ],
+        "receipts": 7,
+        "route": "silent",
+        "status": "skipped_cooldown",
+        "signals": {
+          "slip_count": 0,
+          "empty_count": 0,
+          "collision_count": 0,
+          "first_grasp_confirmed": true,
+          "opening_collision_empty": false,
+          "physical_surprise_count": 0,
+          "first_close_macro_index": 3,
+          "first_attempt_end_macro_index": 7,
+          "first_lift_valid": true,
+          "first_lift_index": 4,
+          "first_lift_event": "FREE_DONE",
+          "first_lift_kg": 0.33751590008083193,
+          "source": "ordered force receipts"
+        },
+        "duplicate_blocked": true
+      },
+      "group": "cooldown",
+      "name": "cool3",
+      "elapsed_ns": 305917127
+    },
+    {
+      "passed": true,
+      "details": {
+        "sequence": [
+          "physical_receipts",
+          "runtime_lineage",
+          "derived_receipts_ready",
+          "attribution_and_cooldown"
+        ],
+        "receipts": 12,
+        "route": "silent",
+        "status": "skipped_attribution",
+        "signals": {
+          "slip_count": 0,
+          "empty_count": 1,
+          "collision_count": 0,
+          "first_grasp_confirmed": true,
+          "opening_collision_empty": false,
+          "physical_surprise_count": 1,
+          "first_close_macro_index": 3,
+          "first_attempt_end_macro_index": 5,
+          "first_lift_valid": false,
+          "first_lift_index": 4,
+          "first_lift_event": "GRASP_EMPTY",
+          "first_lift_kg": 0.0,
+          "source": "ordered force receipts"
+        },
+        "duplicate_blocked": true
+      },
+      "group": "cooldown",
+      "name": "cool4",
+      "elapsed_ns": 854914007
+    },
+    {
+      "passed": true,
+      "details": {
+        "sequence": [
+          "physical_receipts",
+          "runtime_lineage",
+          "derived_receipts_ready",
+          "attribution_and_cooldown"
+        ],
+        "receipts": 10,
+        "route": "silent",
+        "status": "skipped_cooldown",
+        "signals": {
+          "slip_count": 0,
+          "empty_count": 0,
+          "collision_count": 0,
+          "first_grasp_confirmed": true,
+          "opening_collision_empty": false,
+          "physical_surprise_count": 0,
+          "first_close_macro_index": 2,
+          "first_attempt_end_macro_index": 10,
+          "first_lift_valid": true,
+          "first_lift_index": 3,
+          "first_lift_event": "FREE_DONE",
+          "first_lift_kg": 0.3375602092730324,
+          "source": "ordered force receipts"
+        },
+        "duplicate_blocked": true
+      },
+      "group": "interface",
+      "name": "material",
+      "elapsed_ns": 333803929
+    },
+    {
+      "passed": true,
+      "details": {
+        "requested": 120,
+        "remaining": 10000,
+        "limit_if_slow": 360,
+        "effective": 120,
+        "first_slow_frame": null,
+        "extra_iterations": 0,
+        "used": 120,
+        "clipped_ticks": 0,
+        "first_extra_at": null,
+        "last_extra_at": null,
+        "extra_steps_used": 0,
+        "gate_stop": "no_clipped_policy_tick",
+        "min_extra_progress_mm": null,
+        "last_progress_mm": 3.0000000000000027
+      },
+      "group": "budget",
+      "name": "regular",
+      "elapsed_ns": 29795434
+    },
+    {
+      "passed": true,
+      "details": {
+        "requested": 120,
+        "remaining": 10000,
+        "limit_if_slow": 360,
+        "effective": 120,
+        "first_slow_frame": null,
+        "extra_iterations": 0,
+        "used": 120,
+        "clipped_ticks": 0,
+        "first_extra_at": null,
+        "last_extra_at": null,
+        "extra_steps_used": 0,
+        "gate_stop": "no_clipped_policy_tick",
+        "min_extra_progress_mm": null,
+        "last_progress_mm": 3.0000000000000027
+      },
+      "group": "budget",
+      "name": "free",
+      "elapsed_ns": 18781608
+    },
+    {
+      "passed": true,
+      "details": {
+        "requested": 120,
+        "remaining": 10000,
+        "limit_if_slow": 360,
+        "effective": 120,
+        "first_slow_frame": null,
+        "extra_iterations": 0,
+        "used": 120,
+        "clipped_ticks": 0,
+        "first_extra_at": null,
+        "last_extra_at": null,
+        "extra_steps_used": 0,
+        "gate_stop": "no_clipped_policy_tick",
+        "min_extra_progress_mm": null,
+        "last_progress_mm": 3.0000000000000027
+      },
+      "group": "budget",
+      "name": "unheld",
+      "elapsed_ns": 18941497
+    },
+    {
+      "passed": true,
+      "details": {
+        "requested": 120,
+        "remaining": 10000,
+        "limit_if_slow": 360,
+        "effective": 120,
+        "first_slow_frame": null,
+        "extra_iterations": 0,
+        "used": 120,
+        "clipped_ticks": 0,
+        "first_extra_at": null,
+        "last_extra_at": null,
+        "extra_steps_used": 0,
+        "gate_stop": "no_clipped_policy_tick",
+        "min_extra_progress_mm": null,
+        "last_progress_mm": 3.0000000000000027
+      },
+      "group": "budget",
+      "name": "hard",
+      "elapsed_ns": 18250759
+    },
+    {
+      "passed": true,
+      "details": {
+        "requested": 120,
+        "remaining": 10000,
+        "limit_if_slow": 360,
+        "effective": 120,
+        "first_slow_frame": null,
+        "extra_iterations": 0,
+        "used": 120,
+        "clipped_ticks": 0,
+        "first_extra_at": null,
+        "last_extra_at": null,
+        "extra_steps_used": 0,
+        "gate_stop": "no_clipped_policy_tick",
+        "min_extra_progress_mm": null,
+        "last_progress_mm": 3.0000000000000027
+      },
+      "group": "budget",
+      "name": "transit",
+      "elapsed_ns": 18621755
+    },
+    {
+      "passed": true,
+      "details": {
+        "requested": 120,
+        "remaining": 10000,
+        "limit_if_slow": 360,
+        "effective": 360,
+        "first_slow_frame": 3,
+        "extra_iterations": 21,
+        "used": 141,
+        "clipped_ticks": 138,
+        "first_extra_at": 120,
+        "last_extra_at": 140,
+        "extra_steps_used": 21,
+        "gate_stop": null,
+        "min_extra_progress_mm": 2.9999999999998916,
+        "last_progress_mm": 3.0000000000000027
+      },
+      "group": "budget",
+      "name": "terminal",
+      "elapsed_ns": 19064490
+    },
+    {
+      "passed": true,
+      "details": {
+        "requested": 120,
+        "remaining": 10000,
+        "limit_if_slow": 360,
+        "effective": 360,
+        "first_slow_frame": 3,
+        "extra_iterations": 240,
+        "used": 360,
+        "clipped_ticks": 357,
+        "first_extra_at": 120,
+        "last_extra_at": 359,
+        "extra_steps_used": 240,
+        "gate_stop": null,
+        "min_extra_progress_mm": 2.9999999999998916,
+        "last_progress_mm": 3.0000000000000027
+      },
+      "group": "budget",
+      "name": "soft",
+      "elapsed_ns": 21730327
+    },
+    {
+      "passed": true,
+      "details": {
+        "requested": 120,
+        "remaining": 135,
+        "limit_if_slow": 135,
+        "effective": 135,
+        "first_slow_frame": 3,
+        "extra_iterations": 15,
+        "used": 135,
+        "clipped_ticks": 132,
+        "first_extra_at": 120,
+        "last_extra_at": 134,
+        "extra_steps_used": 15,
+        "gate_stop": null,
+        "min_extra_progress_mm": 3.0000000000000027,
+        "last_progress_mm": 3.0000000000000027
+      },
+      "group": "budget",
+      "name": "total",
+      "elapsed_ns": 20006019
+    },
+    {
+      "passed": true,
+      "details": {
+        "requested": 400,
+        "remaining": 10000,
+        "limit_if_slow": 1000,
+        "effective": 1000,
+        "first_slow_frame": 3,
+        "extra_iterations": 600,
+        "used": 1000,
+        "clipped_ticks": 997,
+        "first_extra_at": 400,
+        "last_extra_at": 999,
+        "extra_steps_used": 600,
+        "gate_stop": null,
+        "min_extra_progress_mm": 2.9999999999998916,
+        "last_progress_mm": 3.0000000000001137
+      },
+      "group": "budget",
+      "name": "clip",
+      "elapsed_ns": 32118678
+    },
+    {
+      "passed": true,
+      "details": {
+        "port": 18380,
+        "deploy_only": true
+      },
+      "group": "interface",
+      "name": "render_and_lock_settings",
+      "elapsed_ns": 101685778
+    },
+    {
+      "passed": true,
+      "details": {
+        "in_process_doubles": true,
+        "real_training": false,
+        "logical_calls": [
+          "/v3/register",
+          "/reset",
+          "/train",
+          "/v1/load_lora_adapter",
+          "/v1/chat/completions",
+          "/select"
+        ]
+      },
+      "group": "transaction_stubs",
+      "name": "lora",
+      "elapsed_ns": 1535068803
+    },
+    {
+      "passed": true,
+      "details": {
+        "in_process_doubles": true,
+        "real_training": false,
+        "logical_calls": []
+      },
+      "group": "transaction_stubs",
+      "name": "prompt",
+      "elapsed_ns": 1062942253
+    },
+    {
+      "passed": true,
+      "details": {
+        "combinations": 256,
+        "slow": 4,
+        "gravity": 8,
+        "free_max_N": 0.0,
+        "wrong_slow": 0
+      },
+      "group": "physical",
+      "name": "actuation",
+      "elapsed_ns": 28755578
+    },
+    {
+      "passed": true,
+      "details": 9,
+      "group": "physical",
+      "name": "latch",
+      "elapsed_ns": 27238
+    },
+    {
+      "passed": true,
+      "details": [
+        [
+          {
+            "gripper": 1
+          },
+          true
+        ],
+        [
+          {
+            "gripper": -1
+          },
+          false
+        ],
+        [
+          {
+            "gripper": 1
+          },
+          false
+        ],
+        [
+          {
+            "gripper": -1,
+            "steps": 20
+          },
+          false
+        ],
+        [
+          {
+            "steps": 12,
+            "gripper": 1
+          },
+          true
+        ]
+      ],
+      "group": "interface",
+      "name": "prompt",
+      "elapsed_ns": 27316531
+    },
+    {
+      "passed": true,
+      "details": {
+        "frames": 465,
+        "detector_calls": 465,
+        "events": [
+          "GRASP_CONFIRMED",
+          "SLIP_DROPPED"
+        ],
+        "tare_kg": 0.21165830425609375
+      },
+      "group": "physical",
+      "name": "slip_and_tare_False_False",
+      "elapsed_ns": 45623656
+    },
+    {
+      "passed": true,
+      "details": {
+        "frames": 465,
+        "detector_calls": 465,
+        "events": [
+          "GRASP_CONFIRMED",
+          "SLIP_DROPPED"
+        ],
+        "tare_kg": 0.21165830425609375
+      },
+      "group": "physical",
+      "name": "slip_and_tare_False_True",
+      "elapsed_ns": 45823238
+    },
+    {
+      "passed": true,
+      "details": {
+        "event": "UNEXPECTED_COLLISION",
+        "frames": 28,
+        "detector_calls": 28
+      },
+      "group": "physical",
+      "name": "free_collision_False",
+      "elapsed_ns": 2898410
+    },
+    {
+      "passed": true,
+      "details": {
+        "frames": 465,
+        "detector_calls": 465,
+        "events": [
+          "GRASP_CONFIRMED",
+          "SLIP_DROPPED"
+        ],
+        "tare_kg": 0.21165830425609375
+      },
+      "group": "physical",
+      "name": "slip_and_tare_True_False",
+      "elapsed_ns": 45263568
+    },
+    {
+      "passed": true,
+      "details": {
+        "frames": 465,
+        "detector_calls": 465,
+        "events": [
+          "GRASP_CONFIRMED",
+          "SLIP_DROPPED"
+        ],
+        "tare_kg": 0.21165830425609375
+      },
+      "group": "physical",
+      "name": "slip_and_tare_True_True",
+      "elapsed_ns": 46167468
+    },
+    {
+      "passed": true,
+      "details": {
+        "event": "UNEXPECTED_COLLISION",
+        "frames": 28,
+        "detector_calls": 28
+      },
+      "group": "physical",
+      "name": "free_collision_True",
+      "elapsed_ns": 2948636
+    },
+    {
+      "passed": true,
+      "details": "missing evidence, invalid mass, slip, truncation and supervision fields rejected",
+      "group": "interface",
+      "name": "negative",
+      "elapsed_ns": 13585475
+    },
+    {
+      "passed": true,
+      "details": {
+        "layer": "off",
+        "material": false,
+        "slow": "off"
+      },
+      "group": "ablation",
+      "name": "A",
+      "elapsed_ns": 450394
+    },
+    {
+      "passed": true,
+      "details": {
+        "layer": "v3.2",
+        "material": false,
+        "slow": "off"
+      },
+      "group": "ablation",
+      "name": "B",
+      "elapsed_ns": 371806
+    },
+    {
+      "passed": true,
+      "details": {
+        "layer": "v3.3",
+        "material": true,
+        "slow": "off"
+      },
+      "group": "ablation",
+      "name": "B+",
+      "elapsed_ns": 380554
+    },
+    {
+      "passed": true,
+      "details": {
+        "layer": "v3.3",
+        "material": true,
+        "slow": "prompt"
+      },
+      "group": "ablation",
+      "name": "D-Prompt",
+      "elapsed_ns": 356489
+    },
+    {
+      "passed": true,
+      "details": {
+        "layer": "v3.3",
+        "material": true,
+        "slow": "lora"
+      },
+      "group": "ablation",
+      "name": "D-LoRA",
+      "elapsed_ns": 359089
+    },
+    {
+      "passed": true,
+      "details": {
+        "ports": [
+          18080,
+          17600,
+          17601,
+          17602,
+          18770,
+          18772,
+          18180,
+          17700,
+          17701,
+          17702,
+          18870,
+          18872,
+          18280,
+          17800,
+          17801,
+          17802,
+          18970,
+          18972,
+          18380,
+          17900,
+          17901,
+          17902,
+          19070,
+          19072
+        ],
+        "gpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "group": "interface",
+      "name": "portability",
+      "elapsed_ns": 72354327
+    }
+  ]
+}

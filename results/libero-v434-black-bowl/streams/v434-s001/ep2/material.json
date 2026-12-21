@@ -1,0 +1,125 @@
+{
+  "history": [
+    {
+      "frame": 0,
+      "reason": "reset",
+      "before": false,
+      "after": false,
+      "requested": null
+    },
+    {
+      "frame": 1902,
+      "reason": "close",
+      "before": false,
+      "after": false,
+      "requested": false
+    },
+    {
+      "frame": 2300,
+      "reason": "GRASP_EMPTY",
+      "before": false,
+      "after": false,
+      "requested": null
+    },
+    {
+      "frame": 4951,
+      "reason": "close",
+      "before": false,
+      "after": false,
+      "requested": false
+    },
+    {
+      "frame": 5235,
+      "reason": "GRASP_CONFIRMED",
+      "before": false,
+      "after": false,
+      "requested": null
+    },
+    {
+      "frame": 6170,
+      "reason": "SLIP_DROPPED",
+      "before": false,
+      "after": false,
+      "requested": null
+    },
+    {
+      "frame": 11446,
+      "reason": "close",
+      "before": false,
+      "after": false,
+      "requested": false
+    },
+    {
+      "frame": 11745,
+      "reason": "GRASP_CONFIRMED",
+      "before": false,
+      "after": false,
+      "requested": null
+    },
+    {
+      "frame": 15546,
+      "reason": "reset",
+      "before": false,
+      "after": false,
+      "requested": null
+    }
+  ],
+  "commands": [
+    {
+      "frame": 1902,
+      "arguments": {
+        "gripper": 1,
+        "steps": 20
+      },
+      "before": false,
+      "state": "close",
+      "fragile": false,
+      "explicit": false,
+      "error": false,
+      "event": "GRASP_EMPTY",
+      "end": 2301,
+      "after": false
+    },
+    {
+      "frame": 4951,
+      "arguments": {
+        "gripper": 1,
+        "steps": 20
+      },
+      "before": false,
+      "state": "close",
+      "fragile": false,
+      "explicit": false,
+      "error": false,
+      "event": "GRASP_CONFIRMED",
+      "end": 5451,
+      "after": false
+    },
+    {
+      "frame": 11446,
+      "arguments": {
+        "gripper": 1,
+        "steps": 20
+      },
+      "before": false,
+      "state": "close",
+      "fragile": false,
+      "explicit": false,
+      "error": false,
+      "event": "GRASP_CONFIRMED",
+      "end": 11946,
+      "after": false
+    }
+  ],
+  "frames": 15546,
+  "detector_calls": 15546,
+  "matched": 15546,
+  "coverage": 1.0,
+  "held": 4735,
+  "armed": 3987,
+  "ff_free_N": 0.0,
+  "wrong": 0,
+  "active": 0,
+  "adjusted_ticks": 0,
+  "aligned": true
+}

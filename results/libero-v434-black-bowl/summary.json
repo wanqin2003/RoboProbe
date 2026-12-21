@@ -1,0 +1,2359 @@
+{
+  "schema": "black_bowl_v4_3_4/1",
+  "final": true,
+  "complete": true,
+  "scored": 16,
+  "planned": 16,
+  "passed": true,
+  "issues": [],
+  "groups": {
+    "B+": {
+      "scored": 8,
+      "success": 4,
+      "success_rate": 0.5,
+      "close_count": 28,
+      "steps_histogram": {
+        "30": 8,
+        "20": 14,
+        "25": 6
+      },
+      "steps_5": 0,
+      "median_steps": 22.5,
+      "fragile": 0,
+      "fragile_histogram": {},
+      "initial_actual": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "paired": 8,
+      "gained": 4,
+      "lost": 1
+    },
+    "D-LoRA": {
+      "scored": 8,
+      "success": 6,
+      "success_rate": 0.75,
+      "close_count": 25,
+      "steps_histogram": {
+        "30": 12,
+        "20": 4,
+        "25": 9
+      },
+      "steps_5": 0,
+      "median_steps": 25,
+      "fragile": 0,
+      "fragile_histogram": {},
+      "initial_actual": [
+        16,
+        20,
+        16,
+        16,
+        16,
+        20,
+        20,
+        20
+      ],
+      "paired": 8,
+      "gained": 3,
+      "lost": 1
+    }
+  },
+  "rows": [
+    {
+      "group": "B+",
+      "task": "black_bowl",
+      "init_id": 40,
+      "seed": 7,
+      "episode": 1,
+      "sid": "v434-s001",
+      "issues": [],
+      "state": "SCORED",
+      "source": "streams/v434-s001/ep1",
+      "account_start_ns": 3509557070758485,
+      "account_end_ns": 3509969887310684,
+      "worker_s": 0,
+      "update": "off",
+      "rollback": null,
+      "exit_code": 1,
+      "native_success": false,
+      "truncated": true,
+      "stop_reason": "cell_budget",
+      "model": "RLinf/Lento-1.0",
+      "force_layer": "v3.3",
+      "planner_rounds": 25,
+      "env_steps": 1006,
+      "algorithm_e2e_s": 345.59134630439803,
+      "slip_count": 1,
+      "empty_count": 1,
+      "status": "truncated",
+      "success": false,
+      "episode_error": false,
+      "init_state_sha256": "bc6923b7fe71c729548dee2786142701ea693c2393518b193fe72736fe21e3ad",
+      "agentview_rgb_sha256": "31025aa76a06f1bbeed35d75247503d20c35c04046038c62fd69dff9876389d4",
+      "robot0_eye_in_hand_rgb_sha256": "1ed5683e3e34aa16291bea3347a6479bad78a0db1aad9aeaf33fac993375d237",
+      "matches_old": true,
+      "system_sha256": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+      "original_prompt": true,
+      "close_requested": [
+        30,
+        30,
+        30
+      ],
+      "close_actual": [
+        16,
+        30,
+        30
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the small silver ramekin, not the bowl farther right",
+      "version": 0,
+      "planner_models": [
+        [
+          "RLinf/Lento-1.0",
+          "RLinf/Lento-1.0"
+        ]
+      ],
+      "prompt_request_matches": 25,
+      "route_ok": true,
+      "model_calls": 62,
+      "model_calls_by_role": {
+        "segmenter": 26,
+        "planner": 25,
+        "grounder": 11
+      },
+      "planner_responses": 25
+    },
+    {
+      "group": "B+",
+      "task": "black_bowl",
+      "init_id": 41,
+      "seed": 8,
+      "episode": 2,
+      "sid": "v434-s001",
+      "issues": [],
+      "state": "SCORED",
+      "source": "streams/v434-s001/ep2",
+      "account_start_ns": 3509969907632865,
+      "account_end_ns": 3510240778871674,
+      "worker_s": 0,
+      "update": "off",
+      "rollback": null,
+      "exit_code": 0,
+      "native_success": true,
+      "truncated": false,
+      "stop_reason": "native_task_success",
+      "model": "RLinf/Lento-1.0",
+      "force_layer": "v3.3",
+      "planner_rounds": 16,
+      "env_steps": 591,
+      "algorithm_e2e_s": 215.0917700245045,
+      "slip_count": 1,
+      "empty_count": 1,
+      "status": "completed",
+      "success": true,
+      "episode_error": false,
+      "init_state_sha256": "cbb7e020f73c995a89981cf99c92ca59344493183d4ffe6ee75840444eeff19f",
+      "agentview_rgb_sha256": "20fd731ba8a00388e812e8e130e91600d7dd1addb3ee70a4d165a92d46dd7c24",
+      "robot0_eye_in_hand_rgb_sha256": "3347d36d3a24349ff8c30f78e5046c8499dff95a8a155d90c99eae45274fb895",
+      "matches_old": true,
+      "system_sha256": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+      "original_prompt": true,
+      "close_requested": [
+        20,
+        20,
+        20
+      ],
+      "close_actual": [
+        16,
+        20,
+        20
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the red rimmed plate and the silver ramekin, not the bowl farther right",
+      "version": 0,
+      "planner_models": [
+        [
+          "RLinf/Lento-1.0",
+          "RLinf/Lento-1.0"
+        ]
+      ],
+      "prompt_request_matches": 16,
+      "route_ok": true,
+      "model_calls": 42,
+      "model_calls_by_role": {
+        "segmenter": 19,
+        "planner": 16,
+        "grounder": 7
+      },
+      "planner_responses": 16
+    },
+    {
+      "group": "B+",
+      "task": "black_bowl",
+      "init_id": 42,
+      "seed": 9,
+      "episode": 3,
+      "sid": "v434-s001",
+      "issues": [],
+      "state": "SCORED",
+      "source": "streams/v434-s001/ep3",
+      "account_start_ns": 3510240801339129,
+      "account_end_ns": 3510679569677288,
+      "worker_s": 0,
+      "update": "off",
+      "rollback": null,
+      "exit_code": 1,
+      "native_success": false,
+      "truncated": true,
+      "stop_reason": "cell_budget",
+      "model": "RLinf/Lento-1.0",
+      "force_layer": "v3.3",
+      "planner_rounds": 25,
+      "env_steps": 1185,
+      "algorithm_e2e_s": 378.3985940515995,
+      "slip_count": 2,
+      "empty_count": 2,
+      "status": "truncated",
+      "success": false,
+      "episode_error": false,
+      "init_state_sha256": "82a2bae1656cc86cddc631b84746c5baa9eac8d87f1168ed5b813ccbbb7b8605",
+      "agentview_rgb_sha256": "bde974b5bc644c33d02925876e962bd58808f1a3b29bf515c9bf431874c3840d",
+      "robot0_eye_in_hand_rgb_sha256": "0e9d240903c2e23b411187afba0c6fc85169615cee098a6889022a6ec0d9f1b0",
+      "matches_old": true,
+      "system_sha256": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+      "original_prompt": true,
+      "close_requested": [
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "close_actual": [
+        16,
+        30,
+        30,
+        30,
+        17
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_EMPTY"
+      ],
+      "first_query": "center of the black patterned bowl between the red rimmed plate and the silver ramekin, not the bowl farther right",
+      "version": 0,
+      "planner_models": [
+        [
+          "RLinf/Lento-1.0",
+          "RLinf/Lento-1.0"
+        ]
+      ],
+      "prompt_request_matches": 25,
+      "route_ok": true,
+      "model_calls": 65,
+      "model_calls_by_role": {
+        "segmenter": 32,
+        "planner": 25,
+        "grounder": 8
+      },
+      "planner_responses": 25
+    },
+    {
+      "group": "B+",
+      "task": "black_bowl",
+      "init_id": 43,
+      "seed": 10,
+      "episode": 4,
+      "sid": "v434-s001",
+      "issues": [],
+      "state": "SCORED",
+      "source": "streams/v434-s001/ep4",
+      "account_start_ns": 3510679593534019,
+      "account_end_ns": 3511082655614461,
+      "worker_s": 0,
+      "update": "off",
+      "rollback": null,
+      "exit_code": 1,
+      "native_success": false,
+      "truncated": true,
+      "stop_reason": "cell_budget",
+      "model": "RLinf/Lento-1.0",
+      "force_layer": "v3.3",
+      "planner_rounds": 25,
+      "env_steps": 990,
+      "algorithm_e2e_s": 343.47977702040225,
+      "slip_count": 1,
+      "empty_count": 1,
+      "status": "truncated",
+      "success": false,
+      "episode_error": false,
+      "init_state_sha256": "73edd1cd3c0667f1be358d67fcdfc4b560825472796bf6aee53a762ba26a4c66",
+      "agentview_rgb_sha256": "76fc2fda7e88550a442ff0c1dea4165a047feb3214d3c98eda5845483d0a3e29",
+      "robot0_eye_in_hand_rgb_sha256": "7284924905ac1429abbd7f4e7216f07fce3c1c34098cb020d8d0bd13add9c067",
+      "matches_old": true,
+      "system_sha256": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+      "original_prompt": true,
+      "close_requested": [
+        20,
+        20,
+        25,
+        25,
+        25
+      ],
+      "close_actual": [
+        16,
+        20,
+        25,
+        25,
+        25
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the silver ramekin, not the bowl farther right",
+      "version": 0,
+      "planner_models": [
+        [
+          "RLinf/Lento-1.0",
+          "RLinf/Lento-1.0"
+        ]
+      ],
+      "prompt_request_matches": 25,
+      "route_ok": true,
+      "model_calls": 68,
+      "model_calls_by_role": {
+        "segmenter": 36,
+        "planner": 25,
+        "grounder": 7
+      },
+      "planner_responses": 25
+    },
+    {
+      "group": "B+",
+      "task": "black_bowl",
+      "init_id": 44,
+      "seed": 11,
+      "episode": 1,
+      "sid": "v434-s003",
+      "issues": [],
+      "state": "SCORED",
+      "source": "streams/v434-s003/ep1",
+      "account_start_ns": 3513039231016294,
+      "account_end_ns": 3513301554580077,
+      "worker_s": 0,
+      "update": "off",
+      "rollback": null,
+      "exit_code": 0,
+      "native_success": true,
+      "truncated": false,
+      "stop_reason": "native_task_success",
+      "model": "RLinf/Lento-1.0",
+      "force_layer": "v3.3",
+      "planner_rounds": 18,
+      "env_steps": 525,
+      "algorithm_e2e_s": 208.7989496984519,
+      "slip_count": 0,
+      "empty_count": 2,
+      "status": "completed",
+      "success": true,
+      "episode_error": false,
+      "init_state_sha256": "e5e5740072f7787db30d3b6108e23c17b2ae6e372c2bd441579d8674e4cc2b2a",
+      "agentview_rgb_sha256": "497ac52c05fb7631f0595f4f41ecb86d7cc2e35f5643a82b3127b053aab82032",
+      "robot0_eye_in_hand_rgb_sha256": "9c1dd2bb0a8153c4067e29832db93629af92288637edba3f2769f8f0f0bca648",
+      "matches_old": true,
+      "system_sha256": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+      "original_prompt": true,
+      "close_requested": [
+        20,
+        20,
+        20
+      ],
+      "close_actual": [
+        16,
+        20,
+        20
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the silver ramekin, not the bowl farther right",
+      "version": 0,
+      "planner_models": [
+        [
+          "RLinf/Lento-1.0",
+          "RLinf/Lento-1.0"
+        ]
+      ],
+      "prompt_request_matches": 18,
+      "route_ok": true,
+      "model_calls": 45,
+      "model_calls_by_role": {
+        "segmenter": 21,
+        "planner": 18,
+        "grounder": 6
+      },
+      "planner_responses": 18
+    },
+    {
+      "group": "B+",
+      "task": "black_bowl",
+      "init_id": 45,
+      "seed": 12,
+      "episode": 2,
+      "sid": "v434-s003",
+      "issues": [],
+      "state": "SCORED",
+      "source": "streams/v434-s003/ep2",
+      "account_start_ns": 3513301574945951,
+      "account_end_ns": 3513537647948079,
+      "worker_s": 0,
+      "update": "off",
+      "rollback": null,
+      "exit_code": 0,
+      "native_success": true,
+      "truncated": false,
+      "stop_reason": "native_task_success",
+      "model": "RLinf/Lento-1.0",
+      "force_layer": "v3.3",
+      "planner_rounds": 13,
+      "env_steps": 486,
+      "algorithm_e2e_s": 183.24478577869013,
+      "slip_count": 1,
+      "empty_count": 1,
+      "status": "completed",
+      "success": true,
+      "episode_error": false,
+      "init_state_sha256": "aeed457c3aaa84628169ec809ab31fea7d3baed43d4e0e68970d01485d8b4987",
+      "agentview_rgb_sha256": "71f0a4ed38acf240e24264567667c913ea5240183e86d220476bc8e53d0f8df7",
+      "robot0_eye_in_hand_rgb_sha256": "4322841c53f3e00dda84319ec192c2142193197310238dbfab92441c36752d13",
+      "matches_old": true,
+      "system_sha256": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+      "original_prompt": true,
+      "close_requested": [
+        20,
+        20,
+        25
+      ],
+      "close_actual": [
+        16,
+        20,
+        25
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white plate and the silver ramekin, not the bowl farther right",
+      "version": 0,
+      "planner_models": [
+        [
+          "RLinf/Lento-1.0",
+          "RLinf/Lento-1.0"
+        ]
+      ],
+      "prompt_request_matches": 13,
+      "route_ok": true,
+      "model_calls": 36,
+      "model_calls_by_role": {
+        "segmenter": 17,
+        "planner": 13,
+        "grounder": 6
+      },
+      "planner_responses": 13
+    },
+    {
+      "group": "B+",
+      "task": "black_bowl",
+      "init_id": 46,
+      "seed": 13,
+      "episode": 3,
+      "sid": "v434-s003",
+      "issues": [],
+      "state": "SCORED",
+      "source": "streams/v434-s003/ep3",
+      "account_start_ns": 3513537669348869,
+      "account_end_ns": 3514042629068717,
+      "worker_s": 0,
+      "update": "off",
+      "rollback": null,
+      "exit_code": 1,
+      "native_success": false,
+      "truncated": true,
+      "stop_reason": "cell_budget",
+      "model": "RLinf/Lento-1.0",
+      "force_layer": "v3.3",
+      "planner_rounds": 25,
+      "env_steps": 1411,
+      "algorithm_e2e_s": 440.74011484207585,
+      "slip_count": 1,
+      "empty_count": 1,
+      "status": "truncated",
+      "success": false,
+      "episode_error": false,
+      "init_state_sha256": "54b3e75ce4b8126c50bc354ae6c534c6e9c2f6180a86a8cc97100a598c8082f1",
+      "agentview_rgb_sha256": "e9b5f55a6ca0bf562f0143e2059644a0fd347b649f353a3cd840c008c5128778",
+      "robot0_eye_in_hand_rgb_sha256": "ac28b138ad30c49e0021bdb39ced05d3396af94365b86b3f03ac3a0b9b6cd374",
+      "matches_old": true,
+      "system_sha256": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+      "original_prompt": true,
+      "close_requested": [
+        20,
+        20,
+        25,
+        25
+      ],
+      "close_actual": [
+        16,
+        20,
+        25,
+        25
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the silver ramekin, the lower left bowl in agentview, not the bowl farther right",
+      "version": 0,
+      "planner_models": [
+        [
+          "RLinf/Lento-1.0",
+          "RLinf/Lento-1.0"
+        ]
+      ],
+      "prompt_request_matches": 25,
+      "route_ok": true,
+      "model_calls": 62,
+      "model_calls_by_role": {
+        "segmenter": 28,
+        "planner": 25,
+        "grounder": 9
+      },
+      "planner_responses": 25
+    },
+    {
+      "group": "B+",
+      "task": "black_bowl",
+      "init_id": 47,
+      "seed": 14,
+      "episode": 4,
+      "sid": "v434-s003",
+      "issues": [],
+      "state": "SCORED",
+      "source": "streams/v434-s003/ep4",
+      "account_start_ns": 3514042649496359,
+      "account_end_ns": 3514226117076034,
+      "worker_s": 0,
+      "update": "off",
+      "rollback": null,
+      "exit_code": 0,
+      "native_success": true,
+      "truncated": false,
+      "stop_reason": "native_task_success",
+      "model": "RLinf/Lento-1.0",
+      "force_layer": "v3.3",
+      "planner_rounds": 9,
+      "env_steps": 324,
+      "algorithm_e2e_s": 131.05657527130097,
+      "slip_count": 0,
+      "empty_count": 1,
+      "status": "completed",
+      "success": true,
+      "episode_error": false,
+      "init_state_sha256": "4f5e968e3f8a21ea074562fb9ce67e13dc39cfba572b37e5cc18e15d8f939a1f",
+      "agentview_rgb_sha256": "58c4102bf00d2cec501fb58f090f50e300b281f8e169f09923455c259b6fd814",
+      "robot0_eye_in_hand_rgb_sha256": "fade9fa49408998aa98c631339fbd1c7a37d1f388784e8b9865910a8b1f1f47c",
+      "matches_old": true,
+      "system_sha256": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+      "original_prompt": true,
+      "close_requested": [
+        20,
+        20
+      ],
+      "close_actual": [
+        16,
+        20
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the red rimmed plate and the silver ramekin, the lower bowl in agentview, not the upper right bowl",
+      "version": 0,
+      "planner_models": [
+        [
+          "RLinf/Lento-1.0",
+          "RLinf/Lento-1.0"
+        ]
+      ],
+      "prompt_request_matches": 9,
+      "route_ok": true,
+      "model_calls": 25,
+      "model_calls_by_role": {
+        "segmenter": 12,
+        "planner": 9,
+        "grounder": 4
+      },
+      "planner_responses": 9
+    },
+    {
+      "group": "D-LoRA",
+      "task": "black_bowl",
+      "init_id": 40,
+      "seed": 7,
+      "episode": 1,
+      "sid": "v434-s002",
+      "issues": [],
+      "state": "SCORED",
+      "source": "streams/v434-s002/ep1",
+      "account_start_ns": 3511087069717986,
+      "account_end_ns": 3511908548951253,
+      "worker_s": 402.2570078507997,
+      "update": "accepted",
+      "rollback": false,
+      "exit_code": 1,
+      "native_success": false,
+      "truncated": true,
+      "stop_reason": "cell_budget",
+      "model": "RLinf/Lento-1.0",
+      "force_layer": "v3.3",
+      "planner_rounds": 25,
+      "env_steps": 1056,
+      "algorithm_e2e_s": 350.179649323225,
+      "slip_count": 1,
+      "empty_count": 1,
+      "status": "truncated",
+      "success": false,
+      "episode_error": false,
+      "init_state_sha256": "bc6923b7fe71c729548dee2786142701ea693c2393518b193fe72736fe21e3ad",
+      "agentview_rgb_sha256": "31025aa76a06f1bbeed35d75247503d20c35c04046038c62fd69dff9876389d4",
+      "robot0_eye_in_hand_rgb_sha256": "1ed5683e3e34aa16291bea3347a6479bad78a0db1aad9aeaf33fac993375d237",
+      "matches_old": true,
+      "system_sha256": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+      "original_prompt": true,
+      "close_requested": [
+        30,
+        30,
+        30
+      ],
+      "close_actual": [
+        16,
+        30,
+        30
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the small silver ramekin, not the bowl farther right",
+      "version": 0,
+      "planner_models": [
+        [
+          "RLinf/Lento-1.0",
+          "RLinf/Lento-1.0"
+        ]
+      ],
+      "prompt_request_matches": 25,
+      "route_ok": true,
+      "active_after": "v3-v434-s002-ep1-g1",
+      "version_after": 1,
+      "update_error": null,
+      "rejection_stage": null,
+      "pipeline_s": 412.3166799498722,
+      "train_completed": true,
+      "migration_passed": true,
+      "margin_delta": 0.5049719884991646,
+      "adapter_delta_l2": 2.3994418699798077,
+      "syntax_ok": true,
+      "accepted_sha256": "57e10952d924f6aaff3406b9af85ab721e45fdea98cbe29cdf11328be9f67645",
+      "model_calls": 62,
+      "model_calls_by_role": {
+        "segmenter": 27,
+        "planner": 25,
+        "grounder": 10
+      },
+      "planner_responses": 25
+    },
+    {
+      "group": "D-LoRA",
+      "task": "black_bowl",
+      "init_id": 41,
+      "seed": 8,
+      "episode": 2,
+      "sid": "v434-s002",
+      "issues": [],
+      "state": "SCORED",
+      "source": "streams/v434-s002/ep2",
+      "account_start_ns": 3511908567400725,
+      "account_end_ns": 3512123717277459,
+      "worker_s": 0.0,
+      "update": "skipped_attribution",
+      "rollback": false,
+      "exit_code": 0,
+      "native_success": true,
+      "truncated": false,
+      "stop_reason": "native_task_success",
+      "model": "v3-v434-s002-ep1-g1",
+      "force_layer": "v3.3",
+      "planner_rounds": 10,
+      "env_steps": 418,
+      "algorithm_e2e_s": 161.99344743881375,
+      "slip_count": 1,
+      "empty_count": 0,
+      "status": "completed",
+      "success": true,
+      "episode_error": false,
+      "init_state_sha256": "cbb7e020f73c995a89981cf99c92ca59344493183d4ffe6ee75840444eeff19f",
+      "agentview_rgb_sha256": "20fd731ba8a00388e812e8e130e91600d7dd1addb3ee70a4d165a92d46dd7c24",
+      "robot0_eye_in_hand_rgb_sha256": "3347d36d3a24349ff8c30f78e5046c8499dff95a8a155d90c99eae45274fb895",
+      "matches_old": true,
+      "system_sha256": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+      "original_prompt": true,
+      "close_requested": [
+        20,
+        25
+      ],
+      "close_actual": [
+        20,
+        25
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the red rimmed plate and the silver ramekin, not the bowl farther right",
+      "version": 1,
+      "planner_models": [
+        [
+          "v3-v434-s002-ep1-g1",
+          "v3-v434-s002-ep1-g1"
+        ]
+      ],
+      "prompt_request_matches": 10,
+      "route_ok": true,
+      "active_after": "v3-v434-s002-ep1-g1",
+      "version_after": 1,
+      "update_error": null,
+      "rejection_stage": null,
+      "pipeline_s": 0.24657556414604187,
+      "train_completed": null,
+      "migration_passed": null,
+      "margin_delta": null,
+      "adapter_delta_l2": null,
+      "used_sha256": "57e10952d924f6aaff3406b9af85ab721e45fdea98cbe29cdf11328be9f67645",
+      "model_calls": 32,
+      "model_calls_by_role": {
+        "segmenter": 16,
+        "planner": 10,
+        "grounder": 6
+      },
+      "planner_responses": 10
+    },
+    {
+      "group": "D-LoRA",
+      "task": "black_bowl",
+      "init_id": 42,
+      "seed": 9,
+      "episode": 3,
+      "sid": "v434-s002",
+      "issues": [],
+      "state": "SCORED",
+      "source": "streams/v434-s002/ep3",
+      "account_start_ns": 3512123737732934,
+      "account_end_ns": 3512545403404401,
+      "worker_s": 178.66237888066098,
+      "update": "rejected",
+      "rollback": true,
+      "exit_code": 0,
+      "native_success": true,
+      "truncated": false,
+      "stop_reason": "native_task_success",
+      "model": "v3-v434-s002-ep1-g1",
+      "force_layer": "v3.3",
+      "planner_rounds": 11,
+      "env_steps": 541,
+      "algorithm_e2e_s": 188.45442143967375,
+      "slip_count": 1,
+      "empty_count": 1,
+      "status": "completed",
+      "success": true,
+      "episode_error": false,
+      "init_state_sha256": "82a2bae1656cc86cddc631b84746c5baa9eac8d87f1168ed5b813ccbbb7b8605",
+      "agentview_rgb_sha256": "bde974b5bc644c33d02925876e962bd58808f1a3b29bf515c9bf431874c3840d",
+      "robot0_eye_in_hand_rgb_sha256": "0e9d240903c2e23b411187afba0c6fc85169615cee098a6889022a6ec0d9f1b0",
+      "matches_old": true,
+      "system_sha256": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+      "original_prompt": true,
+      "close_requested": [
+        30,
+        30,
+        30
+      ],
+      "close_actual": [
+        16,
+        30,
+        30
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the red rimmed plate and the silver ramekin, not the bowl farther right",
+      "version": 1,
+      "planner_models": [
+        [
+          "v3-v434-s002-ep1-g1",
+          "v3-v434-s002-ep1-g1"
+        ]
+      ],
+      "prompt_request_matches": 11,
+      "route_ok": true,
+      "active_after": "v3-v434-s002-ep1-g1",
+      "version_after": 1,
+      "update_error": null,
+      "rejection_stage": "frozen_difference_token_guard",
+      "pipeline_s": 179.38309572311118,
+      "train_completed": true,
+      "migration_passed": false,
+      "margin_delta": 0.6739565916359425,
+      "adapter_delta_l2": 2.176254028370369,
+      "used_sha256": "57e10952d924f6aaff3406b9af85ab721e45fdea98cbe29cdf11328be9f67645",
+      "model_calls": 33,
+      "model_calls_by_role": {
+        "segmenter": 16,
+        "planner": 11,
+        "grounder": 6
+      },
+      "planner_responses": 11
+    },
+    {
+      "group": "D-LoRA",
+      "task": "black_bowl",
+      "init_id": 43,
+      "seed": 10,
+      "episode": 4,
+      "sid": "v434-s002",
+      "issues": [],
+      "state": "SCORED",
+      "source": "streams/v434-s002/ep4",
+      "account_start_ns": 3512545421977157,
+      "account_end_ns": 3513034484244095,
+      "worker_s": 172.52475185506046,
+      "update": "accepted",
+      "rollback": false,
+      "exit_code": 0,
+      "native_success": true,
+      "truncated": false,
+      "stop_reason": "native_task_success",
+      "model": "v3-v434-s002-ep1-g1",
+      "force_layer": "v3.3",
+      "planner_rounds": 14,
+      "env_steps": 828,
+      "algorithm_e2e_s": 254.46722488012165,
+      "slip_count": 1,
+      "empty_count": 1,
+      "status": "completed",
+      "success": true,
+      "episode_error": false,
+      "init_state_sha256": "73edd1cd3c0667f1be358d67fcdfc4b560825472796bf6aee53a762ba26a4c66",
+      "agentview_rgb_sha256": "76fc2fda7e88550a442ff0c1dea4165a047feb3214d3c98eda5845483d0a3e29",
+      "robot0_eye_in_hand_rgb_sha256": "7284924905ac1429abbd7f4e7216f07fce3c1c34098cb020d8d0bd13add9c067",
+      "matches_old": true,
+      "system_sha256": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+      "original_prompt": true,
+      "close_requested": [
+        30,
+        30,
+        30
+      ],
+      "close_actual": [
+        16,
+        30,
+        30
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the silver ramekin, not the bowl farther right",
+      "version": 1,
+      "planner_models": [
+        [
+          "v3-v434-s002-ep1-g1",
+          "v3-v434-s002-ep1-g1"
+        ]
+      ],
+      "prompt_request_matches": 14,
+      "route_ok": true,
+      "active_after": "v3-v434-s002-ep4-g1",
+      "version_after": 2,
+      "update_error": null,
+      "rejection_stage": null,
+      "pipeline_s": 177.68830343801528,
+      "train_completed": true,
+      "migration_passed": true,
+      "margin_delta": 0.5031512714922428,
+      "adapter_delta_l2": 2.163645552240745,
+      "syntax_ok": true,
+      "accepted_sha256": "c31605a489336cafdedf1197ba1921f6a63e5b4f4709aa73c2d13fd4034dbb70",
+      "used_sha256": "57e10952d924f6aaff3406b9af85ab721e45fdea98cbe29cdf11328be9f67645",
+      "model_calls": 34,
+      "model_calls_by_role": {
+        "segmenter": 17,
+        "planner": 14,
+        "grounder": 3
+      },
+      "planner_responses": 14
+    },
+    {
+      "group": "D-LoRA",
+      "task": "black_bowl",
+      "init_id": 44,
+      "seed": 11,
+      "episode": 1,
+      "sid": "v434-s004",
+      "issues": [],
+      "state": "SCORED",
+      "source": "streams/v434-s004/ep1",
+      "account_start_ns": 3514230671199494,
+      "account_end_ns": 3514810079126395,
+      "worker_s": 215.73813891364262,
+      "update": "accepted",
+      "rollback": false,
+      "exit_code": 0,
+      "native_success": true,
+      "truncated": false,
+      "stop_reason": "native_task_success",
+      "model": "RLinf/Lento-1.0",
+      "force_layer": "v3.3",
+      "planner_rounds": 21,
+      "env_steps": 892,
+      "algorithm_e2e_s": 301.77064933115616,
+      "slip_count": 1,
+      "empty_count": 1,
+      "status": "completed",
+      "success": true,
+      "episode_error": false,
+      "init_state_sha256": "e5e5740072f7787db30d3b6108e23c17b2ae6e372c2bd441579d8674e4cc2b2a",
+      "agentview_rgb_sha256": "497ac52c05fb7631f0595f4f41ecb86d7cc2e35f5643a82b3127b053aab82032",
+      "robot0_eye_in_hand_rgb_sha256": "9c1dd2bb0a8153c4067e29832db93629af92288637edba3f2769f8f0f0bca648",
+      "matches_old": true,
+      "system_sha256": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+      "original_prompt": true,
+      "close_requested": [
+        30,
+        30,
+        30
+      ],
+      "close_actual": [
+        16,
+        30,
+        30
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the silver ramekin, not the bowl farther right",
+      "version": 0,
+      "planner_models": [
+        [
+          "RLinf/Lento-1.0",
+          "RLinf/Lento-1.0"
+        ]
+      ],
+      "prompt_request_matches": 21,
+      "route_ok": true,
+      "active_after": "v3-v434-s004-ep1-g1",
+      "version_after": 1,
+      "update_error": null,
+      "rejection_stage": null,
+      "pipeline_s": 221.42585810925812,
+      "train_completed": true,
+      "migration_passed": true,
+      "margin_delta": 0.5765770524740219,
+      "adapter_delta_l2": 2.396498757989963,
+      "syntax_ok": true,
+      "accepted_sha256": "048c65a566d9c90455e499ccb014c14bba5115fa73c979b1bba036c5345328ec",
+      "model_calls": 52,
+      "model_calls_by_role": {
+        "segmenter": 23,
+        "planner": 21,
+        "grounder": 8
+      },
+      "planner_responses": 21
+    },
+    {
+      "group": "D-LoRA",
+      "task": "black_bowl",
+      "init_id": 45,
+      "seed": 12,
+      "episode": 2,
+      "sid": "v434-s004",
+      "issues": [],
+      "state": "SCORED",
+      "source": "streams/v434-s004/ep2",
+      "account_start_ns": 3514810098187398,
+      "account_end_ns": 3515269739018851,
+      "worker_s": 0.0,
+      "update": "skipped_attribution",
+      "rollback": false,
+      "exit_code": 0,
+      "native_success": true,
+      "truncated": false,
+      "stop_reason": "native_task_success",
+      "model": "v3-v434-s004-ep1-g1",
+      "force_layer": "v3.3",
+      "planner_rounds": 21,
+      "env_steps": 1334,
+      "algorithm_e2e_s": 404.53047780832276,
+      "slip_count": 1,
+      "empty_count": 0,
+      "status": "completed",
+      "success": true,
+      "episode_error": false,
+      "init_state_sha256": "aeed457c3aaa84628169ec809ab31fea7d3baed43d4e0e68970d01485d8b4987",
+      "agentview_rgb_sha256": "71f0a4ed38acf240e24264567667c913ea5240183e86d220476bc8e53d0f8df7",
+      "robot0_eye_in_hand_rgb_sha256": "4322841c53f3e00dda84319ec192c2142193197310238dbfab92441c36752d13",
+      "matches_old": true,
+      "system_sha256": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+      "original_prompt": true,
+      "close_requested": [
+        20,
+        25,
+        25
+      ],
+      "close_actual": [
+        20,
+        25,
+        25
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white plate and the silver ramekin, not the bowl farther right",
+      "version": 1,
+      "planner_models": [
+        [
+          "v3-v434-s004-ep1-g1",
+          "v3-v434-s004-ep1-g1"
+        ]
+      ],
+      "prompt_request_matches": 21,
+      "route_ok": true,
+      "active_after": "v3-v434-s004-ep1-g1",
+      "version_after": 1,
+      "update_error": null,
+      "rejection_stage": null,
+      "pipeline_s": 0.28508616192266345,
+      "train_completed": null,
+      "migration_passed": null,
+      "margin_delta": null,
+      "adapter_delta_l2": null,
+      "used_sha256": "048c65a566d9c90455e499ccb014c14bba5115fa73c979b1bba036c5345328ec",
+      "model_calls": 55,
+      "model_calls_by_role": {
+        "segmenter": 27,
+        "planner": 21,
+        "grounder": 7
+      },
+      "planner_responses": 21
+    },
+    {
+      "group": "D-LoRA",
+      "task": "black_bowl",
+      "init_id": 46,
+      "seed": 13,
+      "episode": 3,
+      "sid": "v434-s004",
+      "issues": [],
+      "state": "SCORED",
+      "source": "streams/v434-s004/ep3",
+      "account_start_ns": 3515269759660447,
+      "account_end_ns": 3515565683747300,
+      "worker_s": 0.0,
+      "update": "skipped_attribution",
+      "rollback": false,
+      "exit_code": 0,
+      "native_success": true,
+      "truncated": false,
+      "stop_reason": "native_task_success",
+      "model": "v3-v434-s004-ep1-g1",
+      "force_layer": "v3.3",
+      "planner_rounds": 19,
+      "env_steps": 631,
+      "algorithm_e2e_s": 240.63986990228295,
+      "slip_count": 1,
+      "empty_count": 0,
+      "status": "completed",
+      "success": true,
+      "episode_error": false,
+      "init_state_sha256": "54b3e75ce4b8126c50bc354ae6c534c6e9c2f6180a86a8cc97100a598c8082f1",
+      "agentview_rgb_sha256": "e9b5f55a6ca0bf562f0143e2059644a0fd347b649f353a3cd840c008c5128778",
+      "robot0_eye_in_hand_rgb_sha256": "ac28b138ad30c49e0021bdb39ced05d3396af94365b86b3f03ac3a0b9b6cd374",
+      "matches_old": true,
+      "system_sha256": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+      "original_prompt": true,
+      "close_requested": [
+        20,
+        25,
+        25
+      ],
+      "close_actual": [
+        20,
+        25,
+        25
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the silver ramekin, the lower left bowl in agentview, not the bowl farther right",
+      "version": 1,
+      "planner_models": [
+        [
+          "v3-v434-s004-ep1-g1",
+          "v3-v434-s004-ep1-g1"
+        ]
+      ],
+      "prompt_request_matches": 19,
+      "route_ok": true,
+      "active_after": "v3-v434-s004-ep1-g1",
+      "version_after": 1,
+      "update_error": null,
+      "rejection_stage": null,
+      "pipeline_s": 0.27474562590941787,
+      "train_completed": null,
+      "migration_passed": null,
+      "margin_delta": null,
+      "adapter_delta_l2": null,
+      "used_sha256": "048c65a566d9c90455e499ccb014c14bba5115fa73c979b1bba036c5345328ec",
+      "model_calls": 50,
+      "model_calls_by_role": {
+        "segmenter": 25,
+        "planner": 19,
+        "grounder": 6
+      },
+      "planner_responses": 19
+    },
+    {
+      "group": "D-LoRA",
+      "task": "black_bowl",
+      "init_id": 47,
+      "seed": 14,
+      "episode": 4,
+      "sid": "v434-s004",
+      "issues": [],
+      "state": "SCORED",
+      "source": "streams/v434-s004/ep4",
+      "account_start_ns": 3515565703706819,
+      "account_end_ns": 3515993889842225,
+      "worker_s": 0.0,
+      "update": "skipped_attribution",
+      "rollback": false,
+      "exit_code": 1,
+      "native_success": false,
+      "truncated": true,
+      "stop_reason": "cell_budget",
+      "model": "v3-v434-s004-ep1-g1",
+      "force_layer": "v3.3",
+      "planner_rounds": 25,
+      "env_steps": 1001,
+      "algorithm_e2e_s": 375.81905342591926,
+      "slip_count": 3,
+      "empty_count": 0,
+      "status": "truncated",
+      "success": false,
+      "episode_error": false,
+      "init_state_sha256": "4f5e968e3f8a21ea074562fb9ce67e13dc39cfba572b37e5cc18e15d8f939a1f",
+      "agentview_rgb_sha256": "58c4102bf00d2cec501fb58f090f50e300b281f8e169f09923455c259b6fd814",
+      "robot0_eye_in_hand_rgb_sha256": "fade9fa49408998aa98c631339fbd1c7a37d1f388784e8b9865910a8b1f1f47c",
+      "matches_old": true,
+      "system_sha256": "f4baa93e8dd6711e28317676299df6c79c37d1805a00c517f50a7671a6d8064c",
+      "original_prompt": true,
+      "close_requested": [
+        20,
+        25,
+        25,
+        25,
+        25
+      ],
+      "close_actual": [
+        20,
+        25,
+        25,
+        25,
+        25
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the red rimmed plate and the small silver ramekin, the lower bowl in agentview, not the upper right bowl",
+      "version": 1,
+      "planner_models": [
+        [
+          "v3-v434-s004-ep1-g1",
+          "v3-v434-s004-ep1-g1"
+        ]
+      ],
+      "prompt_request_matches": 25,
+      "route_ok": true,
+      "active_after": "v3-v434-s004-ep1-g1",
+      "version_after": 1,
+      "update_error": null,
+      "rejection_stage": null,
+      "pipeline_s": 0.314645579084754,
+      "train_completed": null,
+      "migration_passed": null,
+      "margin_delta": null,
+      "adapter_delta_l2": null,
+      "used_sha256": "048c65a566d9c90455e499ccb014c14bba5115fa73c979b1bba036c5345328ec",
+      "model_calls": 76,
+      "model_calls_by_role": {
+        "segmenter": 39,
+        "planner": 25,
+        "grounder": 12
+      },
+      "planner_responses": 25
+    }
+  ],
+  "gates": {
+    "offline": true,
+    "service": true,
+    "probe": true,
+    "clock": true,
+    "rollout": true
+  },
+  "clock": {
+    "verified": true,
+    "start_utc": "2026-12-21T03:00:45.745769+00:00",
+    "end_utc": "2026-12-21T05:11:41.984488+00:00",
+    "timestamps_ns": [
+      3508166594329441,
+      3509554715124254,
+      3515996353826418,
+      3516022833171157
+    ],
+    "elapsed_ns": 7856238841716,
+    "eval_elapsed_ns": 6441638702164
+  },
+  "lora": {
+    "trained": 4,
+    "accepted": 3,
+    "rejected": 1,
+    "syntax_passed": 3,
+    "updates": {
+      "accepted": 3,
+      "skipped_attribution": 4,
+      "rejected": 1
+    },
+    "used_models": [
+      "v3-v434-s002-ep1-g1",
+      "v3-v434-s004-ep1-g1"
+    ],
+    "used_episodes": 6,
+    "used_planner_responses": 100,
+    "rollout_verified": true,
+    "unique_planner_responses": 302
+  },
+  "service": {
+    "worker_gpu": 1,
+    "gpus": [
+      4,
+      5,
+      6,
+      7,
+      0,
+      2,
+      1
+    ],
+    "peak_mib": {
+      "4": 27393,
+      "5": 27367,
+      "6": 27367,
+      "7": 27367,
+      "0": 28229,
+      "2": 2443,
+      "1": 27985
+    },
+    "samples": 1488,
+    "health_checks": 48,
+    "errors": [],
+    "worker_limit_mib": 30720,
+    "models_verified": true,
+    "passed": true
+  },
+  "probe": {
+    "scope": "current_accepted_pair",
+    "error": null,
+    "switch_passed": true,
+    "passed": true,
+    "deltas": {
+      "base_A": {
+        "common_context_steps": 8,
+        "matched_logprobs": 60,
+        "max_abs_delta": 1.767056941986084,
+        "mean_abs_delta": 0.3615563632279456,
+        "same_tokens": true,
+        "same_topk": false
+      },
+      "base_B": {
+        "common_context_steps": 8,
+        "matched_logprobs": 62,
+        "max_abs_delta": 0.7388401031494141,
+        "mean_abs_delta": 0.1299628290916732,
+        "same_tokens": true,
+        "same_topk": false
+      },
+      "A_B": {
+        "common_context_steps": 8,
+        "matched_logprobs": 60,
+        "max_abs_delta": 1.02821683883667,
+        "mean_abs_delta": 0.24610053387599465,
+        "same_tokens": true,
+        "same_topk": false
+      },
+      "base_repeat": {
+        "common_context_steps": 8,
+        "matched_logprobs": 64,
+        "max_abs_delta": 0.0,
+        "mean_abs_delta": 0.0,
+        "same_tokens": true,
+        "same_topk": true
+      },
+      "A_repeat": {
+        "common_context_steps": 8,
+        "matched_logprobs": 64,
+        "max_abs_delta": 0.0,
+        "mean_abs_delta": 0.0,
+        "same_tokens": true,
+        "same_topk": true
+      }
+    },
+    "verified": true,
+    "overlap_with_rollout": [
+      "048c65a566d9c90455e499ccb014c14bba5115fa73c979b1bba036c5345328ec"
+    ],
+    "weight_sha256": [
+      "048c65a566d9c90455e499ccb014c14bba5115fa73c979b1bba036c5345328ec",
+      "c31605a489336cafdedf1197ba1921f6a63e5b4f4709aa73c2d13fd4034dbb70"
+    ]
+  },
+  "historical_groups": {
+    "B": {
+      "scored": 8,
+      "success": 7,
+      "success_rate": 0.875,
+      "close_count": 28,
+      "steps_histogram": {
+        "30": 7,
+        "20": 15,
+        "25": 6
+      },
+      "steps_5": 0,
+      "median_steps": 20.0,
+      "fragile": 0,
+      "fragile_histogram": {},
+      "initial_actual": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    "B+": {
+      "scored": 8,
+      "success": 1,
+      "success_rate": 0.125,
+      "close_count": 39,
+      "steps_histogram": {
+        "30": 3,
+        "25": 15,
+        "20": 21
+      },
+      "steps_5": 0,
+      "median_steps": 20,
+      "fragile": 31,
+      "fragile_histogram": {
+        "30": 3,
+        "25": 11,
+        "20": 17
+      },
+      "initial_actual": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    "D-LoRA": {
+      "scored": 8,
+      "success": 4,
+      "success_rate": 0.5,
+      "close_count": 29,
+      "steps_histogram": {
+        "20": 19,
+        "25": 10
+      },
+      "steps_5": 0,
+      "median_steps": 20,
+      "fragile": 18,
+      "fragile_histogram": {
+        "20": 12,
+        "25": 6
+      },
+      "initial_actual": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    }
+  },
+  "historical_rows": [
+    {
+      "group": "B",
+      "init_id": 40,
+      "source": "streams/v433-s041/ep1",
+      "seed": 7,
+      "issues": [],
+      "update": "off",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "bc6923b7fe71c729548dee2786142701ea693c2393518b193fe72736fe21e3ad",
+      "agentview_rgb_sha256": "31025aa76a06f1bbeed35d75247503d20c35c04046038c62fd69dff9876389d4",
+      "robot0_eye_in_hand_rgb_sha256": "1ed5683e3e34aa16291bea3347a6479bad78a0db1aad9aeaf33fac993375d237",
+      "success": true,
+      "close_requested": [
+        30,
+        30,
+        30
+      ],
+      "close_actual": [
+        16,
+        30,
+        30
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the small silver ramekin, not the bowl farther right"
+    },
+    {
+      "group": "B",
+      "init_id": 41,
+      "source": "streams/v433-s041/ep2",
+      "seed": 8,
+      "issues": [],
+      "update": "off",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "cbb7e020f73c995a89981cf99c92ca59344493183d4ffe6ee75840444eeff19f",
+      "agentview_rgb_sha256": "20fd731ba8a00388e812e8e130e91600d7dd1addb3ee70a4d165a92d46dd7c24",
+      "robot0_eye_in_hand_rgb_sha256": "3347d36d3a24349ff8c30f78e5046c8499dff95a8a155d90c99eae45274fb895",
+      "success": false,
+      "close_requested": [
+        20,
+        20,
+        25,
+        25,
+        25
+      ],
+      "close_actual": [
+        16,
+        20,
+        25,
+        25,
+        25
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the red rimmed plate and the silver ramekin, not the bowl farther right"
+    },
+    {
+      "group": "B",
+      "init_id": 42,
+      "source": "streams/v433-s041/ep3",
+      "seed": 9,
+      "issues": [],
+      "update": "off",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "82a2bae1656cc86cddc631b84746c5baa9eac8d87f1168ed5b813ccbbb7b8605",
+      "agentview_rgb_sha256": "bde974b5bc644c33d02925876e962bd58808f1a3b29bf515c9bf431874c3840d",
+      "robot0_eye_in_hand_rgb_sha256": "0e9d240903c2e23b411187afba0c6fc85169615cee098a6889022a6ec0d9f1b0",
+      "success": true,
+      "close_requested": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "close_actual": [
+        16,
+        30,
+        30,
+        30
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the red rimmed plate and the silver ramekin, not the bowl farther right"
+    },
+    {
+      "group": "B",
+      "init_id": 43,
+      "source": "streams/v433-s041/ep4",
+      "seed": 10,
+      "issues": [],
+      "update": "off",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "73edd1cd3c0667f1be358d67fcdfc4b560825472796bf6aee53a762ba26a4c66",
+      "agentview_rgb_sha256": "76fc2fda7e88550a442ff0c1dea4165a047feb3214d3c98eda5845483d0a3e29",
+      "robot0_eye_in_hand_rgb_sha256": "7284924905ac1429abbd7f4e7216f07fce3c1c34098cb020d8d0bd13add9c067",
+      "success": true,
+      "close_requested": [
+        20,
+        20,
+        25,
+        25
+      ],
+      "close_actual": [
+        16,
+        20,
+        25,
+        25
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the silver ramekin, not the bowl farther right"
+    },
+    {
+      "group": "B+",
+      "init_id": 40,
+      "source": "streams/v433-s042/ep1",
+      "seed": 7,
+      "issues": [],
+      "update": "off",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "bc6923b7fe71c729548dee2786142701ea693c2393518b193fe72736fe21e3ad",
+      "agentview_rgb_sha256": "31025aa76a06f1bbeed35d75247503d20c35c04046038c62fd69dff9876389d4",
+      "robot0_eye_in_hand_rgb_sha256": "1ed5683e3e34aa16291bea3347a6479bad78a0db1aad9aeaf33fac993375d237",
+      "success": false,
+      "close_requested": [
+        30,
+        25,
+        25,
+        30,
+        30
+      ],
+      "close_actual": [
+        16,
+        18,
+        25,
+        30,
+        30
+      ],
+      "fragile_steps": [
+        30,
+        25,
+        25,
+        30,
+        30
+      ],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the small silver ramekin, not the bowl farther right"
+    },
+    {
+      "group": "B+",
+      "init_id": 41,
+      "source": "streams/v433-s042/ep2",
+      "seed": 8,
+      "issues": [],
+      "update": "off",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "cbb7e020f73c995a89981cf99c92ca59344493183d4ffe6ee75840444eeff19f",
+      "agentview_rgb_sha256": "20fd731ba8a00388e812e8e130e91600d7dd1addb3ee70a4d165a92d46dd7c24",
+      "robot0_eye_in_hand_rgb_sha256": "3347d36d3a24349ff8c30f78e5046c8499dff95a8a155d90c99eae45274fb895",
+      "success": false,
+      "close_requested": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "close_actual": [
+        16,
+        20,
+        20,
+        20
+      ],
+      "fragile_steps": [
+        20,
+        20,
+        20
+      ],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_EMPTY"
+      ],
+      "first_query": "center of the black patterned bowl between the red rimmed plate and the silver ramekin, not the bowl farther right"
+    },
+    {
+      "group": "B+",
+      "init_id": 42,
+      "source": "streams/v433-s042/ep3",
+      "seed": 9,
+      "issues": [],
+      "update": "off",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "82a2bae1656cc86cddc631b84746c5baa9eac8d87f1168ed5b813ccbbb7b8605",
+      "agentview_rgb_sha256": "bde974b5bc644c33d02925876e962bd58808f1a3b29bf515c9bf431874c3840d",
+      "robot0_eye_in_hand_rgb_sha256": "0e9d240903c2e23b411187afba0c6fc85169615cee098a6889022a6ec0d9f1b0",
+      "success": false,
+      "close_requested": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "close_actual": [
+        16,
+        18,
+        20,
+        18,
+        20
+      ],
+      "fragile_steps": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the red rimmed plate and the silver ramekin, not the bowl farther right"
+    },
+    {
+      "group": "B+",
+      "init_id": 43,
+      "source": "streams/v433-s042/ep4",
+      "seed": 10,
+      "issues": [],
+      "update": "off",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "73edd1cd3c0667f1be358d67fcdfc4b560825472796bf6aee53a762ba26a4c66",
+      "agentview_rgb_sha256": "76fc2fda7e88550a442ff0c1dea4165a047feb3214d3c98eda5845483d0a3e29",
+      "robot0_eye_in_hand_rgb_sha256": "7284924905ac1429abbd7f4e7216f07fce3c1c34098cb020d8d0bd13add9c067",
+      "success": true,
+      "close_requested": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "close_actual": [
+        16,
+        20,
+        20,
+        20
+      ],
+      "fragile_steps": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the silver ramekin, not the bowl farther right"
+    },
+    {
+      "group": "D-LoRA",
+      "init_id": 40,
+      "source": "streams/v433-s044/ep1",
+      "seed": 7,
+      "issues": [],
+      "update": "rejected",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "bc6923b7fe71c729548dee2786142701ea693c2393518b193fe72736fe21e3ad",
+      "agentview_rgb_sha256": "31025aa76a06f1bbeed35d75247503d20c35c04046038c62fd69dff9876389d4",
+      "robot0_eye_in_hand_rgb_sha256": "1ed5683e3e34aa16291bea3347a6479bad78a0db1aad9aeaf33fac993375d237",
+      "success": false,
+      "close_requested": [
+        20,
+        20,
+        25,
+        25,
+        25
+      ],
+      "close_actual": [
+        16,
+        18,
+        25,
+        25,
+        25
+      ],
+      "fragile_steps": [
+        20,
+        20,
+        25,
+        25,
+        25
+      ],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_EMPTY",
+        "FREE_DONE",
+        "FREE_DONE",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the small silver ramekin, not the bowl farther right"
+    },
+    {
+      "group": "D-LoRA",
+      "init_id": 41,
+      "source": "streams/v433-s044/ep2",
+      "seed": 8,
+      "issues": [],
+      "update": "skipped_attribution",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "cbb7e020f73c995a89981cf99c92ca59344493183d4ffe6ee75840444eeff19f",
+      "agentview_rgb_sha256": "20fd731ba8a00388e812e8e130e91600d7dd1addb3ee70a4d165a92d46dd7c24",
+      "robot0_eye_in_hand_rgb_sha256": "3347d36d3a24349ff8c30f78e5046c8499dff95a8a155d90c99eae45274fb895",
+      "success": true,
+      "close_requested": [
+        20,
+        20,
+        25
+      ],
+      "close_actual": [
+        16,
+        20,
+        25
+      ],
+      "fragile_steps": [
+        20,
+        25
+      ],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the red rimmed plate and the silver ramekin, not the bowl farther right"
+    },
+    {
+      "group": "D-LoRA",
+      "init_id": 42,
+      "source": "streams/v433-s044/ep3",
+      "seed": 9,
+      "issues": [],
+      "update": "skipped_no_new_pair",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "82a2bae1656cc86cddc631b84746c5baa9eac8d87f1168ed5b813ccbbb7b8605",
+      "agentview_rgb_sha256": "bde974b5bc644c33d02925876e962bd58808f1a3b29bf515c9bf431874c3840d",
+      "robot0_eye_in_hand_rgb_sha256": "0e9d240903c2e23b411187afba0c6fc85169615cee098a6889022a6ec0d9f1b0",
+      "success": false,
+      "close_requested": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "close_actual": [
+        16,
+        18,
+        20,
+        18
+      ],
+      "fragile_steps": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_EMPTY"
+      ],
+      "first_query": "center of the black patterned bowl between the red rimmed plate and the silver ramekin, not the bowl farther right"
+    },
+    {
+      "group": "D-LoRA",
+      "init_id": 43,
+      "source": "streams/v433-s044/ep4",
+      "seed": 10,
+      "issues": [],
+      "update": "rejected",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "73edd1cd3c0667f1be358d67fcdfc4b560825472796bf6aee53a762ba26a4c66",
+      "agentview_rgb_sha256": "76fc2fda7e88550a442ff0c1dea4165a047feb3214d3c98eda5845483d0a3e29",
+      "robot0_eye_in_hand_rgb_sha256": "7284924905ac1429abbd7f4e7216f07fce3c1c34098cb020d8d0bd13add9c067",
+      "success": false,
+      "close_requested": [
+        20,
+        20,
+        25,
+        25
+      ],
+      "close_actual": [
+        16,
+        20,
+        25,
+        25
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the silver ramekin, not the bowl farther right"
+    },
+    {
+      "group": "B",
+      "init_id": 44,
+      "source": "streams/v433-s046/ep1",
+      "seed": 11,
+      "issues": [],
+      "update": "off",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "e5e5740072f7787db30d3b6108e23c17b2ae6e372c2bd441579d8674e4cc2b2a",
+      "agentview_rgb_sha256": "497ac52c05fb7631f0595f4f41ecb86d7cc2e35f5643a82b3127b053aab82032",
+      "robot0_eye_in_hand_rgb_sha256": "9c1dd2bb0a8153c4067e29832db93629af92288637edba3f2769f8f0f0bca648",
+      "success": true,
+      "close_requested": [
+        20,
+        20,
+        20
+      ],
+      "close_actual": [
+        16,
+        20,
+        20
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the silver ramekin, not the bowl farther right"
+    },
+    {
+      "group": "B",
+      "init_id": 45,
+      "source": "streams/v433-s046/ep2",
+      "seed": 12,
+      "issues": [],
+      "update": "off",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "aeed457c3aaa84628169ec809ab31fea7d3baed43d4e0e68970d01485d8b4987",
+      "agentview_rgb_sha256": "71f0a4ed38acf240e24264567667c913ea5240183e86d220476bc8e53d0f8df7",
+      "robot0_eye_in_hand_rgb_sha256": "4322841c53f3e00dda84319ec192c2142193197310238dbfab92441c36752d13",
+      "success": true,
+      "close_requested": [
+        20,
+        20,
+        25
+      ],
+      "close_actual": [
+        16,
+        20,
+        25
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white plate and the silver ramekin, not the bowl farther right"
+    },
+    {
+      "group": "B",
+      "init_id": 46,
+      "source": "streams/v433-s046/ep3",
+      "seed": 13,
+      "issues": [],
+      "update": "off",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "54b3e75ce4b8126c50bc354ae6c534c6e9c2f6180a86a8cc97100a598c8082f1",
+      "agentview_rgb_sha256": "e9b5f55a6ca0bf562f0143e2059644a0fd347b649f353a3cd840c008c5128778",
+      "robot0_eye_in_hand_rgb_sha256": "ac28b138ad30c49e0021bdb39ced05d3396af94365b86b3f03ac3a0b9b6cd374",
+      "success": true,
+      "close_requested": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "close_actual": [
+        16,
+        20,
+        20,
+        20
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the silver ramekin, the lower left bowl in agentview, not the bowl farther right"
+    },
+    {
+      "group": "B",
+      "init_id": 47,
+      "source": "streams/v433-s046/ep4",
+      "seed": 14,
+      "issues": [],
+      "update": "off",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "4f5e968e3f8a21ea074562fb9ce67e13dc39cfba572b37e5cc18e15d8f939a1f",
+      "agentview_rgb_sha256": "58c4102bf00d2cec501fb58f090f50e300b281f8e169f09923455c259b6fd814",
+      "robot0_eye_in_hand_rgb_sha256": "fade9fa49408998aa98c631339fbd1c7a37d1f388784e8b9865910a8b1f1f47c",
+      "success": true,
+      "close_requested": [
+        20,
+        20
+      ],
+      "close_actual": [
+        16,
+        20
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the red rimmed plate and the silver ramekin, the lower bowl in agentview, not the upper right bowl"
+    },
+    {
+      "group": "B+",
+      "init_id": 44,
+      "source": "streams/v433-s047/ep1",
+      "seed": 11,
+      "issues": [],
+      "update": "off",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "e5e5740072f7787db30d3b6108e23c17b2ae6e372c2bd441579d8674e4cc2b2a",
+      "agentview_rgb_sha256": "497ac52c05fb7631f0595f4f41ecb86d7cc2e35f5643a82b3127b053aab82032",
+      "robot0_eye_in_hand_rgb_sha256": "9c1dd2bb0a8153c4067e29832db93629af92288637edba3f2769f8f0f0bca648",
+      "success": false,
+      "close_requested": [
+        20,
+        20,
+        25,
+        25
+      ],
+      "close_actual": [
+        16,
+        20,
+        25,
+        25
+      ],
+      "fragile_steps": [
+        20,
+        20,
+        25,
+        25
+      ],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the silver ramekin, not the bowl farther right"
+    },
+    {
+      "group": "B+",
+      "init_id": 45,
+      "source": "streams/v433-s047/ep2",
+      "seed": 12,
+      "issues": [],
+      "update": "off",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "aeed457c3aaa84628169ec809ab31fea7d3baed43d4e0e68970d01485d8b4987",
+      "agentview_rgb_sha256": "71f0a4ed38acf240e24264567667c913ea5240183e86d220476bc8e53d0f8df7",
+      "robot0_eye_in_hand_rgb_sha256": "4322841c53f3e00dda84319ec192c2142193197310238dbfab92441c36752d13",
+      "success": false,
+      "close_requested": [
+        20,
+        20,
+        25,
+        25,
+        25
+      ],
+      "close_actual": [
+        16,
+        20,
+        25,
+        25,
+        25
+      ],
+      "fragile_steps": [
+        20,
+        25,
+        25,
+        25
+      ],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white plate and the silver ramekin, not the bowl farther right"
+    },
+    {
+      "group": "B+",
+      "init_id": 46,
+      "source": "streams/v433-s047/ep3",
+      "seed": 13,
+      "issues": [],
+      "update": "off",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "54b3e75ce4b8126c50bc354ae6c534c6e9c2f6180a86a8cc97100a598c8082f1",
+      "agentview_rgb_sha256": "e9b5f55a6ca0bf562f0143e2059644a0fd347b649f353a3cd840c008c5128778",
+      "robot0_eye_in_hand_rgb_sha256": "ac28b138ad30c49e0021bdb39ced05d3396af94365b86b3f03ac3a0b9b6cd374",
+      "success": false,
+      "close_requested": [
+        20,
+        20,
+        25,
+        25,
+        25,
+        25
+      ],
+      "close_actual": [
+        16,
+        20,
+        25,
+        18,
+        17,
+        25
+      ],
+      "fragile_steps": [
+        20,
+        20,
+        25,
+        25,
+        25,
+        25
+      ],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_EMPTY",
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the silver ramekin, the lower left bowl in agentview, not the bowl farther right"
+    },
+    {
+      "group": "B+",
+      "init_id": 47,
+      "source": "streams/v433-s047/ep4",
+      "seed": 14,
+      "issues": [],
+      "update": "off",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "4f5e968e3f8a21ea074562fb9ce67e13dc39cfba572b37e5cc18e15d8f939a1f",
+      "agentview_rgb_sha256": "58c4102bf00d2cec501fb58f090f50e300b281f8e169f09923455c259b6fd814",
+      "robot0_eye_in_hand_rgb_sha256": "fade9fa49408998aa98c631339fbd1c7a37d1f388784e8b9865910a8b1f1f47c",
+      "success": false,
+      "close_requested": [
+        20,
+        20,
+        25,
+        25,
+        25,
+        25
+      ],
+      "close_actual": [
+        16,
+        20,
+        25,
+        17,
+        25,
+        25
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the red rimmed plate and the small silver ramekin, the lower bowl in agentview, not the upper right bowl"
+    },
+    {
+      "group": "D-LoRA",
+      "init_id": 44,
+      "source": "streams/v433-s049/ep1",
+      "seed": 11,
+      "issues": [],
+      "update": "rejected",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "e5e5740072f7787db30d3b6108e23c17b2ae6e372c2bd441579d8674e4cc2b2a",
+      "agentview_rgb_sha256": "497ac52c05fb7631f0595f4f41ecb86d7cc2e35f5643a82b3127b053aab82032",
+      "robot0_eye_in_hand_rgb_sha256": "9c1dd2bb0a8153c4067e29832db93629af92288637edba3f2769f8f0f0bca648",
+      "success": true,
+      "close_requested": [
+        20,
+        20,
+        20
+      ],
+      "close_actual": [
+        16,
+        20,
+        20
+      ],
+      "fragile_steps": [
+        20,
+        20,
+        20
+      ],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "FREE_DONE"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the silver ramekin, not the bowl farther right"
+    },
+    {
+      "group": "D-LoRA",
+      "init_id": 45,
+      "source": "streams/v433-s049/ep2",
+      "seed": 12,
+      "issues": [],
+      "update": "rejected",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "aeed457c3aaa84628169ec809ab31fea7d3baed43d4e0e68970d01485d8b4987",
+      "agentview_rgb_sha256": "71f0a4ed38acf240e24264567667c913ea5240183e86d220476bc8e53d0f8df7",
+      "robot0_eye_in_hand_rgb_sha256": "4322841c53f3e00dda84319ec192c2142193197310238dbfab92441c36752d13",
+      "success": false,
+      "close_requested": [
+        20,
+        20,
+        25,
+        25
+      ],
+      "close_actual": [
+        16,
+        20,
+        25,
+        25
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white plate and the silver ramekin, not the bowl farther right"
+    },
+    {
+      "group": "D-LoRA",
+      "init_id": 46,
+      "source": "streams/v433-s049/ep3",
+      "seed": 13,
+      "issues": [],
+      "update": "rejected",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "54b3e75ce4b8126c50bc354ae6c534c6e9c2f6180a86a8cc97100a598c8082f1",
+      "agentview_rgb_sha256": "e9b5f55a6ca0bf562f0143e2059644a0fd347b649f353a3cd840c008c5128778",
+      "robot0_eye_in_hand_rgb_sha256": "ac28b138ad30c49e0021bdb39ced05d3396af94365b86b3f03ac3a0b9b6cd374",
+      "success": true,
+      "close_requested": [
+        20,
+        20,
+        25,
+        25
+      ],
+      "close_actual": [
+        16,
+        20,
+        25,
+        25
+      ],
+      "fragile_steps": [
+        20,
+        20,
+        25,
+        25
+      ],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the white red-rimmed plate and the silver ramekin, the lower left bowl in agentview, not the bowl farther right"
+    },
+    {
+      "group": "D-LoRA",
+      "init_id": 47,
+      "source": "streams/v433-s049/ep4",
+      "seed": 14,
+      "issues": [],
+      "update": "rejected",
+      "model": "RLinf/Lento-1.0",
+      "version": 0,
+      "init_state_sha256": "4f5e968e3f8a21ea074562fb9ce67e13dc39cfba572b37e5cc18e15d8f939a1f",
+      "agentview_rgb_sha256": "58c4102bf00d2cec501fb58f090f50e300b281f8e169f09923455c259b6fd814",
+      "robot0_eye_in_hand_rgb_sha256": "fade9fa49408998aa98c631339fbd1c7a37d1f388784e8b9865910a8b1f1f47c",
+      "success": true,
+      "close_requested": [
+        20,
+        20
+      ],
+      "close_actual": [
+        16,
+        20
+      ],
+      "fragile_steps": [],
+      "close_events": [
+        "GRASP_EMPTY",
+        "GRASP_CONFIRMED"
+      ],
+      "first_query": "center of the black patterned bowl between the red rimmed plate and the silver ramekin, the lower bowl in agentview, not the upper right bowl"
+    }
+  ],
+  "states": {
+    "SCORED": 16
+  }
+}

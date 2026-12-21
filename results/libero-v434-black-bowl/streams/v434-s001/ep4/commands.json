@@ -1,0 +1,122 @@
+[
+  {
+    "frame": 1942,
+    "arguments": {
+      "gripper": 1,
+      "steps": 20
+    },
+    "before": false,
+    "state": "close",
+    "fragile": false,
+    "explicit": false,
+    "error": false,
+    "event": "GRASP_EMPTY",
+    "end": 2341,
+    "after": false
+  },
+  {
+    "frame": 4616,
+    "arguments": {
+      "gripper": 1,
+      "steps": 20
+    },
+    "before": false,
+    "state": "close",
+    "fragile": false,
+    "explicit": false,
+    "error": false,
+    "event": "GRASP_CONFIRMED",
+    "end": 5116,
+    "after": false
+  },
+  {
+    "frame": 7073,
+    "arguments": {
+      "gripper": 1,
+      "steps": 25
+    },
+    "before": false,
+    "state": "close",
+    "fragile": false,
+    "explicit": false,
+    "error": false,
+    "event": "GRASP_CONFIRMED",
+    "end": 7698,
+    "after": false
+  },
+  {
+    "frame": 12311,
+    "arguments": {
+      "gripper": -1,
+      "steps": 20
+    },
+    "before": false,
+    "state": "open",
+    "fragile": false,
+    "explicit": false,
+    "error": false,
+    "event": "FREE_DONE",
+    "end": 12811,
+    "after": false
+  },
+  {
+    "frame": 14786,
+    "arguments": {
+      "gripper": 1,
+      "steps": 25
+    },
+    "before": false,
+    "state": "close",
+    "fragile": false,
+    "explicit": false,
+    "error": false,
+    "event": "GRASP_CONFIRMED",
+    "end": 15411,
+    "after": false
+  },
+  {
+    "frame": 17925,
+    "arguments": {
+      "gripper": -1,
+      "steps": 20
+    },
+    "before": false,
+    "state": "open",
+    "fragile": false,
+    "explicit": false,
+    "error": false,
+    "event": "FREE_DONE",
+    "end": 18425,
+    "after": false
+  },
+  {
+    "frame": 20425,
+    "arguments": {
+      "gripper": 1,
+      "steps": 25
+    },
+    "before": false,
+    "state": "close",
+    "fragile": false,
+    "explicit": false,
+    "error": false,
+    "event": "GRASP_CONFIRMED",
+    "end": 21050,
+    "after": false
+  },
+  {
+    "frame": 23511,
+    "arguments": {
+      "gripper": -1,
+      "steps": 20
+    },
+    "before": false,
+    "state": "open",
+    "fragile": false,
+    "explicit": false,
+    "error": false,
+    "event": "FREE_DONE",
+    "end": 24011,
+    "after": false
+  }
+]

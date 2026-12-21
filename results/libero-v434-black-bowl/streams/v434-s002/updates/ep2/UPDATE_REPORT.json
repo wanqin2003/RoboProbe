@@ -1,0 +1,63 @@
+{
+  "episode": 2,
+  "stream_id": "v434-s002",
+  "group": "D-LoRA",
+  "previous": {
+    "group": "D-LoRA",
+    "prefix": "v3-v434-s002-",
+    "model": "v3-v434-s002-ep1-g1",
+    "version": 1,
+    "generation": 1
+  },
+  "active": {
+    "group": "D-LoRA",
+    "prefix": "v3-v434-s002-",
+    "model": "v3-v434-s002-ep1-g1",
+    "version": 1,
+    "generation": 1
+  },
+  "status": "skipped_attribution",
+  "lora_update_s": 0.0,
+  "cpu_precheck_s": 0.0,
+  "hotload_and_precheck_s": 0.0,
+  "rollback": false,
+  "physical_signals": {
+    "slip_count": 1,
+    "empty_count": 0,
+    "collision_count": 0,
+    "first_grasp_confirmed": true,
+    "opening_collision_empty": false,
+    "physical_surprise_count": 1,
+    "first_close_macro_index": 3,
+    "first_attempt_end_macro_index": 5,
+    "first_lift_valid": false,
+    "first_lift_index": 4,
+    "first_lift_event": "SLIP_DROPPED",
+    "first_lift_kg": 0.0,
+    "source": "ordered force receipts"
+  },
+  "attribution": {
+    "route": "silent",
+    "status": "skipped_attribution",
+    "reason": "no verified discrete change",
+    "lineage": {
+      "negative": {
+        "query": "rightmost rim edge of the black patterned bowl directly below the red rimmed plate in the wrist image, at the three o'clock position",
+        "cell": 2,
+        "call": 1,
+        "call_index": 1,
+        "source_tool": "move_pose"
+      },
+      "positive": {
+        "query": "leftmost rim edge of the black patterned bowl between the plate and ramekin, not the separate bowl on the right",
+        "cell": 5,
+        "call": 1,
+        "call_index": 7,
+        "source_tool": "move_pose"
+      }
+    }
+  },
+  "reason": "no verified discrete change",
+  "lora_pipeline_s": 0.24657556414604187,
+  "management_s": 0.24657556414604187
+}

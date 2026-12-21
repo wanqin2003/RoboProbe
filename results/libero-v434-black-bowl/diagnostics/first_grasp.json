@@ -1,0 +1,1848 @@
+[
+  {
+    "version": "old",
+    "group": "B",
+    "init": 40,
+    "seed": 7,
+    "success": true,
+    "closes": 3,
+    "first_close": 5,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.03285521597828911,
+    "steps": 30,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "4e0fc5f28a1be790887c517364ee8f29c6a960987b0abdf2c1e2e35cf635f089",
+    "first_close_begin_mm": [
+      -59.112181697972574,
+      214.67386533662705,
+      960.3746068336054
+    ],
+    "first_close_end_mm": [
+      -59.11580152329465,
+      215.03054865332254,
+      960.812680407762
+    ],
+    "final_finger_gap_mm": 2.384319769857316,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 4,
+        "event": "GRASP_CONFIRMED",
+        "gap_mm": 79.67660345769471,
+        "actual_contact": true
+      },
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.384319769857316,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 24,
+    "object_contact_before_close": 2224,
+    "grip_object_peak_N": 12.711863928910056,
+    "bowl_vertical_delta_mm": -0.8301345089681833,
+    "first_collision_macro": 2
+  },
+  {
+    "version": "old",
+    "group": "B",
+    "init": 41,
+    "seed": 8,
+    "success": false,
+    "closes": 5,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.04207461337957241,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "2fdb042a0c2ef85287517be50ad7c425b6021f66dcfa640ec35d63002f281750",
+    "first_close_begin_mm": [
+      -60.989604334952574,
+      188.0692451198301,
+      963.6780373471952
+    ],
+    "first_close_end_mm": [
+      -61.103045116736354,
+      188.35941736748504,
+      963.6746608295264
+    ],
+    "final_finger_gap_mm": 2.3840732526548845,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.3840732526548845,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 0,
+    "object_contact_before_close": 32,
+    "grip_object_peak_N": 0.0,
+    "bowl_vertical_delta_mm": 3.099742684753437e-10,
+    "first_collision_macro": 2
+  },
+  {
+    "version": "old",
+    "group": "B",
+    "init": 42,
+    "seed": 9,
+    "success": true,
+    "closes": 4,
+    "first_close": 6,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.0445642218369624,
+    "steps": 30,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "c8e7c62741ecadc95f239d70b2cc4a08f6fb95f54fd530447c393a69dd39b73c",
+    "first_close_begin_mm": [
+      -39.52270903575066,
+      196.64816979959372,
+      959.7463732245542
+    ],
+    "first_close_end_mm": [
+      -39.475730276273325,
+      196.66295034709188,
+      960.1241485647228
+    ],
+    "final_finger_gap_mm": 2.384252555215489,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 4,
+        "event": "GRASP_CONFIRMED",
+        "gap_mm": 79.211502588874,
+        "actual_contact": true
+      },
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.384252555215489,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 18,
+    "object_contact_before_close": 2788,
+    "grip_object_peak_N": 14.834678747084483,
+    "bowl_vertical_delta_mm": -0.13183309185071934,
+    "first_collision_macro": 2
+  },
+  {
+    "version": "old",
+    "group": "B",
+    "init": 43,
+    "seed": 10,
+    "success": true,
+    "closes": 4,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.039848348082349716,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "0f59b4ba7cfd7923a177bd9d3b90f2933d521b94fbdafc640edb9a8e0d036b3b",
+    "first_close_begin_mm": [
+      -62.85324047617267,
+      203.7704906957839,
+      963.6152808433924
+    ],
+    "first_close_end_mm": [
+      -62.980942005821205,
+      204.06745525194785,
+      963.6042514953199
+    ],
+    "final_finger_gap_mm": 2.384092490658517,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.384092490658517,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 0,
+    "object_contact_before_close": 47,
+    "grip_object_peak_N": 0.0,
+    "bowl_vertical_delta_mm": 6.907807659217724e-10,
+    "first_collision_macro": 2
+  },
+  {
+    "version": "old",
+    "group": "B+",
+    "init": 40,
+    "seed": 7,
+    "success": false,
+    "closes": 5,
+    "first_close": 5,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.03285521597828911,
+    "steps": 30,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "4e0fc5f28a1be790887c517364ee8f29c6a960987b0abdf2c1e2e35cf635f089",
+    "first_close_begin_mm": [
+      -59.112181697972574,
+      214.67386533662705,
+      960.3746068336054
+    ],
+    "first_close_end_mm": [
+      -59.11580152329465,
+      215.03054865332254,
+      960.812680407762
+    ],
+    "final_finger_gap_mm": 2.384319769857316,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 4,
+        "event": "GRASP_CONFIRMED",
+        "gap_mm": 79.67660345769471,
+        "actual_contact": true
+      },
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.384319769857316,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 24,
+    "object_contact_before_close": 2224,
+    "grip_object_peak_N": 12.711863928910056,
+    "bowl_vertical_delta_mm": -0.8301345089681833,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 0.0
+  },
+  {
+    "version": "old",
+    "group": "B+",
+    "init": 41,
+    "seed": 8,
+    "success": false,
+    "closes": 4,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.040803313045678635,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "08ce6df5215773b9aed1a79f47910a7ef5b5bad131001b9fd84d2aa90f7547f9",
+    "first_close_begin_mm": [
+      -60.71053038500608,
+      188.18160780530195,
+      963.6248049875477
+    ],
+    "first_close_end_mm": [
+      -60.82334370895278,
+      188.47093288463773,
+      963.6217590067322
+    ],
+    "final_finger_gap_mm": 2.384073597382468,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.384073597382468,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 0,
+    "object_contact_before_close": 32,
+    "grip_object_peak_N": 0.0,
+    "bowl_vertical_delta_mm": 3.0897506775318107e-10,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 0.0
+  },
+  {
+    "version": "old",
+    "group": "B+",
+    "init": 42,
+    "seed": 9,
+    "success": false,
+    "closes": 5,
+    "first_close": 6,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.0445642218369624,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "c8e7c62741ecadc95f239d70b2cc4a08f6fb95f54fd530447c393a69dd39b73c",
+    "first_close_begin_mm": [
+      -39.52270903575066,
+      196.64816979959372,
+      959.7463732245542
+    ],
+    "first_close_end_mm": [
+      -39.475730276273325,
+      196.66295034709188,
+      960.1241485647228
+    ],
+    "final_finger_gap_mm": 2.384252555215489,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 4,
+        "event": "GRASP_CONFIRMED",
+        "gap_mm": 79.211502588874,
+        "actual_contact": true
+      },
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.384252555215489,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 18,
+    "object_contact_before_close": 2788,
+    "grip_object_peak_N": 14.834678747084483,
+    "bowl_vertical_delta_mm": -0.13183309185071934,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 0.0
+  },
+  {
+    "version": "old",
+    "group": "B+",
+    "init": 43,
+    "seed": 10,
+    "success": true,
+    "closes": 4,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.039848348082349716,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "0f59b4ba7cfd7923a177bd9d3b90f2933d521b94fbdafc640edb9a8e0d036b3b",
+    "first_close_begin_mm": [
+      -62.85324047617267,
+      203.7704906957839,
+      963.6152808433924
+    ],
+    "first_close_end_mm": [
+      -62.980942005821205,
+      204.06745525194785,
+      963.6042514953199
+    ],
+    "final_finger_gap_mm": 2.384092490658517,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.384092490658517,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 0,
+    "object_contact_before_close": 47,
+    "grip_object_peak_N": 0.0,
+    "bowl_vertical_delta_mm": 6.907807659217724e-10,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 223,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.1928636589310626
+  },
+  {
+    "version": "old",
+    "group": "D-LoRA",
+    "init": 40,
+    "seed": 7,
+    "success": false,
+    "closes": 5,
+    "first_close": 5,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.03285521597828911,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "4e0fc5f28a1be790887c517364ee8f29c6a960987b0abdf2c1e2e35cf635f089",
+    "first_close_begin_mm": [
+      -59.112181697972574,
+      214.67386533662705,
+      960.3746068336054
+    ],
+    "first_close_end_mm": [
+      -59.11580152329465,
+      215.03054865332254,
+      960.812680407762
+    ],
+    "final_finger_gap_mm": 2.384319769857316,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 4,
+        "event": "GRASP_CONFIRMED",
+        "gap_mm": 79.67660345769471,
+        "actual_contact": true
+      },
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.384319769857316,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 24,
+    "object_contact_before_close": 2224,
+    "grip_object_peak_N": 12.711863928910056,
+    "bowl_vertical_delta_mm": -0.8301345089681833,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 134,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.2307655223136393
+  },
+  {
+    "version": "old",
+    "group": "D-LoRA",
+    "init": 41,
+    "seed": 8,
+    "success": true,
+    "closes": 3,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.040803313045678635,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "08ce6df5215773b9aed1a79f47910a7ef5b5bad131001b9fd84d2aa90f7547f9",
+    "first_close_begin_mm": [
+      -60.71053038500608,
+      188.18160780530195,
+      963.6248049875477
+    ],
+    "first_close_end_mm": [
+      -60.82334370895278,
+      188.47093288463773,
+      963.6217590067322
+    ],
+    "final_finger_gap_mm": 2.384073597382468,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.384073597382468,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 0,
+    "object_contact_before_close": 32,
+    "grip_object_peak_N": 0.0,
+    "bowl_vertical_delta_mm": 3.0897506775318107e-10,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 106,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.1336349117055957
+  },
+  {
+    "version": "old",
+    "group": "D-LoRA",
+    "init": 42,
+    "seed": 9,
+    "success": false,
+    "closes": 4,
+    "first_close": 6,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.0445642218369624,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "c8e7c62741ecadc95f239d70b2cc4a08f6fb95f54fd530447c393a69dd39b73c",
+    "first_close_begin_mm": [
+      -39.52270903575066,
+      196.64816979959372,
+      959.7463732245542
+    ],
+    "first_close_end_mm": [
+      -39.475730276273325,
+      196.66295034709188,
+      960.1241485647228
+    ],
+    "final_finger_gap_mm": 2.384252555215489,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 4,
+        "event": "GRASP_CONFIRMED",
+        "gap_mm": 79.211502588874,
+        "actual_contact": true
+      },
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.384252555215489,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 18,
+    "object_contact_before_close": 2788,
+    "grip_object_peak_N": 14.834678747084483,
+    "bowl_vertical_delta_mm": -0.13183309185071934,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 0.0
+  },
+  {
+    "version": "old",
+    "group": "D-LoRA",
+    "init": 43,
+    "seed": 10,
+    "success": false,
+    "closes": 4,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.039848348082349716,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "0f59b4ba7cfd7923a177bd9d3b90f2933d521b94fbdafc640edb9a8e0d036b3b",
+    "first_close_begin_mm": [
+      -62.85324047617267,
+      203.7704906957839,
+      963.6152808433924
+    ],
+    "first_close_end_mm": [
+      -62.980942005821205,
+      204.06745525194785,
+      963.6042514953199
+    ],
+    "final_finger_gap_mm": 2.384092490658517,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.384092490658517,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 0,
+    "object_contact_before_close": 47,
+    "grip_object_peak_N": 0.0,
+    "bowl_vertical_delta_mm": 6.907807659217724e-10,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 0.0
+  },
+  {
+    "version": "old",
+    "group": "B",
+    "init": 44,
+    "seed": 11,
+    "success": true,
+    "closes": 3,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.04274558369510295,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "c2e2b2c3a0b38e8b8091900a1f57fa07ed9aa9f44309775435558ba0ef3d7ca1",
+    "first_close_begin_mm": [
+      -47.46433913725705,
+      200.23548046323035,
+      963.6473344941653
+    ],
+    "first_close_end_mm": [
+      -47.57608780438879,
+      200.51194448274154,
+      963.6466753787728
+    ],
+    "final_finger_gap_mm": 2.384078110666644,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.384078110666644,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 0,
+    "object_contact_before_close": 32,
+    "grip_object_peak_N": 0.0,
+    "bowl_vertical_delta_mm": 4.727329638853917e-10,
+    "first_collision_macro": 2
+  },
+  {
+    "version": "old",
+    "group": "B",
+    "init": 45,
+    "seed": 12,
+    "success": true,
+    "closes": 3,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.04515473598187825,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "bdf73b8e22064b920cb1bedc97f131e93763ce761df59cdc7faa0c544f18601b",
+    "first_close_begin_mm": [
+      -56.69783663357949,
+      188.68879375827038,
+      963.5989888350095
+    ],
+    "first_close_end_mm": [
+      -56.807612488358814,
+      188.97288745611127,
+      963.5979430940191
+    ],
+    "final_finger_gap_mm": 2.3840729025859315,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.3840729025859315,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 0,
+    "object_contact_before_close": 32,
+    "grip_object_peak_N": 0.0,
+    "bowl_vertical_delta_mm": 2.8554936193359026e-10,
+    "first_collision_macro": 2
+  },
+  {
+    "version": "old",
+    "group": "B",
+    "init": 46,
+    "seed": 13,
+    "success": true,
+    "closes": 4,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.05980191902921206,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "5906d3f7211ed67ec1be13b4d13ff7e6920f2d5e58b0ae5a1fb4946b14e45941",
+    "first_close_begin_mm": [
+      -60.515982233539056,
+      199.11855868958304,
+      958.2523413521177
+    ],
+    "first_close_end_mm": [
+      -60.371908447322475,
+      201.1124520137862,
+      959.8503283628262
+    ],
+    "final_finger_gap_mm": 2.385658822948305,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.385658822948305,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 76,
+    "object_contact_before_close": 565,
+    "grip_object_peak_N": 7.597725367777898,
+    "bowl_vertical_delta_mm": -0.9753602531623606,
+    "first_collision_macro": 2
+  },
+  {
+    "version": "old",
+    "group": "B",
+    "init": 47,
+    "seed": 14,
+    "success": true,
+    "closes": 2,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.016063495004159378,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "f8f0209ea02b43697fc1b68eb73c519478656dea9eb3f6102b72a3b2388d8059",
+    "first_close_begin_mm": [
+      -44.30111259760135,
+      210.40782051078224,
+      963.5580413095863
+    ],
+    "first_close_end_mm": [
+      -44.423962301775916,
+      210.69363719532242,
+      963.5505842379682
+    ],
+    "final_finger_gap_mm": 2.3840809258771807,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.3840809258771807,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 0,
+    "object_contact_before_close": 49,
+    "grip_object_peak_N": 0.0,
+    "bowl_vertical_delta_mm": 4.2221781626494703e-10,
+    "first_collision_macro": 2
+  },
+  {
+    "version": "old",
+    "group": "B+",
+    "init": 44,
+    "seed": 11,
+    "success": false,
+    "closes": 4,
+    "first_close": 5,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.04274558369510295,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "ecddcb292a8a35e7975e4f7c3ceed9a540a94d28c0fc8ffeff3dc7634e54c8bd",
+    "first_close_begin_mm": [
+      -55.54545600827637,
+      200.2283525657929,
+      963.140453891751
+    ],
+    "first_close_end_mm": [
+      -55.639913941012125,
+      200.55755570833762,
+      962.5431679692217
+    ],
+    "final_finger_gap_mm": 2.3840986258550134,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.3840986258550134,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 0,
+    "object_contact_before_close": 32,
+    "grip_object_peak_N": 0.0,
+    "bowl_vertical_delta_mm": 0.0,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.2607284762586546
+  },
+  {
+    "version": "old",
+    "group": "B+",
+    "init": 45,
+    "seed": 12,
+    "success": false,
+    "closes": 5,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.04515473598187825,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "bdf73b8e22064b920cb1bedc97f131e93763ce761df59cdc7faa0c544f18601b",
+    "first_close_begin_mm": [
+      -56.69783663357949,
+      188.68879375827038,
+      963.5989888350095
+    ],
+    "first_close_end_mm": [
+      -56.807612488358814,
+      188.97288745611127,
+      963.5979430940191
+    ],
+    "final_finger_gap_mm": 2.3840729025859315,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.3840729025859315,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 0,
+    "object_contact_before_close": 32,
+    "grip_object_peak_N": 0.0,
+    "bowl_vertical_delta_mm": 2.8554936193359026e-10,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 0.0
+  },
+  {
+    "version": "old",
+    "group": "B+",
+    "init": 46,
+    "seed": 13,
+    "success": false,
+    "closes": 6,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.05980191902921206,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "5906d3f7211ed67ec1be13b4d13ff7e6920f2d5e58b0ae5a1fb4946b14e45941",
+    "first_close_begin_mm": [
+      -60.515982233539056,
+      199.11855868958304,
+      958.2523413521177
+    ],
+    "first_close_end_mm": [
+      -60.371908447322475,
+      201.1124520137862,
+      959.8503283628262
+    ],
+    "final_finger_gap_mm": 2.385658822948305,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.385658822948305,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 76,
+    "object_contact_before_close": 565,
+    "grip_object_peak_N": 7.597725367777898,
+    "bowl_vertical_delta_mm": -0.9753602531623606,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 0.0
+  },
+  {
+    "version": "old",
+    "group": "B+",
+    "init": 47,
+    "seed": 14,
+    "success": false,
+    "closes": 6,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.016063495004159378,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "f8f0209ea02b43697fc1b68eb73c519478656dea9eb3f6102b72a3b2388d8059",
+    "first_close_begin_mm": [
+      -44.30111259760135,
+      210.40782051078224,
+      963.5580413095863
+    ],
+    "first_close_end_mm": [
+      -44.423962301775916,
+      210.69363719532242,
+      963.5505842379682
+    ],
+    "final_finger_gap_mm": 2.3840809258771807,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.3840809258771807,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 0,
+    "object_contact_before_close": 49,
+    "grip_object_peak_N": 0.0,
+    "bowl_vertical_delta_mm": 4.2221781626494703e-10,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.194906892607121
+  },
+  {
+    "version": "old",
+    "group": "D-LoRA",
+    "init": 44,
+    "seed": 11,
+    "success": true,
+    "closes": 3,
+    "first_close": 5,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.04274558369510295,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "36959c6cb5b5d74f479efe900613610d0512fd374ec330d07b2e810473d1a174",
+    "first_close_begin_mm": [
+      -53.091098771777105,
+      201.09902677780374,
+      960.0776554285712
+    ],
+    "first_close_end_mm": [
+      -53.03534312222914,
+      201.07930682266897,
+      960.4670905949298
+    ],
+    "final_finger_gap_mm": 2.3843031051985863,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 4,
+        "event": "GRASP_CONFIRMED",
+        "gap_mm": 79.44925725879538,
+        "actual_contact": true
+      },
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.3843031051985863,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 19,
+    "object_contact_before_close": 2213,
+    "grip_object_peak_N": 14.343065086995262,
+    "bowl_vertical_delta_mm": -0.3874625715570845,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 172,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.032078035337744
+  },
+  {
+    "version": "old",
+    "group": "D-LoRA",
+    "init": 45,
+    "seed": 12,
+    "success": false,
+    "closes": 4,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.04515473598187825,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "bdf73b8e22064b920cb1bedc97f131e93763ce761df59cdc7faa0c544f18601b",
+    "first_close_begin_mm": [
+      -56.69783663357949,
+      188.68879375827038,
+      963.5989888350095
+    ],
+    "first_close_end_mm": [
+      -56.807612488358814,
+      188.97288745611127,
+      963.5979430940191
+    ],
+    "final_finger_gap_mm": 2.3840729025859315,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.3840729025859315,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 0,
+    "object_contact_before_close": 32,
+    "grip_object_peak_N": 0.0,
+    "bowl_vertical_delta_mm": 2.8554936193359026e-10,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.4453409373875132
+  },
+  {
+    "version": "old",
+    "group": "D-LoRA",
+    "init": 46,
+    "seed": 13,
+    "success": true,
+    "closes": 4,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.05980191902921206,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "5906d3f7211ed67ec1be13b4d13ff7e6920f2d5e58b0ae5a1fb4946b14e45941",
+    "first_close_begin_mm": [
+      -60.515982233539056,
+      199.11855868958304,
+      958.2523413521177
+    ],
+    "first_close_end_mm": [
+      -60.371908447322475,
+      201.1124520137862,
+      959.8503283628262
+    ],
+    "final_finger_gap_mm": 2.385658822948305,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.385658822948305,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 76,
+    "object_contact_before_close": 565,
+    "grip_object_peak_N": 7.597725367777898,
+    "bowl_vertical_delta_mm": -0.9753602531623606,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.456741607930118
+  },
+  {
+    "version": "old",
+    "group": "D-LoRA",
+    "init": 47,
+    "seed": 14,
+    "success": true,
+    "closes": 2,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.016063495004159378,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "f8f0209ea02b43697fc1b68eb73c519478656dea9eb3f6102b72a3b2388d8059",
+    "first_close_begin_mm": [
+      -44.30111259760135,
+      210.40782051078224,
+      963.5580413095863
+    ],
+    "first_close_end_mm": [
+      -44.423962301775916,
+      210.69363719532242,
+      963.5505842379682
+    ],
+    "final_finger_gap_mm": 2.3840809258771807,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.3840809258771807,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 0,
+    "object_contact_before_close": 49,
+    "grip_object_peak_N": 0.0,
+    "bowl_vertical_delta_mm": 4.2221781626494703e-10,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.2350984364384834
+  },
+  {
+    "version": "new",
+    "group": "B+",
+    "init": 40,
+    "seed": 7,
+    "success": false,
+    "closes": 3,
+    "first_close": 5,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.03285521597828911,
+    "steps": 30,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "4e0fc5f28a1be790887c517364ee8f29c6a960987b0abdf2c1e2e35cf635f089",
+    "first_close_begin_mm": [
+      -59.112181697972574,
+      214.67386533662705,
+      960.3746068336054
+    ],
+    "first_close_end_mm": [
+      -59.11580152329465,
+      215.03054865332254,
+      960.812680407762
+    ],
+    "final_finger_gap_mm": 2.384319769857316,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 4,
+        "event": "GRASP_CONFIRMED",
+        "gap_mm": 79.67660345769471,
+        "actual_contact": true
+      },
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.384319769857316,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 24,
+    "object_contact_before_close": 2224,
+    "grip_object_peak_N": 12.711863928910056,
+    "bowl_vertical_delta_mm": -0.8301345089681833,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.4115028330143855
+  },
+  {
+    "version": "new",
+    "group": "B+",
+    "init": 41,
+    "seed": 8,
+    "success": true,
+    "closes": 3,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.040803313045678635,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "08ce6df5215773b9aed1a79f47910a7ef5b5bad131001b9fd84d2aa90f7547f9",
+    "first_close_begin_mm": [
+      -60.71053038500608,
+      188.18160780530195,
+      963.6248049875477
+    ],
+    "first_close_end_mm": [
+      -60.82334370895278,
+      188.47093288463773,
+      963.6217590067322
+    ],
+    "final_finger_gap_mm": 2.384073597382468,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.384073597382468,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 0,
+    "object_contact_before_close": 32,
+    "grip_object_peak_N": 0.0,
+    "bowl_vertical_delta_mm": 3.0897506775318107e-10,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.0733734430006927
+  },
+  {
+    "version": "new",
+    "group": "B+",
+    "init": 42,
+    "seed": 9,
+    "success": false,
+    "closes": 5,
+    "first_close": 6,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.0445642218369624,
+    "steps": 30,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "c7d8e36aea04db2701dc975d36d8cc61bfb6ba00c4f674d9e8b435cd87868732",
+    "first_close_begin_mm": [
+      -39.001296171336385,
+      196.63375740945787,
+      959.7417979246748
+    ],
+    "first_close_end_mm": [
+      -38.95745407116966,
+      196.65840366624406,
+      960.1211841411899
+    ],
+    "final_finger_gap_mm": 2.3842510681203573,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 4,
+        "event": "GRASP_CONFIRMED",
+        "gap_mm": 79.20355208824468,
+        "actual_contact": true
+      },
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.3842510681203573,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 18,
+    "object_contact_before_close": 2820,
+    "grip_object_peak_N": 14.871978628054922,
+    "bowl_vertical_delta_mm": -0.13400145642172845,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.2112955384155493
+  },
+  {
+    "version": "new",
+    "group": "B+",
+    "init": 43,
+    "seed": 10,
+    "success": false,
+    "closes": 5,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.039848348082349716,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "0f59b4ba7cfd7923a177bd9d3b90f2933d521b94fbdafc640edb9a8e0d036b3b",
+    "first_close_begin_mm": [
+      -62.85324047617267,
+      203.7704906957839,
+      963.6152808433924
+    ],
+    "first_close_end_mm": [
+      -62.980942005821205,
+      204.06745525194785,
+      963.6042514953199
+    ],
+    "final_finger_gap_mm": 2.384092490658517,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.384092490658517,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 0,
+    "object_contact_before_close": 47,
+    "grip_object_peak_N": 0.0,
+    "bowl_vertical_delta_mm": 6.907807659217724e-10,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.188706607202972
+  },
+  {
+    "version": "new",
+    "group": "D-LoRA",
+    "init": 40,
+    "seed": 7,
+    "success": false,
+    "closes": 3,
+    "first_close": 5,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.03285521597828911,
+    "steps": 30,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "4e0fc5f28a1be790887c517364ee8f29c6a960987b0abdf2c1e2e35cf635f089",
+    "first_close_begin_mm": [
+      -59.112181697972574,
+      214.67386533662705,
+      960.3746068336054
+    ],
+    "first_close_end_mm": [
+      -59.11580152329465,
+      215.03054865332254,
+      960.812680407762
+    ],
+    "final_finger_gap_mm": 2.384319769857316,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 4,
+        "event": "GRASP_CONFIRMED",
+        "gap_mm": 79.67660345769471,
+        "actual_contact": true
+      },
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.384319769857316,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 24,
+    "object_contact_before_close": 2224,
+    "grip_object_peak_N": 12.711863928910056,
+    "bowl_vertical_delta_mm": -0.8301345089681833,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.427826398485336
+  },
+  {
+    "version": "new",
+    "group": "D-LoRA",
+    "init": 41,
+    "seed": 8,
+    "success": true,
+    "closes": 2,
+    "first_close": 4,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 3.3306690738754696e-13,
+    "steps": 20,
+    "fragile": false,
+    "controls": 20,
+    "physics_ticks": 500,
+    "mechanical_prefix_sha256": "e34f66316fa04c34bcf68cf5cd158a3e12b1271c0af33d5def072e1970194e09",
+    "first_close_begin_mm": [
+      -60.034436395721045,
+      132.32353664880853,
+      949.7892691243335
+    ],
+    "first_close_end_mm": [
+      -60.20356238766888,
+      133.54810926774962,
+      949.3423712389872
+    ],
+    "final_finger_gap_mm": 6.778913118861234,
+    "first_close_result": "GRASP_CONFIRMED",
+    "detector_transitions": [
+      {
+        "offset": 310,
+        "event": "GRASP_CONFIRMED",
+        "gap_mm": 6.860393494905376,
+        "actual_contact": true
+      }
+    ],
+    "object_contact_ticks": 237,
+    "object_contact_before_close": 0,
+    "grip_object_peak_N": 15.092607785507031,
+    "bowl_vertical_delta_mm": 0.015456179029871286,
+    "first_collision_macro": null,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.1744918273380356
+  },
+  {
+    "version": "new",
+    "group": "D-LoRA",
+    "init": 42,
+    "seed": 9,
+    "success": true,
+    "closes": 3,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 2.168276669323177e-08,
+    "steps": 30,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "0701211a2c98bf32df29e6b0c2fa93f67b54cdd1cb886fec6876c0b180e47d50",
+    "first_close_begin_mm": [
+      -37.81681185896091,
+      197.57561239488513,
+      959.8286175217949
+    ],
+    "first_close_end_mm": [
+      -37.78011684551147,
+      197.54589310729648,
+      960.2144626110478
+    ],
+    "final_finger_gap_mm": 2.38430820935423,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 4,
+        "event": "GRASP_CONFIRMED",
+        "gap_mm": 79.62439846530819,
+        "actual_contact": true
+      },
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.38430820935423,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 19,
+    "object_contact_before_close": 1741,
+    "grip_object_peak_N": 16.99194543979673,
+    "bowl_vertical_delta_mm": -0.22824349977212943,
+    "first_collision_macro": null,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.230760457686832
+  },
+  {
+    "version": "new",
+    "group": "D-LoRA",
+    "init": 43,
+    "seed": 10,
+    "success": true,
+    "closes": 3,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 4.3386960690838805e-08,
+    "steps": 30,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "84c25c4f11c4a91720c2926bcb21aeaf926940fc82236debf4594aa7126c453f",
+    "first_close_begin_mm": [
+      -65.33565203145727,
+      204.67402031548392,
+      959.8095062999851
+    ],
+    "first_close_end_mm": [
+      -65.26821000131466,
+      204.50348954485614,
+      960.2949030083428
+    ],
+    "final_finger_gap_mm": 2.3844862155915583,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 4,
+        "event": "GRASP_CONFIRMED",
+        "gap_mm": 79.74634975032691,
+        "actual_contact": true
+      },
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.3844862155915583,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 29,
+    "object_contact_before_close": 1801,
+    "grip_object_peak_N": 15.372723596597204,
+    "bowl_vertical_delta_mm": -0.19371296180559217,
+    "first_collision_macro": null,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 2.68779487652932
+  },
+  {
+    "version": "new",
+    "group": "B+",
+    "init": 44,
+    "seed": 11,
+    "success": true,
+    "closes": 3,
+    "first_close": 5,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.04274558369510295,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "a3a0db3e5f735185ffd761027fddb9bea8e5ed2fcd8b08b4dd16a018378b98d5",
+    "first_close_begin_mm": [
+      -57.5365800283771,
+      200.22585704926908,
+      963.1859324595919
+    ],
+    "first_close_end_mm": [
+      -57.63394128465694,
+      200.55788064508903,
+      962.5765642257567
+    ],
+    "final_finger_gap_mm": 2.3840986449267176,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.3840986449267176,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 0,
+    "object_contact_before_close": 32,
+    "grip_object_peak_N": 0.0,
+    "bowl_vertical_delta_mm": 0.0,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.132874025345008
+  },
+  {
+    "version": "new",
+    "group": "B+",
+    "init": 45,
+    "seed": 12,
+    "success": true,
+    "closes": 3,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.04515473598187825,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "bdf73b8e22064b920cb1bedc97f131e93763ce761df59cdc7faa0c544f18601b",
+    "first_close_begin_mm": [
+      -56.69783663357949,
+      188.68879375827038,
+      963.5989888350095
+    ],
+    "first_close_end_mm": [
+      -56.807612488358814,
+      188.97288745611127,
+      963.5979430940191
+    ],
+    "final_finger_gap_mm": 2.3840729025859315,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.3840729025859315,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 0,
+    "object_contact_before_close": 32,
+    "grip_object_peak_N": 0.0,
+    "bowl_vertical_delta_mm": 2.8554936193359026e-10,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.135402491316158
+  },
+  {
+    "version": "new",
+    "group": "B+",
+    "init": 46,
+    "seed": 13,
+    "success": false,
+    "closes": 4,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.05980191902921206,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "5906d3f7211ed67ec1be13b4d13ff7e6920f2d5e58b0ae5a1fb4946b14e45941",
+    "first_close_begin_mm": [
+      -60.515982233539056,
+      199.11855868958304,
+      958.2523413521177
+    ],
+    "first_close_end_mm": [
+      -60.371908447322475,
+      201.1124520137862,
+      959.8503283628262
+    ],
+    "final_finger_gap_mm": 2.385658822948305,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.385658822948305,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 76,
+    "object_contact_before_close": 565,
+    "grip_object_peak_N": 7.597725367777898,
+    "bowl_vertical_delta_mm": -0.9753602531623606,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.456741607930118
+  },
+  {
+    "version": "new",
+    "group": "B+",
+    "init": 47,
+    "seed": 14,
+    "success": true,
+    "closes": 2,
+    "first_close": 3,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.016063495004159378,
+    "steps": 20,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "f8f0209ea02b43697fc1b68eb73c519478656dea9eb3f6102b72a3b2388d8059",
+    "first_close_begin_mm": [
+      -44.30111259760135,
+      210.40782051078224,
+      963.5580413095863
+    ],
+    "first_close_end_mm": [
+      -44.423962301775916,
+      210.69363719532242,
+      963.5505842379682
+    ],
+    "final_finger_gap_mm": 2.3840809258771807,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.3840809258771807,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 0,
+    "object_contact_before_close": 49,
+    "grip_object_peak_N": 0.0,
+    "bowl_vertical_delta_mm": 4.2221781626494703e-10,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.2350984364384834
+  },
+  {
+    "version": "new",
+    "group": "D-LoRA",
+    "init": 44,
+    "seed": 11,
+    "success": true,
+    "closes": 3,
+    "first_close": 5,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 0.04274558369510295,
+    "steps": 30,
+    "fragile": false,
+    "controls": 16,
+    "physics_ticks": 399,
+    "mechanical_prefix_sha256": "87d9fc77bdd607cdc30d0c480e0247858917df8807f08b53d28a79923622c3b1",
+    "first_close_begin_mm": [
+      -44.758945091855935,
+      200.8729495746683,
+      960.0357520998533
+    ],
+    "first_close_end_mm": [
+      -44.690690989370836,
+      200.86802632562103,
+      960.3882515854626
+    ],
+    "final_finger_gap_mm": 2.3843057096332467,
+    "first_close_result": "GRASP_EMPTY",
+    "detector_transitions": [
+      {
+        "offset": 4,
+        "event": "GRASP_CONFIRMED",
+        "gap_mm": 79.73271825625747,
+        "actual_contact": true
+      },
+      {
+        "offset": 398,
+        "event": "GRASP_EMPTY",
+        "gap_mm": 2.3843057096332467,
+        "actual_contact": false
+      }
+    ],
+    "object_contact_ticks": 16,
+    "object_contact_before_close": 2225,
+    "grip_object_peak_N": 12.564935769598033,
+    "bowl_vertical_delta_mm": -0.5673110384213365,
+    "first_collision_macro": 2,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 2.5975408089763503
+  },
+  {
+    "version": "new",
+    "group": "D-LoRA",
+    "init": 45,
+    "seed": 12,
+    "success": true,
+    "closes": 3,
+    "first_close": 4,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 2.220446049250313e-13,
+    "steps": 20,
+    "fragile": false,
+    "controls": 20,
+    "physics_ticks": 500,
+    "mechanical_prefix_sha256": "85cafe22ae0e88db2caeb1c88cf0f7ec83a83f6acbf1ca51ed88425d58e28085",
+    "first_close_begin_mm": [
+      -52.99222980658988,
+      137.15698918002298,
+      946.672698693675
+    ],
+    "first_close_end_mm": [
+      -53.114124268705915,
+      138.09290651757257,
+      946.2783462572835
+    ],
+    "final_finger_gap_mm": 8.35956901769658,
+    "first_close_result": "GRASP_CONFIRMED",
+    "detector_transitions": [
+      {
+        "offset": 293,
+        "event": "GRASP_CONFIRMED",
+        "gap_mm": 8.432440869057682,
+        "actual_contact": true
+      }
+    ],
+    "object_contact_ticks": 241,
+    "object_contact_before_close": 0,
+    "grip_object_peak_N": 21.079987875944894,
+    "bowl_vertical_delta_mm": 0.016241007443573707,
+    "first_collision_macro": null,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.4009719623659254
+  },
+  {
+    "version": "new",
+    "group": "D-LoRA",
+    "init": 46,
+    "seed": 13,
+    "success": true,
+    "closes": 3,
+    "first_close": 4,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 4.440892098500626e-13,
+    "steps": 20,
+    "fragile": false,
+    "controls": 20,
+    "physics_ticks": 500,
+    "mechanical_prefix_sha256": "2b2f252f68b4963b2d9f5d01608209a32e49996cfc4efdeb09f1f8680f8dfedd",
+    "first_close_begin_mm": [
+      -51.13338508906354,
+      133.7871550672138,
+      947.4352811147361
+    ],
+    "first_close_end_mm": [
+      -51.24455191332589,
+      134.79166006481597,
+      947.0987389728979
+    ],
+    "final_finger_gap_mm": 8.913237893238504,
+    "first_close_result": "GRASP_CONFIRMED",
+    "detector_transitions": [
+      {
+        "offset": 286,
+        "event": "GRASP_CONFIRMED",
+        "gap_mm": 9.001651599081223,
+        "actual_contact": true
+      }
+    ],
+    "object_contact_ticks": 247,
+    "object_contact_before_close": 0,
+    "grip_object_peak_N": 24.817053630526566,
+    "bowl_vertical_delta_mm": 0.010762841701650316,
+    "first_collision_macro": null,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.3316272758623917
+  },
+  {
+    "version": "new",
+    "group": "D-LoRA",
+    "init": 47,
+    "seed": 14,
+    "success": false,
+    "closes": 5,
+    "first_close": 4,
+    "contact_signals": "combined_gripper_object_only",
+    "encoder_vs_site_max_mm": 2.220446049250313e-13,
+    "steps": 20,
+    "fragile": false,
+    "controls": 20,
+    "physics_ticks": 500,
+    "mechanical_prefix_sha256": "2967216b5742fbb159b5b8a62a36cf3dc227faf661f785a31f17ceeb701518b6",
+    "first_close_begin_mm": [
+      -42.45789250892632,
+      154.35983800045608,
+      951.6651005860313
+    ],
+    "first_close_end_mm": [
+      -42.68229384454008,
+      156.16443098779078,
+      951.5426070866475
+    ],
+    "final_finger_gap_mm": 6.049985606516375,
+    "first_close_result": "GRASP_CONFIRMED",
+    "detector_transitions": [
+      {
+        "offset": 325,
+        "event": "GRASP_CONFIRMED",
+        "gap_mm": 6.113939190261618,
+        "actual_contact": true
+      }
+    ],
+    "object_contact_ticks": 245,
+    "object_contact_before_close": 0,
+    "grip_object_peak_N": 12.519782645580321,
+    "bowl_vertical_delta_mm": 0.06737329899231259,
+    "first_collision_macro": 28,
+    "clip_through_first": 0,
+    "clips_total": 0,
+    "feedforward_max_through_first_N": 0.0,
+    "feedforward_max_N": 3.241034339632612
+  }
+]

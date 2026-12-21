@@ -1,0 +1,19 @@
+{
+  "start_ns": 3510679593534019,
+  "episode": 4,
+  "init": 43,
+  "seed": 10,
+  "group": "B+",
+  "stream": "v434-s001",
+  "worker_s": 0,
+  "update": "off",
+  "exit": 1,
+  "model": "RLinf/Lento-1.0",
+  "termination": {
+    "planner_rounds": 25,
+    "truncated": true,
+    "error": false
+  },
+  "end_ns": 3511082655614461,
+  "planner_responses": 25
+}

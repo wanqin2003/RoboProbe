@@ -1,5 +1,11 @@
 # 版本记录
 
+## libero-v434-black-bowl · 16 回合复测
+
+- 发布 [独立 v4.3.4 文件集](experiments/v4.3.4/README.md)，修复单槽 LoRA 跨流驱逐鉴权及旧槽状态，恢复官方 Lento 模板。保留历史控制器、原有物理阈值和全部旧结果。
+- 补充 [端口预检与 FastSeg 可选配置](experiments/v4.3.4/infra/README.md)，记录文件句柄上限及无界面环境的依赖提示。
+- 新增 [16 条闭环与对应录像](results/libero-v434-black-bowl/README.md)、响应版本核对、回切数值试验和 [44 个独立 CPU 复放条件](results/libero-v434-black-bowl/diagnostics/ANALYSIS.md)。复放未追加到成功率分母。
+
 ## libero-v433-10pct · 168 回合消融
 
 - 归档 [v4.3.3 预算门控与测试](experiments/v4.3.3/README.md)，保留仓库根部 v4.3.2 冻结代码与旧标签。

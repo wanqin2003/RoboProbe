@@ -1,0 +1,92 @@
+[
+  {
+    "frame": 5884,
+    "arguments": {
+      "gripper": 1,
+      "steps": 30
+    },
+    "before": false,
+    "state": "close",
+    "fragile": false,
+    "explicit": false,
+    "error": false,
+    "event": "GRASP_EMPTY",
+    "end": 6283,
+    "after": false
+  },
+  {
+    "frame": 8633,
+    "arguments": {
+      "gripper": 1,
+      "steps": 30
+    },
+    "before": false,
+    "state": "close",
+    "fragile": false,
+    "explicit": false,
+    "error": false,
+    "event": "GRASP_CONFIRMED",
+    "end": 9383,
+    "after": false
+  },
+  {
+    "frame": 13368,
+    "arguments": {
+      "gripper": -1,
+      "steps": 20
+    },
+    "before": false,
+    "state": "open",
+    "fragile": false,
+    "explicit": false,
+    "error": false,
+    "event": "FREE_DONE",
+    "end": 13868,
+    "after": false
+  },
+  {
+    "frame": 16393,
+    "arguments": {
+      "gripper": 1,
+      "steps": 30
+    },
+    "before": false,
+    "state": "close",
+    "fragile": false,
+    "explicit": false,
+    "error": false,
+    "event": "GRASP_CONFIRMED",
+    "end": 17143,
+    "after": false
+  },
+  {
+    "frame": 19859,
+    "arguments": {
+      "gripper": 1,
+      "steps": 30
+    },
+    "before": false,
+    "state": "close",
+    "fragile": false,
+    "explicit": false,
+    "error": false,
+    "event": "GRASP_CONFIRMED",
+    "end": 20609,
+    "after": false
+  },
+  {
+    "frame": 28730,
+    "arguments": {
+      "gripper": 1,
+      "steps": 30
+    },
+    "before": false,
+    "state": "close",
+    "fragile": false,
+    "explicit": false,
+    "error": false,
+    "event": "GRASP_EMPTY",
+    "end": 29142,
+    "after": false
+  }
+]

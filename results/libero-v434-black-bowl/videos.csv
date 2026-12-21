@@ -1,0 +1,17 @@
+group,task,init_id,seed,episode,success,stop_reason,env_steps,tare_hover_control_steps,frames,seconds,width,height,video,sha256
+B+,black_bowl,40,7,1,0,cell_budget,1006,0,1006,50.300000,256,256,videos/B+/black_bowl_init40_seed07.mp4,0ccb34463be34aba4627aaeb02d0fea2eb8872fa8522e00067730d264bea957a
+D-LoRA,black_bowl,40,7,1,0,cell_budget,1056,0,1056,52.800000,256,256,videos/D-LoRA/black_bowl_init40_seed07.mp4,1c9cac9a6eb154440b59c9292676185b0aab8fbf0808e3581b126f05cfa35d13
+B+,black_bowl,41,8,2,1,native_task_success,591,2,589,29.450000,256,256,videos/B+/black_bowl_init41_seed08.mp4,e1229d4cbd9dadb2bcd38aab14c286eb2c30f0102dbd379179e3b1c9fd44a06c
+D-LoRA,black_bowl,41,8,2,1,native_task_success,418,2,416,20.800000,256,256,videos/D-LoRA/black_bowl_init41_seed08.mp4,ff04e206a2a2a165a5975d065225ecca03ee96dd706b3be4b6ba4e4bd585dceb
+B+,black_bowl,42,9,3,0,cell_budget,1185,2,1183,59.150000,256,256,videos/B+/black_bowl_init42_seed09.mp4,038730b477fa4f773f978cff296c5a7565235858bea4ab2a4aa6504e9c0dc9d8
+D-LoRA,black_bowl,42,9,3,1,native_task_success,541,2,539,26.950000,256,256,videos/D-LoRA/black_bowl_init42_seed09.mp4,f6f10d8523f87d48b905b7b75445f015bd43032e358fa6025a593e342b063a94
+B+,black_bowl,43,10,4,0,cell_budget,990,5,985,49.250000,256,256,videos/B+/black_bowl_init43_seed10.mp4,3513618c4b7e95183262f3f4803f7e84ff0b9a2c8139aadfae0931492e6ae0ab
+D-LoRA,black_bowl,43,10,4,1,native_task_success,828,0,828,41.400000,256,256,videos/D-LoRA/black_bowl_init43_seed10.mp4,74c887767bff18b9e48d1e29d488b766ff3aa504ac250b2500dc306adfc24bcf
+B+,black_bowl,44,11,1,1,native_task_success,525,2,523,26.150000,256,256,videos/B+/black_bowl_init44_seed11.mp4,86378589c5338342ae0f0d2611bd9b09406d5d1874fb9d6ddfa6a348aea5c639
+D-LoRA,black_bowl,44,11,1,1,native_task_success,892,0,892,44.600000,256,256,videos/D-LoRA/black_bowl_init44_seed11.mp4,6c50a2a399f5ad79fc3e10528ba0475a6c583834fbc7e6e24abfb62f13989107
+B+,black_bowl,45,12,2,1,native_task_success,486,3,483,24.150000,256,256,videos/B+/black_bowl_init45_seed12.mp4,a4fb6a10cf1468989a00dcacecf3bba66ce7c6247fababb6d72890e799af301a
+D-LoRA,black_bowl,45,12,2,1,native_task_success,1334,1,1333,66.650000,256,256,videos/D-LoRA/black_bowl_init45_seed12.mp4,37430138809afa3ca80ec88ab8267223539ac5547ee813ba9d207feccb90d7d6
+B+,black_bowl,46,13,3,0,cell_budget,1411,30,1381,69.050000,256,256,videos/B+/black_bowl_init46_seed13.mp4,3561cd3516621953fe84ca15cf5473c06c57c98697a42cf73d3f67de93fe4fe8
+D-LoRA,black_bowl,46,13,3,1,native_task_success,631,5,626,31.300000,256,256,videos/D-LoRA/black_bowl_init46_seed13.mp4,2411a68bd4441ec3f651f1941263543b7ab6dc09730fcb272b22077bddcaf3ca
+B+,black_bowl,47,14,4,1,native_task_success,324,2,322,16.100000,256,256,videos/B+/black_bowl_init47_seed14.mp4,32920fec0f2129141bde2d3d801fb928db93bc04b43e65468b31f4a924b9a8df
+D-LoRA,black_bowl,47,14,4,0,cell_budget,1001,3,998,49.900000,256,256,videos/D-LoRA/black_bowl_init47_seed14.mp4,31bb26022e498c20e22752fa4d4548bf5684b1d00fb9828d7045854c5b653a74
