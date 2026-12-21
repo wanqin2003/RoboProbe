@@ -1,0 +1,25 @@
+{
+  "run": "libero-v433-10pct",
+  "version": "4.3.3",
+  "release": "libero-v433-10pct",
+  "commit": "7e0cbb2ba58e44904fa50dc1c409a71f8fa9804d",
+  "code_subdirectory": "experiments/v4.3.3",
+  "baseline": "c3b046be585fb611db83253e2430adffff15a7ef",
+  "commit_scope": "post-run archive of the tested files against the frozen base",
+  "source_sha256": "0bf09fd877262d994588bb118c7179fd6f2d63b8d0a9e0800a7e3e08fba21f00",
+  "started": "2026-12-20T04:07:26.917870+00:00",
+  "finished": "2026-12-20T19:43:04.809201+00:00",
+  "elapsed_ns": 56137891429409,
+  "eval_elapsed_ns": 53993177942346,
+  "hardware": "8 x NVIDIA L20D",
+  "model": "RLinf/Lento-1.0",
+  "episodes": 168,
+  "successes": 123,
+  "videos": 168,
+  "streams": 54,
+  "tracks": [
+    48,
+    120
+  ],
+  "truncated": 45
+}

@@ -1,5 +1,11 @@
 # 版本记录
 
+## libero-v433-10pct · 168 回合消融
+
+- 归档 [v4.3.3 预算门控与测试](experiments/v4.3.3/README.md)，保留仓库根部 v4.3.2 冻结代码与旧标签。
+- 新增 [48 条原生与 120 条物理 OOD 记录](results/libero-v433-10pct/README.md)，包括全部 45 条截断和 168 个视频。按相同物理条件配对，40 组的种子、初态和双相机图像均一致。
+- [公开下载包](https://github.com/wanqin2003/RoboProbe/releases/tag/libero-v433-10pct) 附逐回合力控、扩步及适用的慢层更新记录和 SHA256 清单。
+
 ## main · 统一维护
 
 - 将原始代码提交历史合入结果仓库，沿用根目录的 `launch.py`、`offline.sh`、依赖清单、校验文件和测试。
