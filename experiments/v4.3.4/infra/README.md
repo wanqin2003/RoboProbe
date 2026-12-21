@@ -56,3 +56,22 @@ python3 -B "$tools/compare_macros.py" --old "${OLD:?}" --new "${NEW:?}" > "$out/
 python3 -B "$tools/delivery.py" "$OLD" "$NEW" > "$out/messages.json"
 python3 -B "$tools/first_grasp.py" "$OLD" "$NEW" > "$out/first_grasp.json"
 ```
+
+## 四档前馈复放
+
+[前馈审计](ff_audit.py) 只读取历史归档。[CPU 复放](replay_ff.py) 使用记录中的 20 Hz 动作、原始初态与物理宏，重新计算 500 Hz 力控和接触。每次在新的无 GPU 进程中执行，进程内仅缩放力控桥的附加项，MuJoCo 重力、检测器及指令均保持不变。只重放至第一次启用补偿的下降宏结束。控制器提前终止时立即结束该宏。
+
+使用部署端原始记录，令 EP 指向已结束的 B+ 回合，M 为首次启用前馈的物理宏序号。旧版初态 44 的 M 为 20。原版 1.0 必须先逐帧通过位置、关节、夹爪间距、持物、事件、接触力核对，否则停止。下列命令在项目已配置好的 robot 环境中执行。
+
+```bash
+set -e
+tools="$PWD/experiments/v4.3.4/infra"
+out="$(mktemp -d)"
+export CUDA_VISIBLE_DEVICES="" MUJOCO_GL=osmesa PYOPENGL_PLATFORM=osmesa LP_NUM_THREADS=1
+export PYTHONPATH="${VARIANT:?}/src:${PYTHONPATH:-}"
+for k in 1 0.75 0.5 0; do
+  python3 -B "$tools/replay_ff.py" "${EP:?}" "$out/$k" "$k" "${M:?}"
+done
+```
+
+[现场批处理](replay_queue.py) 依赖八卡独立实验布局。将脚本与 replay_ff.py 同放在新批次的 diagnostics 目录，设置 OLD 为历史结果根目录。程序可在已完成回合上分批执行，复用核对过的同一输入。诊断结果不计作新的闭环分数。
