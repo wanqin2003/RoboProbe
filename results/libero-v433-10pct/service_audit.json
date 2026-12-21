@@ -1,0 +1,27 @@
+{
+  "worker_gpu": 1,
+  "gpus": [
+    4,
+    5,
+    6,
+    7,
+    0,
+    2,
+    1
+  ],
+  "peak_mib": {
+    "4": 27379,
+    "5": 27407,
+    "6": 27405,
+    "7": 27405,
+    "0": 28273,
+    "2": 3095,
+    "1": 28069
+  },
+  "samples": 10799,
+  "health_checks": 342,
+  "errors": [],
+  "worker_limit_mib": 30720,
+  "models_verified": true,
+  "passed": true
+}

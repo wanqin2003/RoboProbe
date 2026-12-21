@@ -2,7 +2,23 @@
 
 在 LIBERO 中，用相同任务、初始状态和种子比较 Lento、力反馈、材质判断、提示记忆和在线 LoRA 更新。这里同时维护评测代码、实验协议和逐回合结果。
 
-[快速部署](DEPLOY.md) · [全部实验](results/README.md) · [40 个视频](results/libero-20261220/README.md#40-个回合的视频) · [下载结果](https://github.com/wanqin2003/RoboProbe/releases/tag/libero-20261220) · [协作指南](CONTRIBUTING.md) · [版本记录](CHANGELOG.md)
+[快速部署](DEPLOY.md) · [全部实验](results/README.md) · [首轮 40 个视频](results/libero-20261220/README.md#40-个回合的视频) · [首轮下载](https://github.com/wanqin2003/RoboProbe/releases/tag/libero-20261220) · [协作指南](CONTRIBUTING.md) · [版本记录](CHANGELOG.md)
+
+## v4.3.3 · 168 回合消融
+
+[完整报告](results/libero-v433-10pct/ABLATION_1_10_REPORT.md) · [168 个视频按初态对照](results/libero-v433-10pct/VIDEOS.md) · [逐回合数据](results/libero-v433-10pct/episodes.csv) · [下载 ZIP](https://github.com/wanqin2003/RoboProbe/releases/download/libero-v433-10pct/RoboProbe-LIBERO-v4.3.3-168.zip) · [代码差异与回归](experiments/v4.3.3/README.md)
+
+8 张 L20D，54 条独立任务流，123 个成功回合，45 个回合达到 25 轮上限。原生与物理 OOD 的组别覆盖不同，分轨比较。末列为物理 OOD 中的黑碗子集。
+
+| 组别 | 原生 LIBERO | LIBERO-Phys | 黑碗 |
+|---|---:|---:|---:|
+| A | 14/16 | 16/24 | 4/8 |
+| B | — | **21/24** | **7/8** |
+| B+ | 13/16 | 14/24 | 1/8 |
+| D-Prompt | — | 17/24 | 4/8 |
+| D-LoRA | 13/16 | 15/24 | 4/8 |
+
+门控修复消除了旧日志回放中 240 次无效扩步，本轮 B+ 的 8 条黑碗轨迹均未扩步，仍有 7 条截断。组间差异不能单独归因于预算门控。运行范围、两个轨道的图像核对与发布内容见[本批说明](results/libero-v433-10pct/README.md)。仓库根目录的启动器仍对应 v4.3.2。
 
 ## 第一轮配对评测
 

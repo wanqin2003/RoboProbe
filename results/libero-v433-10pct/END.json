@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-20T19:43:04.809201+00:00",
+  "wall_ns": 1797795784809296172,
+  "monotonic_ns": 3481905657866403,
+  "end_ns": 3481905657866403,
+  "elapsed_ns": 56137891429409,
+  "elapsed_s": 56137.891429409,
+  "clock": "CLOCK_MONOTONIC",
+  "eval_elapsed_ns": 53993177942346,
+  "scope": "directory initialization through evaluation and owned service cleanup, excludes final offline reducer and hash verification"
+}

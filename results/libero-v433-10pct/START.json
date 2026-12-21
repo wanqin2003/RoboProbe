@@ -1,0 +1,13 @@
+{
+  "monotonic_ns": 3425767766436994,
+  "start_ns": 3425767766436994,
+  "wall_ns": 1797739646917868653,
+  "utc": "2026-12-20T04:07:26.917870+00:00",
+  "clock": "CLOCK_MONOTONIC",
+  "version": "4.3.3",
+  "source": "c3b046be585fb611db83253e2430adffff15a7ef",
+  "requested": 168,
+  "planner_limit": 25,
+  "retries": 0,
+  "worker_gpu": 1
+}

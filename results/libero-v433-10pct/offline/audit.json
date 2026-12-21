@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "version": "4.3.3",
+  "reference_passed": 51,
+  "legacy_passed": 51,
+  "budget433_passed": 17,
+  "fixture_adapter": "tests/budget433.py --legacy-gates: cap() on synthetic command and descending 20 Hz encoder inputs only. Frozen assertions unchanged.",
+  "files": {
+    "offline/reference/tests/run_3425782635852507/GATE_RESULTS.json": "0fdc1ae8fdbe34daad40eb96df53a8d2e7ecaaf3ffdd3811d182545f21c20a7b",
+    "release_v4_3_3/tests/run_3426280791263414/GATE_RESULTS.json": "4892f644064e7a2f74e9aed48b5c6c4e2f35f1302f1e53244ed3abc76ec2538c",
+    "offline/budget433_20261220T041559.json": "bc20d3408da46f2f15bd007183a65d8fbb3c5108cf1ef476adefeeca498d579a",
+    "release_v4_3_3/src/budget.py": "bf9a0ba9c69ee27d2184b0eeeecdc7f1d7b78bd8699116cbf922d93a2d54a322",
+    "release_v4_3_3/tests/budget433.py": "d29759defcff0101fe9d3349222030550a6f8325a5300d2601892315ce01de2b",
+    "matrix.json": "4595d7e2d7bf309ddf653ab1ebd7f6fddb8811b370b7f8004dc473e0e6a7a069"
+  },
+  "replay": {
+    "D_LoRA_43_M14": {
+      "ep": "streams/lora-black_bowl/ep4",
+      "macro": 14,
+      "recorded_enabled_ticks": 360,
+      "recorded_clipped_ticks": 0,
+      "old": {
+        "requested": 120,
+        "remaining": 9392,
+        "limit_if_slow": 360,
+        "effective": 360,
+        "first_slow_frame": 15550,
+        "extra_iterations": 240,
+        "used": 360
+      },
+      "replay": {
+        "requested": 120,
+        "remaining": 9392,
+        "limit_if_slow": 360,
+        "effective": 120,
+        "first_slow_frame": null,
+        "extra_iterations": 0,
+        "used": 120,
+        "clipped_ticks": 0,
+        "first_extra_at": null,
+        "last_extra_at": null,
+        "extra_steps_used": 0,
+        "gate_stop": "no_clipped_policy_tick",
+        "min_extra_progress_mm": null,
+        "last_progress_mm": 0.003739358469090348
+      },
+      "sha256": {
+        "force_macros.jsonl": "05f5000285c98edf6aac61bc3a8ab120db6b7eb745f3bda7fcbc3510a846adb6",
+        "material_500hz.jsonl": "48cdae68738d919a162fd04e1e91889129ab40d79862141d47fa9d9a0fc3e194",
+        "physics_log.npz": "65d5daa94842333794f375567a53a0a17113ae29ae0bfb1aece5bdd2c8624abc"
+      }
+    },
+    "B_plus_43_M14": {
+      "ep": "streams/plus-black_bowl/ep4",
+      "macro": 14,
+      "recorded_enabled_ticks": 146,
+      "recorded_clipped_ticks": 146,
+      "old": {
+        "requested": 120,
+        "remaining": 9479,
+        "limit_if_slow": 360,
+        "effective": 360,
+        "first_slow_frame": 14257,
+        "extra_iterations": 47,
+        "used": 166
+      },
+      "replay": {
+        "requested": 120,
+        "remaining": 9479,
+        "limit_if_slow": 360,
+        "effective": 360,
+        "first_slow_frame": 14273,
+        "extra_iterations": 47,
+        "used": 166,
+        "clipped_ticks": 146,
+        "first_extra_at": 120,
+        "last_extra_at": 166,
+        "extra_steps_used": 46,
+        "gate_stop": null,
+        "min_extra_progress_mm": 4.436407447029445,
+        "last_progress_mm": 4.436407447029445
+      },
+      "sha256": {
+        "force_macros.jsonl": "7b2011f7108fd567e1060c245b3fdf41e55b3cd3b96fff6f9731e1ce53061354",
+        "material_500hz.jsonl": "154a076f1a64034b91aa8c448439e3f11394ada13cd82d9f15370367cdd98b50",
+        "physics_log.npz": "d1e0c5ab6ecf61a2f28863a2e3487f3b34aa9854e2a6da88735aa1c9992e6f23"
+      }
+    }
+  }
+}
