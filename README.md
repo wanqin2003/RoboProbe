@@ -4,6 +4,14 @@
 
 [快速部署](DEPLOY.md) · [全部实验](results/README.md) · [首轮 40 个视频](results/libero-20261220/README.md#40-个回合的视频) · [首轮下载](https://github.com/wanqin2003/RoboProbe/releases/tag/libero-20261220) · [协作指南](CONTRIBUTING.md) · [版本记录](CHANGELOG.md)
 
+## 12 月 30 日 · 起吊后，少等 280 毫秒会怎样？
+
+同样在第 800 毫秒开始搬运，把 280 毫秒的等待挪到起吊前，**通过率从 22.69% 提至 26.08%**。1,296 组配对，72 次改善、28 次退化，净增 44 次。严格跨物体与姿态时，力矩选时未超过等次数随机对照。
+
+[阅读完整结果](results/carry-timing-20261230/README.md) · [查看 6,480 条仿真记录](results/carry-timing-20261230/data/trials.csv) · [复算配对结果](results/carry-timing-20261230/README.md#复算)
+
+![相同总时间下两种等待顺序的对照](results/carry-timing-20261230/timeline.svg)
+
 ## v4.3.4 · 黑碗复测与重力补偿
 
 [实验结果](results/libero-v434-black-bowl/README.md) · [四档前馈分析](results/libero-v434-black-bowl/diagnostics/ANALYSIS.md) · [16 个视频](results/libero-v434-black-bowl/VIDEOS.md) · [用独立目录运行修复版](experiments/v4.3.4/README.md) · [下载 ZIP](https://github.com/wanqin2003/RoboProbe/releases/download/libero-v434-black-bowl/RoboProbe-LIBERO-v4.3.4-black-bowl.zip)

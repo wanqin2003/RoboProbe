@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 305" width="960" height="305" role="img" aria-labelledby="title desc">
+<title id="title">同样 800 毫秒，等待放在哪里？</title>
+<desc id="desc">原方案先上升320毫秒，再悬停480毫秒。调整后先等待280毫秒，上升320毫秒，再悬停200毫秒。搬运成功从294增到338，共1296组。</desc>
+<rect width="960" height="305" fill="#f6f8fa" rx="14"/>
+<g font-family="system-ui, sans-serif" fill="#142f40">
+<text x="32" y="40" font-size="23" font-weight="700">同样的 800 毫秒，把 280 毫秒等待移到起吊前</text>
+<g font-size="15" fill="#4d6271"><text x="32" y="69">闭爪后计时，横向搬运同时开始。每种方案均为 1,296 组。</text><text x="895" y="101" text-anchor="end">最终通过</text></g>
+<g stroke="#99aeb9" stroke-dasharray="4 3"><path d="M170 96V242M730 96V242"/></g>
+<g font-size="17" font-weight="600"><text x="32" y="144">先起吊</text><text x="32" y="216">等待前移</text></g>
+<rect x="170" y="114" width="224" height="48" fill="#265c85"/><rect x="394" y="114" width="336" height="48" fill="#cddae4"/>
+<rect x="170" y="186" width="196" height="48" fill="#007466"/><rect x="366" y="186" width="224" height="48" fill="#265c85"/><rect x="590" y="186" width="140" height="48" fill="#cddae4"/>
+<g font-size="16" font-weight="600" text-anchor="middle"><text x="282" y="144" fill="#fff">上升 320 ms</text><text x="562" y="144">悬停 480 ms</text><text x="268" y="216" fill="#fff">桌上等待 280 ms</text><text x="478" y="216" fill="#fff">上升 320 ms</text><text x="660" y="216">悬停 200 ms</text></g>
+<g text-anchor="end" font-size="23" font-weight="bold"><text x="898" y="146">294 · 22.7%</text><text x="898" y="218" fill="#007466">338 · 26.1%</text></g>
+<text x="32" y="278" font-size="16">配对变化　72 次由失败转为通过，28 次由通过转为失败。净增 44 次。</text>
+</g></svg>
