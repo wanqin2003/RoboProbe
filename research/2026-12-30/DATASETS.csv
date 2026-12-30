@@ -11,6 +11,7 @@ file,rows,private_copy_only_columns
 02-development/force_1s_metrics.csv,616,
 02-development/force_time_metrics.csv,264,
 02-development/paired_945.csv,945,
+02-development/r57.csv,96,
 02-development/run_summary.csv,26,evidence
 02-development/top5_nonsemantic.csv,833,text
 02-development/training_logp.csv,200,"neg_query,pos_query"
@@ -61,3 +62,10 @@ file,rows,private_copy_only_columns
 03-force/strong_controls.csv,168,
 03-force/trigger_coverage.csv,7,
 04-transfer/timing.csv,720,
+04-transfer/timing_summary.csv,20,
+05-robustness/descent.csv,1245,
+05-robustness/descent_summary.csv,3,
+05-robustness/load.csv,4,
+05-robustness/measurements.csv,648,
+05-robustness/predictions.csv,10368,
+05-robustness/scores.csv,64,

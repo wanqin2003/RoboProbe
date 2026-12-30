@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="262" viewBox="0 0 960 262" role="img" aria-labelledby="t d">
+<title id="t">同一条警报规则，面对两种失持</title><desc id="d">开度检出早期失持百分之八十六点二，高处失持百分之十一点四。</desc>
+<rect width="960" height="262" rx="14" fill="#f4f7f9"/>
+<g font-family="system-ui, sans-serif" fill="#142f44">
+<text x="32" y="43" font-size="23" font-weight="bold">起吊 250 毫秒时的夹爪开度，可以预警什么？</text>
+<text x="32" y="74" font-size="16" fill="#435d71">同一阈值 · 2,054 次可判定起吊 · 218 次报警</text>
+<g fill="#dbe5eb"><rect x="268" y="104" width="490" height="32" rx="4"/><rect x="268" y="162" width="490" height="32" rx="4"/></g>
+<rect x="268" y="104" width="422.38" height="32" rx="4" fill="#087766"/>
+<rect x="268" y="162" width="55.86" height="32" rx="4" fill="#ad4e25"/>
+<g font-size="18"><text x="32" y="127">早期失持（250–500 ms）</text><text x="32" y="185">高处失持（≥ 20 mm）</text></g>
+<g font-size="19" font-weight="bold"><text x="780" y="127">50/58　86.2%</text><text x="780" y="185">8/70　 11.4%</text></g>
+<text x="32" y="233" font-size="16" fill="#435d71">读图方法　每根条表示该类事件中被提前检出的比例。两类事件的判据不同。</text>
+</g></svg>

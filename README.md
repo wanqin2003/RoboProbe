@@ -1,5 +1,25 @@
 # RoboProbe
 
+机器人抓起物体时，什么时候能发现它要滑落？这里记录了从 LIBERO 任务对照、早期失持预警到跨物体负载估计的实验。
+
+**[阅读 12 月 30 日研究导读](research/2026-12-30/README.md)**　·　[按轮次查结果](research/2026-12-30/02-development/run_summary.csv)　·　[两机新实验](research/2026-12-30/05-robustness/README.md)　·　[恢复原始档案](research/2026-12-30/RESTORE.md)
+
+![起吊后 250 毫秒的夹爪开度能检出 50/58 次早期失持，高处失持仅检出 8/70 次](research/2026-12-30/window.svg)
+
+| 从哪里看 | 包含哪些证据 |
+| --- | --- |
+| [在线任务表现](research/2026-12-30/01-gates-v437/table_compare.csv) | 六项任务、三代对照，各组保留实际分母 |
+| [开发实验](research/2026-12-30/02-development/paired_945.csv) | 26 轮、945 对，另附 [r57 的 48 对](research/2026-12-30/02-development/r57.csv) |
+| [起吊与制动](research/2026-12-30/04-transfer/timing_summary.csv) | 720 条配对物理轨迹，比较提前制动避免的风险和损失的好抓取 |
+| [负载与承托](research/2026-12-30/05-robustness/README.md) | 648 个设定，分开报告估重覆盖、误差和跨物体失败 |
+
+> 这里是 2026-12-30 研究归档分支。原评测代码与部署流程保留在下方。在线中止记录不计入成功率。原始附件仍在加密传输，请以最终分卷核验为准。
+
+---
+
+## 早期版本与部署
+
+
 在 LIBERO 中，用相同任务、初始状态和种子比较 Lento、力反馈、材质判断、提示记忆和在线 LoRA 更新。这里同时维护评测代码、实验协议和逐回合结果。
 
 [快速部署](DEPLOY.md) · [全部实验](results/README.md) · [首轮 40 个视频](results/libero-20261220/README.md#40-个回合的视频) · [首轮下载](https://github.com/wanqin2003/RoboProbe/releases/tag/libero-20261220) · [协作指南](CONTRIBUTING.md) · [版本记录](CHANGELOG.md)

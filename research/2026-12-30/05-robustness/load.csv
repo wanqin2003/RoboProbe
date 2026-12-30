@@ -1,0 +1,5 @@
+group,n,mass_mae_g,median_g,p90_g,still_on_table,held2
+all,648,191.57,8.57,773.29,161,415
+holding,637,194.81,8.78,775.3,161,404
+consistent,474,9.9,5.69,15.26,3,400
+success_oracle,415,6.79,5.48,13.49,0,415
