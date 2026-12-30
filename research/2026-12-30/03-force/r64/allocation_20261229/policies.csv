@@ -1,0 +1,4 @@
+policy,n,prevented,cost,remaining,delta_vs_matched,matched_random_p_le_prevented,matched_random_p_ge_prevented
+Gap_rank,62,4,13,24,-3.49242,0.01252135,0.99866509
+K_rank,62,8,20,20,0.50758,0.77321153,0.50498432
+Unreliable_mass,62,3,17,25,-4.49242,0.00133491,0.99992635

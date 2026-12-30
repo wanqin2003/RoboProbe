@@ -1,0 +1,10 @@
+layout,group,initial,at250,recorded350,still_at_risk350,additional350,confirmed_by_350,median_gap250,median_gap350
+both,all_strict_at250,2061,218,2061,2021,224,442,7.4399,6.6014
+both,early,58,50,58,36,2,52,4.7272,4.0433
+both,high,70,8,70,70,14,22,7.0379,6.2664
+black_bowl,all_strict_at250,1315,143,1315,1293,119,262,7.5964,6.6691
+black_bowl,early,44,42,44,32,0,42,4.7298,4.0433
+black_bowl,high,29,3,29,29,4,7,7.5614,6.6014
+ood_scene2,all_strict_at250,746,75,746,728,105,180,7.2999,6.3874
+ood_scene2,early,14,8,14,4,2,10,4.6191,4.6248
+ood_scene2,high,41,5,41,41,10,15,6.6695,5.936

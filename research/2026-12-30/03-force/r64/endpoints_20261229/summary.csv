@@ -1,0 +1,4 @@
+method,free_prevent,other_prevent,cost,free_remaining,nonfree_remaining,ref_left_tail_free
+Gap_rank,3,1,13,16,8,0.003686864582443345
+K_rank,8,0,20,11,9,0.9435628268846672
+Unreliable_mass,1,2,17,18,7,5.258667997559124e-06

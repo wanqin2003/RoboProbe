@@ -1,0 +1,9 @@
+view,group,n,initial_ids,first2_by250,first2_by2000,first20_by2000,first2_precedes_by100,first20_precedes_by100,equal20_50,higher_vertical_difference_at_loss_vs250,net_xy_at_most_3mm,aperture_decreased,first20_and_100_same_onset
+all,early,58,12,47,58,58,53,4,52,58,58,58,40
+all,later_lower,849,16,122,849,849,847,4,839,849,847,849,635
+all,higher,70,12,7,70,70,66,0,70,70,70,70,70
+all,observed_2s,1077,16,247,619,15,,,,,,,
+prefix,early,36,12,29,36,36,31,4,30,36,36,36,23
+prefix,later_lower,515,16,88,515,515,513,4,505,515,513,515,351
+prefix,higher,48,12,5,48,48,45,0,48,48,48,48,48
+prefix,observed_2s,840,16,178,457,12,,,,,,,

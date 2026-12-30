@@ -1,0 +1,16 @@
+object,method,free20_remaining,tilt25_remaining
+can,No,2,
+can,Random_expected,1.55,
+can,Gap_rank,1,
+can,K_rank,1,
+can,Unreliable_mass,1,0
+cereal,No,10,
+cereal,Random_expected,9.58,
+cereal,Gap_rank,8,
+cereal,K_rank,10,
+cereal,Unreliable_mass,10,0
+milk,No,7,
+milk,Random_expected,1.17,
+milk,Gap_rank,7,
+milk,K_rank,0,
+milk,Unreliable_mass,7,0

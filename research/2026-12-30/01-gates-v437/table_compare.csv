@@ -1,0 +1,13 @@
+task,group,v435,v436,v437
+black_bowl,B+,7/12,5/9,9/12
+black_bowl,D-LoRA,7/12,3/9,7/12
+native_libero_10_9,B+,0/0,0/3,0/3
+native_libero_10_9,D-LoRA,0/0,0/3,0/3
+native_libero_goal_9,B+,0/0,3/4,2/5
+native_libero_goal_9,D-LoRA,0/0,1/4,4/5
+native_libero_spatial_6,B+,0/0,4/4,5/5
+native_libero_spatial_6,D-LoRA,0/0,2/3,3/5
+native_libero_spatial_7,B+,0/0,3/3,5/5
+native_libero_spatial_7,D-LoRA,0/0,2/3,4/5
+ood_scene2,B+,4/12,3/9,8/12
+ood_scene2,D-LoRA,9/12,1/6,8/12

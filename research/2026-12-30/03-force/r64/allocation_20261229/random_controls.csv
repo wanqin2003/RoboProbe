@@ -1,0 +1,5 @@
+control,expected,p025,p975
+matched_risk,7.49242,5,10
+matched_cost,18.90152,16,22
+pooled_risk,11.95714,7,17
+pooled_cost,30.11429,24,36

@@ -1,0 +1,10 @@
+layout,model,episodes,recorded_attempts,raw_alerts,first_alerts,already_lost,poor_contact,censored_500,early,later_below20,high_at_loss,censored_2s,no_loss_through2s
+both,Aperture,1056,2490,320,271,17,31,38,49,89,7,0,40
+both,K,1056,2490,267,248,23,16,24,26,136,2,0,21
+both,W,1056,2490,314,268,30,32,37,20,72,8,0,69
+black_bowl,Aperture,624,1579,198,165,11,17,18,41,54,3,0,21
+black_bowl,K,624,1579,184,169,18,12,10,19,99,0,0,11
+black_bowl,W,624,1579,177,149,23,18,23,14,34,4,0,33
+ood_scene2,Aperture,432,911,122,106,6,14,20,8,35,4,0,19
+ood_scene2,K,432,911,83,79,5,4,14,7,37,2,0,10
+ood_scene2,W,432,911,137,119,7,14,14,6,38,4,0,36

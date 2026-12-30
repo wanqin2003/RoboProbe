@@ -1,0 +1,4 @@
+layout,raw,original,added,pct_prior_alarms,pct_both_times,outside_primary,onset_by_350,future_early,future_high,future_other,event_free_2s,censored,random_match_incremental_high,random_p025,random_p975
+both,2490,320,287,12.851,24.378,60,1,4,14,131,77,0,8.989,4,14
+black_bowl,1579,198,162,12.54,22.799,43,0,0,4,79,36,0,3.552,1,7
+ood_scene2,911,122,125,13.392,27.113,17,1,4,10,52,41,0,5.437,2,10

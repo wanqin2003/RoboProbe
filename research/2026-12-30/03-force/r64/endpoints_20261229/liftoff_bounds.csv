@@ -1,0 +1,10 @@
+object,method,n,off250,alerts,alerts_without_liftoff_min,alerts_without_liftoff_max,missed_risk_after_lift_min,missed_risk_after_lift_max,aborted_stable_without_risk_min,aborted_stable_without_risk_max
+can,Gap_rank,48,47,20,0,1,0,1,11,13
+can,K_rank,48,47,20,0,1,1,2,16,17
+can,Unreliable_mass,48,47,20,0,1,1,2,16,17
+cereal,Gap_rank,48,40,2,0,2,8,16,0,0
+cereal,K_rank,48,40,2,0,2,10,18,2,2
+cereal,Unreliable_mass,48,40,2,0,2,8,16,0,0
+milk,Gap_rank,48,8,40,32,40,0,7,0,0
+milk,K_rank,48,8,40,32,40,0,0,0,1
+milk,Unreliable_mass,48,8,40,32,40,0,7,0,0

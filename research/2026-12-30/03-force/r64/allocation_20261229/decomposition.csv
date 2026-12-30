@@ -1,0 +1,4 @@
+object,outside_eligible,unavoidable_by_quota,missed_within_ceiling,prevented
+can,1,0,1,1
+cereal,0,16,0,2
+milk,0,0,7,0

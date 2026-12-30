@@ -1,0 +1,8 @@
+stratum,n,K,G,gap,both,G_only,gap_only
+all,2490,267,312,320,243,69,77
+strict_positive,58,26,45,50,45,0,5
+strict_negative,2003,168,168,168,116,52,52
+loss_by_obs,53,32,28,23,22,6,1
+poor_precontact,2,0,0,1,0,0,1
+poor_obs_contact,51,16,26,34,26,0,8
+censored,323,25,45,44,34,11,10

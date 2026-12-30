@@ -1,0 +1,10 @@
+object,arm,quota,risk_prevented,forgone_stable,at_least_stops_neither_risk_nor_stable,at_most_stops_neither_risk_nor_stable,risk_recall,cost_share
+can,Gap_rank,20,2,13,5,7,1.0,0.65
+can,K_rank,20,1,17,2,3,0.5,0.85
+can,Unreliable_mass,20,1,17,2,3,0.5,0.85
+cereal,Gap_rank,2,2,0,0,0,0.1111,0.0
+cereal,K_rank,2,0,2,0,0,0.0,1.0
+cereal,Unreliable_mass,2,2,0,0,0,0.1111,0.0
+milk,Gap_rank,40,0,0,40,40,0.0,0.0
+milk,K_rank,40,7,1,32,33,1.0,0.025
+milk,Unreliable_mass,40,0,0,40,40,0.0,0.0

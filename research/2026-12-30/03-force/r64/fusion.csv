@@ -1,0 +1,4 @@
+group,n,positive,G_AUC,KG_AUC,KGW_AUC,G_AP,KG_AP,KGW_AP
+proxy,2035,1006,.744,.847,.853,.714,.815,.819
+early_common,2035,58,.903,.807,.802,.459,.203,.246
+early_full,2061,58,.903,.809,.804,.456,.203,.246

@@ -1,0 +1,13 @@
+omitted,arm,eligible,stops,prevented,remaining,interrupted_stable,random_prevented,random_interrupted_stable
+none,Gap_rank,140,62,4,24,13,7.49242,18.90152
+none,K_rank,140,62,8,20,20,7.49242,18.90152
+none,Unreliable_mass,140,62,3,25,17,7.49242,18.90152
+milk,Gap_rank,92,22,4,17,13,1.65909,18.06818
+milk,K_rank,92,22,1,20,19,1.65909,18.06818
+milk,Unreliable_mass,92,22,3,18,17,1.65909,18.06818
+cereal,Gap_rank,92,60,2,8,13,6.74242,17.65152
+cereal,K_rank,92,60,8,2,18,6.74242,17.65152
+cereal,Unreliable_mass,92,60,1,9,17,6.74242,17.65152
+can,Gap_rank,96,42,2,23,0,6.58333,2.08333
+can,K_rank,96,42,7,18,3,6.58333,2.08333
+can,Unreliable_mass,96,42,2,23,0,6.58333,2.08333

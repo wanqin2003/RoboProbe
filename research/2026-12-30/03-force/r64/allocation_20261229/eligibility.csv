@@ -1,0 +1,4 @@
+object,eligible,quota,eligible_risks,base_risks,eligible_stable,cleared_W,quota_ceiling,best_remaining,expected_random_clear,expected_random_cost
+can,44,20,2,3,37,1,2,1,0.90909,16.81818
+cereal,48,2,18,18,30,2,2,16,0.75,1.25
+milk,48,40,7,7,1,0,7,0,5.83333,0.83333

@@ -1,0 +1,4 @@
+shape,reported,held2,risk,free20,over100,within100_and_free20_min,within30_min,within30_max,both_mass_within30_pairs_min,within30_and_free20_min,within30_and_not_held2_min
+can,24,20,1,0,0,0,17,24,0,0,0
+cereal,46,30,16,10,3,7,33,42,9,0,3
+milk,8,1,7,7,0,7,6,8,0,5,5

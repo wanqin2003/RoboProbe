@@ -1,0 +1,4 @@
+object,base_all,free20,nonfree20,eligible_free,eligible_nonfree,max_free_preventions,definite_xy_only_min,possible_xy_only_max,possible_tilt_max
+can,3,2,1,1,1,1,1,1,1
+cereal,18,10,8,10,8,2,6,8,2
+milk,7,7,0,7,0,7,0,0,0

@@ -1,0 +1,11 @@
+task,stream_id,episode,status,version_before,version_after,negative_delta,penalty_pairs,penalty_delta,gt_reads,restored
+black_bowl,v436-s0050,1,accepted,0,1,-2.0372270345687866,8,-3.1472836034572538,False,True
+black_bowl,v436-s0055,1,accepted,0,1,-0.4926374554634094,16,-3.082822531430793,False,True
+black_bowl,v436-s0060,1,accepted,0,1,-0.5357367396354675,16,-1.7460977107912186,False,True
+ood_scene2,v436-s0075,2,accepted,0,1,-4.176524378359318,4,-4.4657245064590825,False,True
+ood_scene2,v436-s0085,2,accepted,0,1,-3.00440389290452,3,-3.970267669452975,False,True
+native_libero_spatial_6,v436-s0106,3,accepted,0,1,-0.44424451142549515,19,-1.7576484685662428,False,True
+black_bowl,v436-s0055,3,accepted,1,2,-0.18368124961853027,27,-0.6783150502101138,False,True
+ood_scene2,v436-s0075,3,accepted,1,2,-0.1821352243423462,33,-4.515627253236192,False,True
+native_libero_spatial_7,v436-s0109,4,accepted,0,1,-2.2506061643362045,7,-3.3822314021651567,False,True
+ood_scene2,v436-s0080,4,accepted,0,1,-2.163043105043471,4,-1.4849930772950302,False,True
